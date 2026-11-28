@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T22:54:36.205722+00:00",
+  "last_updated": "2026-11-28T23:52:37.672516+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,18 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Ross County have 102 goals and British football’s best start but is it a fairytale?",
-      "url": "https://www.theguardian.com/football/2026/nov/27/ross-county-british-football-best-start-102-goals",
-      "source": "The Guardian Football",
-      "published": "Fri, 27 Nov 2026 12:00:10 GMT"
-    },
-    {
-      "title": "Azeez to Andrés: seven smart-looking Premier League deadline day deals",
-      "url": "https://www.theguardian.com/football/2026/sep/03/deadline-day-deals-premier-league-transfers",
-      "source": "The Guardian Football",
-      "published": "Thu, 03 Sep 2026 09:00:49 GMT"
-    },
     {
       "title": "Man Utd trigger Fernandes' one-year contract extension",
       "url": "https://www.bbc.co.uk/sport/football/articles/c6d91j5geepqo?at_medium=RSS&at_campaign=rss",
@@ -664,6 +652,18 @@
       "url": "https://www.theguardian.com/football/2026/nov/27/tarik-muharemovic-leeds-bosnia-dad-parents",
       "source": "The Guardian Football",
       "published": "Fri, 27 Nov 2026 09:57:44 GMT"
+    },
+    {
+      "title": "The youngest Premier League goalscorers this season",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cme39v4w7ykqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Tue, 24 Nov 2026 09:10:34 GMT"
+    },
+    {
+      "title": "Alejandro Garnacho and the curious case of Aston Villa’s outcast loanees | Ben Fisher",
+      "url": "https://www.theguardian.com/football/2026/nov/25/alejandro-garnacho-aston-villa-loanees-unai-emery",
+      "source": "The Guardian Football",
+      "published": "Wed, 25 Nov 2026 17:00:31 GMT"
     }
   ]
 }
