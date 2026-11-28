@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T21:55:22.857087+00:00",
+  "last_updated": "2026-11-28T22:54:36.205722+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,30 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Alejandro Garnacho and the curious case of Aston Villa’s outcast loanees | Ben Fisher",
-      "url": "https://www.theguardian.com/football/2026/nov/25/alejandro-garnacho-aston-villa-loanees-unai-emery",
-      "source": "The Guardian Football",
-      "published": "Wed, 25 Nov 2026 17:00:31 GMT"
-    },
-    {
-      "title": "EFL preview: Happy Potters face struggling Hammers",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cry49dpy9zdyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Fri, 27 Nov 2026 11:03:43 GMT"
-    },
-    {
-      "title": "The youngest Premier League goalscorers this season",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cme39v4w7ykqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Tue, 24 Nov 2026 09:10:34 GMT"
-    },
-    {
-      "title": "McInnes tempers 'anxiety' as Rangers seek top spot",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnqxvy34wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Fri, 27 Nov 2026 11:57:24 GMT"
-    },
     {
       "title": "Ross County have 102 goals and British football’s best start but is it a fairytale?",
       "url": "https://www.theguardian.com/football/2026/nov/27/ross-county-british-football-best-start-102-goals",
@@ -664,6 +640,30 @@
       "url": "https://www.theguardian.com/football/2026/nov/28/manchester-united-mauricio-pochettino-brentford-relegation-threat",
       "source": "The Guardian Football",
       "published": "Sat, 28 Nov 2026 18:44:38 GMT"
+    },
+    {
+      "title": "Match of the Day",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m00351f4?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 29 Nov 2026 09:00:00 GMT"
+    },
+    {
+      "title": "La Liga condemns racist abuse of Williams brothers",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmwy5ngvg090o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sat, 28 Nov 2026 22:30:30 GMT"
+    },
+    {
+      "title": "Jude Bellingham sent off for diving as Real Madrid slip to shock loss against Alavés",
+      "url": "https://www.theguardian.com/football/2026/nov/28/jude-bellingham-sent-off-for-diving-real-madrid-alaves-la-liga",
+      "source": "The Guardian Football",
+      "published": "Sat, 28 Nov 2026 22:35:08 GMT"
+    },
+    {
+      "title": "Tarik Muharemovic: ‘Dad is at every Leeds game. I sometimes hear him shouting from the stands’",
+      "url": "https://www.theguardian.com/football/2026/nov/27/tarik-muharemovic-leeds-bosnia-dad-parents",
+      "source": "The Guardian Football",
+      "published": "Fri, 27 Nov 2026 09:57:44 GMT"
     }
   ]
 }
