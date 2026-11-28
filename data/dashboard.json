@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T17:53:48.896992+00:00",
+  "last_updated": "2026-11-28T19:02:10.719546+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,30 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Janelt scores stunner as Brentford beat 10-man Everton",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c5gm3jlw7l7xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Mon, 23 Nov 2026 22:31:27 GMT"
-    },
-    {
-      "title": "'Best midfielder in the world' - where does Bellingham rank?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmkgdjkr2y70o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 25 Nov 2026 16:46:36 GMT"
-    },
-    {
-      "title": "Transfer window verdict: how every Premier League club fared",
-      "url": "https://www.theguardian.com/football/2026/sep/02/premier-league-transfer-window-club-analysis-summer-2026",
-      "source": "The Guardian Football",
-      "published": "Wed, 02 Sep 2026 08:30:27 GMT"
-    },
-    {
-      "title": "Man City owners should be forced to sell, say clubs",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwp809d7yp4go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Fri, 27 Nov 2026 06:38:14 GMT"
-    },
     {
       "title": "What happens now for Bayern Munich and Musiala?",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmly5j49ypzqo?at_medium=RSS&at_campaign=rss",
@@ -591,7 +567,7 @@
       "title": "Ipswich Town v Aston Villa: Premier League – live",
       "url": "https://www.theguardian.com/football/live/2026/nov/28/ipswich-town-v-aston-villa-premier-league-live",
       "source": "The Guardian Football",
-      "published": "Sat, 28 Nov 2026 17:34:45 GMT"
+      "published": "Sat, 28 Nov 2026 18:49:39 GMT"
     },
     {
       "title": "Whose Man Utd days look numbered? Player ratings",
@@ -664,6 +640,30 @@
       "url": "https://www.theguardian.com/football/2026/nov/28/european-football-hamburg-bayern-munich-lazio-inter-real-madrid-psg",
       "source": "The Guardian Football",
       "published": "Sat, 28 Nov 2026 17:12:21 GMT"
+    },
+    {
+      "title": "From jeers to European dreams - how Farke transformed Leeds",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60rk07wp22vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sat, 28 Nov 2026 18:51:44 GMT"
+    },
+    {
+      "title": "‘It threw me off my bowling a bit’: Isobel Goodwin living dream after England callup",
+      "url": "https://www.theguardian.com/football/2026/nov/25/isobel-goodwin-england-callup-london-city-lionesses-bowling",
+      "source": "The Guardian Football",
+      "published": "Wed, 25 Nov 2026 12:24:49 GMT"
+    },
+    {
+      "title": "Women’s transfer window summer 2026: all deals from world’s top six leagues",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/sep/01/womens-transfer-window-summer-2026-all-deals-from-worlds-top-six-leagues",
+      "source": "The Guardian Football",
+      "published": "Tue, 22 Sep 2026 08:59:39 GMT"
+    },
+    {
+      "title": "Men’s transfer window summer 2026: all deals from Europe’s top five leagues",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/sep/01/mens-transfer-window-summer-2026-all-deals-from-europes-top-five-leagues",
+      "source": "The Guardian Football",
+      "published": "Tue, 01 Sep 2026 12:12:32 GMT"
     }
   ]
 }
