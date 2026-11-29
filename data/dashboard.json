@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T10:00:10.850463+00:00",
+  "last_updated": "2026-11-29T10:59:06.033755+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,18 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Nations Championship finale, Merseyside derby and Qatar GP – follow with us",
-      "url": "https://www.theguardian.com/sport/2026/nov/27/nations-championship-finale-merseyside-derby-and-qatar-gp-follow-with-us",
-      "source": "The Guardian Football",
-      "published": "Fri, 27 Nov 2026 16:29:04 GMT"
-    },
-    {
-      "title": "Emery praises Garnacho attitude after Villa selection snub",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwp9d4eg4n2xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Fri, 27 Nov 2026 17:42:00 GMT"
-    },
     {
       "title": "Manchester United extend Fernandes contract until 2028 to stop free transfer",
       "url": "https://www.theguardian.com/football/2026/nov/27/manchester-united-bruno-fernandes-contract-2028-activate-option-mauricio-pochettino",
@@ -642,10 +630,10 @@
       "published": "Sun, 29 Nov 2026 04:32:31 GMT"
     },
     {
-      "title": "Merseyside derby buildup and Arsenal face off with Manchester City – matchday live",
+      "title": "Arsenal face off with Manchester City on big day in the Premier League – matchday live",
       "url": "https://www.theguardian.com/football/live/2026/nov/29/merseyside-derby-buildup-and-arsenal-face-off-with-manchester-city-matchday-live",
       "source": "The Guardian Football",
-      "published": "Sun, 29 Nov 2026 09:45:01 GMT"
+      "published": "Sun, 29 Nov 2026 10:40:26 GMT"
     },
     {
       "title": "‘Everyone feels the pressure’: Pochettino admits relegation fears affecting United",
@@ -664,6 +652,18 @@
       "url": "https://www.theguardian.com/info/2022/nov/14/football-daily-email-sign-up",
       "source": "The Guardian Football",
       "published": "Mon, 14 Nov 2022 09:05:50 GMT"
+    },
+    {
+      "title": "Sky still the limit for Wrexham - Parkin",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx7v21l9mgpzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sat, 28 Nov 2026 18:11:38 GMT"
+    },
+    {
+      "title": "Everton v Liverpool: Premier League – live",
+      "url": "https://www.theguardian.com/football/live/2026/nov/29/everton-v-liverpool-premier-league-live",
+      "source": "The Guardian Football",
+      "published": "Sun, 29 Nov 2026 10:35:14 GMT"
     }
   ]
 }
