@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T23:52:37.672516+00:00",
+  "last_updated": "2026-11-29T01:23:37.413849+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,24 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Man Utd trigger Fernandes' one-year contract extension",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6d91j5geepqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 28 Nov 2026 10:28:36 GMT"
-    },
-    {
-      "title": "'I am not a magician' - what can Maresca's Man City learn from watertight Arsenal?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cknv47dee54zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Fri, 27 Nov 2026 14:37:58 GMT"
-    },
-    {
-      "title": "Falkirk chase seven in a row at Rangers & Celtic visit Hearts",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6x2wx4e90jeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Fri, 27 Nov 2026 14:37:51 GMT"
-    },
     {
       "title": "Iordanescu ready for Watford 'challenge'",
       "url": "https://www.bbc.co.uk/sport/football/articles/cw7726543kyzo?at_medium=RSS&at_campaign=rss",
@@ -664,6 +646,24 @@
       "url": "https://www.theguardian.com/football/2026/nov/25/alejandro-garnacho-aston-villa-loanees-unai-emery",
       "source": "The Guardian Football",
       "published": "Wed, 25 Nov 2026 17:00:31 GMT"
+    },
+    {
+      "title": "How 'clever' Damsgaard picked apart Man Utd",
+      "url": "https://www.bbc.co.uk/sport/football/videos/crlyeqw8ve0lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 29 Nov 2026 00:02:01 GMT"
+    },
+    {
+      "title": "What Farke is doing right at Leeds United",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq7420v0ene3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 29 Nov 2026 00:02:04 GMT"
+    },
+    {
+      "title": "Ross County have 102 goals and British football’s best start but is it a fairytale?",
+      "url": "https://www.theguardian.com/football/2026/nov/27/ross-county-british-football-best-start-102-goals",
+      "source": "The Guardian Football",
+      "published": "Fri, 27 Nov 2026 12:00:10 GMT"
     }
   ]
 }
