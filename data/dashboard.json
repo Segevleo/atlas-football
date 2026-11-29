@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T22:57:09.549667+00:00",
+  "last_updated": "2026-11-29T23:55:54.794962+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,18 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Sean Longstaff double fires Leeds past overwhelmed Coventry",
-      "url": "https://www.theguardian.com/football/2026/nov/28/leeds-coventry-premier-league-match-report",
-      "source": "The Guardian Football",
-      "published": "Sat, 28 Nov 2026 16:54:51 GMT"
-    },
-    {
-      "title": "European football: Kimmich red card for hair pull in goalless draw caps Bayern’s bad week",
-      "url": "https://www.theguardian.com/football/2026/nov/28/european-football-hamburg-bayern-munich-lazio-inter-real-madrid-psg",
-      "source": "The Guardian Football",
-      "published": "Sat, 28 Nov 2026 19:59:41 GMT"
-    },
     {
       "title": "From jeers to European dreams - how Farke transformed Leeds",
       "url": "https://www.bbc.co.uk/sport/football/articles/c60rk07wp22vo?at_medium=RSS&at_campaign=rss",
@@ -576,10 +564,10 @@
       "published": "Sun, 29 Nov 2026 15:54:34 GMT"
     },
     {
-      "title": "European football: Raphinha scores hat-trick as five-star Barcelona thrash Deportivo",
+      "title": "European football: Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss",
       "url": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund",
       "source": "The Guardian Football",
-      "published": "Sun, 29 Nov 2026 17:42:42 GMT"
+      "published": "Sun, 29 Nov 2026 23:09:40 GMT"
     },
     {
       "title": "Arsenal not at their best - but do they have realistic title rivals?",
@@ -664,6 +652,18 @@
       "url": "https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-viktor-gyokeres-handball-penalty-premier-league",
       "source": "The Guardian Football",
       "published": "Sun, 29 Nov 2026 21:50:01 GMT"
+    },
+    {
+      "title": "Has Scotland got another three-team title race on its hands?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6y490y2j0vjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 29 Nov 2026 23:16:23 GMT"
+    },
+    {
+      "title": "Manchester United mauled by Brentford in Pochettino’s ugly Old Trafford debut",
+      "url": "https://www.theguardian.com/football/2026/nov/28/manchester-united-brentford-premier-league-match-report",
+      "source": "The Guardian Football",
+      "published": "Sat, 28 Nov 2026 17:03:40 GMT"
     }
   ]
 }
