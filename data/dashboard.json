@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T08:59:36.951353+00:00",
+  "last_updated": "2026-11-29T10:00:10.850463+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,12 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Football Daily | Watford, the Pozzos and the hottest managerial seat in the game",
-      "url": "https://www.theguardian.com/football/2026/nov/27/watford-hottest-managerial-seat-pozzos-football-daily-newsletter",
-      "source": "The Guardian Football",
-      "published": "Fri, 27 Nov 2026 16:36:35 GMT"
-    },
     {
       "title": "Nations Championship finale, Merseyside derby and Qatar GP – follow with us",
       "url": "https://www.theguardian.com/sport/2026/nov/27/nations-championship-finale-merseyside-derby-and-qatar-gp-follow-with-us",
@@ -651,7 +645,7 @@
       "title": "Merseyside derby buildup and Arsenal face off with Manchester City – matchday live",
       "url": "https://www.theguardian.com/football/live/2026/nov/29/merseyside-derby-buildup-and-arsenal-face-off-with-manchester-city-matchday-live",
       "source": "The Guardian Football",
-      "published": "Sun, 29 Nov 2026 08:41:15 GMT"
+      "published": "Sun, 29 Nov 2026 09:45:01 GMT"
     },
     {
       "title": "‘Everyone feels the pressure’: Pochettino admits relegation fears affecting United",
@@ -664,6 +658,12 @@
       "url": "https://www.theguardian.com/football/2026/nov/29/jack-wilshere-aaron-ramsey-luton-oxford-league-one",
       "source": "The Guardian Football",
       "published": "Sun, 29 Nov 2026 07:55:03 GMT"
+    },
+    {
+      "title": "Sign up for the Football Daily newsletter: our free football email",
+      "url": "https://www.theguardian.com/info/2022/nov/14/football-daily-email-sign-up",
+      "source": "The Guardian Football",
+      "published": "Mon, 14 Nov 2022 09:05:50 GMT"
     }
   ]
 }
