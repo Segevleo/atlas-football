@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T14:15:21.573222+00:00",
+  "last_updated": "2026-11-29T14:59:40.105118+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,36 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Gibbs-White stars, Fofana struggles - player ratings for Forest v Chelsea",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmwy85xxjgxvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Fri, 27 Nov 2026 21:59:48 GMT"
-    },
-    {
-      "title": "'You're not welcome here' - fans turn on Fofana as Chelsea lose again",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmqlqeqd4wg5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Fri, 27 Nov 2026 21:31:54 GMT"
-    },
-    {
-      "title": "Celtic defend head of security amid Green Brigade row",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck1ewjw1qqn7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Fri, 27 Nov 2026 21:50:01 GMT"
-    },
-    {
-      "title": "Champions League to be a factor in Paz move - Saturday's gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqvg23jg6x78o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Fri, 27 Nov 2026 21:19:27 GMT"
-    },
-    {
-      "title": "Sign up for the Moving the Goalposts newsletter: our free women’s football email",
-      "url": "https://www.theguardian.com/football/2022/mar/22/sign-up-for-our-new-womens-football-newsletter-moving-the-goalposts",
-      "source": "The Guardian Football",
-      "published": "Tue, 22 Mar 2022 16:57:35 GMT"
-    },
     {
       "title": "Gibbs-White scores twice as Forest beat struggling Chelsea",
       "url": "https://www.bbc.co.uk/sport/football/videos/cm5y10n8e737o?at_medium=RSS&at_campaign=rss",
@@ -657,13 +627,43 @@
       "title": "Brighton v Newcastle, Sunderland v Tottenham, and more: Premier League – live",
       "url": "https://www.theguardian.com/football/live/2026/nov/29/brighton-v-newcastle-sunderland-v-tottenham-and-more-premier-league-live",
       "source": "The Guardian Football",
-      "published": "Sun, 29 Nov 2026 13:54:13 GMT"
+      "published": "Sun, 29 Nov 2026 14:50:14 GMT"
     },
     {
       "title": "Who had a game to forget? - player ratings for Everton v Liverpool",
       "url": "https://www.bbc.co.uk/sport/football/articles/cv62pzkpdklgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport Football",
       "published": "Sun, 29 Nov 2026 13:53:50 GMT"
+    },
+    {
+      "title": "Point not good enough for Liverpool - Iraola",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqd01d9k4k0zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 29 Nov 2026 14:45:28 GMT"
+    },
+    {
+      "title": "Moyes praises 'excellent' Everton players after derby draw",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c50mdlepwvg4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 29 Nov 2026 14:51:19 GMT"
+    },
+    {
+      "title": "Everton battle back to draw with Liverpool in frantic Merseyside derby",
+      "url": "https://www.theguardian.com/football/2026/nov/29/everton-liverpool-premier-league-match-report",
+      "source": "The Guardian Football",
+      "published": "Sun, 29 Nov 2026 14:08:52 GMT"
+    },
+    {
+      "title": "Swansea soar to take south Wales derby spoils and leave Cardiff flagging",
+      "url": "https://www.theguardian.com/football/2026/nov/29/swansea-cardiff-championship-match-report",
+      "source": "The Guardian Football",
+      "published": "Sun, 29 Nov 2026 14:05:34 GMT"
+    },
+    {
+      "title": "Why have things started to go wrong for Manchester City under Enzo Maresca?",
+      "url": "https://www.theguardian.com/football/2026/nov/27/why-things-started-go-wrong-manchester-city-under-enzo-maresca",
+      "source": "The Guardian Football",
+      "published": "Fri, 27 Nov 2026 20:00:19 GMT"
     }
   ]
 }
