@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T17:54:57.927139+00:00",
+  "last_updated": "2026-11-29T19:03:47.496685+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,30 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "How dad's embarrassment was making of Gross at Brighton",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm3egnw0y0d0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 28 Nov 2026 07:25:04 GMT"
-    },
-    {
-      "title": "Sutton's predictions v Kings of Leon drummer Nathan Followill",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c3n0l29lrr27o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Thu, 26 Nov 2026 15:01:48 GMT"
-    },
-    {
-      "title": "I watched every Brighton game at Dortmund - Gross",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cw5y1e747375o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 28 Nov 2026 07:29:50 GMT"
-    },
-    {
-      "title": "Gary Speed: 15 Years On",
-      "url": "https://www.bbc.co.uk/sounds/play/m0011xv1?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Fri, 27 Nov 2026 01:29:00 GMT"
-    },
     {
       "title": "Manchester United v Brentford buildup, Premier League news and more – matchday live",
       "url": "https://www.theguardian.com/football/live/2026/nov/28/manchester-united-v-brentford-buildup-premier-league-news-and-more-matchday-live",
@@ -564,10 +540,10 @@
       "published": "Sun, 29 Nov 2026 14:59:24 GMT"
     },
     {
-      "title": "Arsenal v Manchester City: Premier League – live",
+      "title": "Arsenal 2-2 Manchester City: Premier League – live",
       "url": "https://www.theguardian.com/football/live/2026/nov/29/arsenal-v-manchester-city-premier-league-live-score-updates",
       "source": "The Guardian Football",
-      "published": "Sun, 29 Nov 2026 17:48:31 GMT"
+      "published": "Sun, 29 Nov 2026 18:45:47 GMT"
     },
     {
       "title": "Police called to Manchester United’s training ground after fan protest",
@@ -606,7 +582,7 @@
       "published": "Sun, 29 Nov 2026 16:25:20 GMT"
     },
     {
-      "title": "McBurnie on target again for Hull to give Crystal Palace and Frank that sinking feeling",
+      "title": "McBurnie on target again for Hull to give Crystal Palace and Frank sinking feeling",
       "url": "https://www.theguardian.com/football/2026/nov/29/crystal-palace-hull-premier-league-match-report",
       "source": "The Guardian Football",
       "published": "Sun, 29 Nov 2026 16:17:49 GMT"
@@ -664,6 +640,30 @@
       "url": "https://www.theguardian.com/sport/2025/oct/01/sign-up-to-the-sport-in-focus-newsletter-the-sporting-week-in-photos",
       "source": "The Guardian Football",
       "published": "Wed, 01 Oct 2025 11:00:23 GMT"
+    },
+    {
+      "title": "Brilliant Bouaddi and Anderson impress - Arsenal v Man City player ratings",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqn7060pjkreo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 29 Nov 2026 18:34:56 GMT"
+    },
+    {
+      "title": "Palace 'embarrassing' in defeat but can they turn it around?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqgm3x7yv937o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 29 Nov 2026 18:08:47 GMT"
+    },
+    {
+      "title": "Bayern keeper Neuer to retire at end of season",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkglmzxzx2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 29 Nov 2026 17:58:44 GMT"
+    },
+    {
+      "title": "Manchester United held in Lisbon: is Mauricio Pochettino just unlucky? | Football Weekly",
+      "url": "https://www.theguardian.com/football/video/2026/nov/26/manchester-united-held-in-lisbon-is-mauricio-pochettino-just-unlucky-football-weekly",
+      "source": "The Guardian Football",
+      "published": "Thu, 26 Nov 2026 12:36:31 GMT"
     }
   ]
 }
