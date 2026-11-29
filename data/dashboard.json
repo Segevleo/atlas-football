@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T11:56:55.893773+00:00",
+  "last_updated": "2026-11-29T13:11:27.746972+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,24 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Search for next USMNT head coach needs to prioritize competence over fame",
-      "url": "https://www.theguardian.com/football/2026/nov/25/usmnt-head-coach-search",
-      "source": "The Guardian Football",
-      "published": "Wed, 25 Nov 2026 10:00:12 GMT"
-    },
-    {
-      "title": "Nottingham Forest v Chelsea: Premier League – live",
-      "url": "https://www.theguardian.com/football/live/2026/nov/27/nottingham-forest-v-chelsea-premier-league-live",
-      "source": "The Guardian Football",
-      "published": "Fri, 27 Nov 2026 21:54:46 GMT"
-    },
-    {
-      "title": "Football Daily",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pqb0nm?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Fri, 27 Nov 2026 20:47:00 GMT"
-    },
     {
       "title": "Why have things started to go wrong for Manchester City under Enzo Maresca?",
       "url": "https://www.theguardian.com/football/2026/nov/27/why-things-started-go-wrong-manchester-city-under-enzo-maresca",
@@ -345,7 +327,7 @@
       "title": "Ashley Cole holds talks with Bristol Rovers for first management job in England",
       "url": "https://www.theguardian.com/football/2026/nov/28/ashley-cole-bristol-rovers-manager-steve-evans-league-two",
       "source": "The Guardian Football",
-      "published": "Sat, 28 Nov 2026 15:29:35 GMT"
+      "published": "Sun, 29 Nov 2026 12:57:56 GMT"
     },
     {
       "title": "Championship roundup: West Ham end winless run but lose Bowen to injury",
@@ -657,13 +639,31 @@
       "title": "Everton v Liverpool: Premier League – live",
       "url": "https://www.theguardian.com/football/live/2026/nov/29/everton-v-liverpool-premier-league-live",
       "source": "The Guardian Football",
-      "published": "Sun, 29 Nov 2026 11:43:24 GMT"
+      "published": "Sun, 29 Nov 2026 12:49:41 GMT"
     },
     {
       "title": "Stopping Pajor key to Republic of Ireland World Cup hopes",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2dx3qxzyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport Football",
       "published": "Sun, 29 Nov 2026 08:51:18 GMT"
+    },
+    {
+      "title": "Arsenal keeper Raya awaits medical clearance to face Man City",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwdd1mvgv188o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 29 Nov 2026 11:54:40 GMT"
+    },
+    {
+      "title": "Bristol Rovers sack Evans after latest home defeat",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwkgry7e4g39o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 29 Nov 2026 12:03:04 GMT"
+    },
+    {
+      "title": "Brighton v Newcastle, Sunderland v Tottenham, and more: Premier League – live",
+      "url": "https://www.theguardian.com/football/live/2026/nov/29/brighton-v-newcastle-sunderland-v-tottenham-and-more-premier-league-live",
+      "source": "The Guardian Football",
+      "published": "Sun, 29 Nov 2026 12:50:25 GMT"
     }
   ]
 }
