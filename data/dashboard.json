@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T06:12:07.068084+00:00",
+  "last_updated": "2026-11-29T07:25:11.716832+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,24 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Iordanescu ready for Watford 'challenge'",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw7726543kyzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Fri, 27 Nov 2026 13:58:15 GMT"
-    },
-    {
-      "title": "The local boy aiming to be at the heart of Cardiff's derby aims",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq23jpng4gy9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Fri, 27 Nov 2026 13:16:05 GMT"
-    },
-    {
-      "title": "French and Bulgarian presidents condemn violence at Marseille v Levski Europa League game",
-      "url": "https://www.theguardian.com/football/2026/nov/27/french-bulgarian-presidents-emmanuel-macron-iliana-iotova-condemn-violence-marseille-levski-sofia-europa-league",
-      "source": "The Guardian Football",
-      "published": "Fri, 27 Nov 2026 13:58:00 GMT"
-    },
     {
       "title": "Oliver Glasner criticises Nottingham Forest players for not learning English",
       "url": "https://www.theguardian.com/football/2026/nov/25/oliver-glasner-criticises-nottingham-forest-for-not-making-players-learn-english",
@@ -363,7 +345,7 @@
       "title": "How Cardiff are changing Swansea derby narrative",
       "url": "https://www.bbc.co.uk/sport/football/articles/c6174nyvq2evo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport Football",
-      "published": "Sat, 28 Nov 2026 10:07:52 GMT"
+      "published": "Sun, 29 Nov 2026 05:52:23 GMT"
     },
     {
       "title": "Will 2024 version of Palmer ever re-emerge for Chelsea?",
@@ -384,7 +366,7 @@
       "published": "Thu, 26 Nov 2026 20:00:44 GMT"
     },
     {
-      "title": "Work in progress but Liverpool find belief again with Iraola",
+      "title": "Derby day arrives as Liverpool find belief again with Iraola",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmn4k7vdqx4vo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport Football",
       "published": "Sun, 29 Nov 2026 06:08:23 GMT"
@@ -664,6 +646,24 @@
       "url": "https://www.theguardian.com/football/2026/nov/27/ross-county-british-football-best-start-102-goals",
       "source": "The Guardian Football",
       "published": "Fri, 27 Nov 2026 12:00:10 GMT"
+    },
+    {
+      "title": "Arsenal v Man City: The title showdown that probably doesn't matter",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 29 Nov 2026 06:25:57 GMT"
+    },
+    {
+      "title": "Why counter-attacks will be crucial for Man City against Arsenal - Pulis",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60md827w38mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 29 Nov 2026 06:51:26 GMT"
+    },
+    {
+      "title": "Who am I? Guess Premier League star No 132",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8r4ge25eg30o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 29 Nov 2026 07:17:23 GMT"
     }
   ]
 }
