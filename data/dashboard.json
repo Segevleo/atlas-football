@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T20:03:42.893994+00:00",
+  "last_updated": "2026-11-29T20:58:13.453659+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,48 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Manchester United v Brentford, Leeds v Coventry and more: Saturday football clockwatch – live",
-      "url": "https://www.theguardian.com/football/live/2026/nov/28/manchester-united-v-brentford-leeds-v-coventry-and-more-saturday-football-clockwatch-live",
-      "source": "The Guardian Football",
-      "published": "Sat, 28 Nov 2026 16:50:07 GMT"
-    },
-    {
-      "title": "Ashley Cole holds talks with Bristol Rovers for first management job in England",
-      "url": "https://www.theguardian.com/football/2026/nov/28/ashley-cole-bristol-rovers-manager-steve-evans-league-two",
-      "source": "The Guardian Football",
-      "published": "Sun, 29 Nov 2026 12:57:56 GMT"
-    },
-    {
-      "title": "Championship roundup: West Ham end winless run but lose Bowen to injury",
-      "url": "https://www.theguardian.com/football/2026/nov/28/championship-roundup-norwichs-clement-sent-off-in-bad-tempered-preston-draw",
-      "source": "The Guardian Football",
-      "published": "Sat, 28 Nov 2026 17:32:46 GMT"
-    },
-    {
-      "title": "Ipswich Town v Aston Villa: Premier League – live",
-      "url": "https://www.theguardian.com/football/live/2026/nov/28/ipswich-town-v-aston-villa-premier-league-live",
-      "source": "The Guardian Football",
-      "published": "Sat, 28 Nov 2026 18:49:39 GMT"
-    },
-    {
-      "title": "Whose Man Utd days look numbered? Player ratings v Brentford",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6x2wjegj9nko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 28 Nov 2026 17:04:43 GMT"
-    },
-    {
-      "title": "Difficult to be positive after Brentford loss - Pochettino",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmlyd70nd775o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 28 Nov 2026 17:42:12 GMT"
-    },
-    {
-      "title": "Europe-chasing Leeds can 'dream big' - Farke",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cwdr1k85kgexo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 28 Nov 2026 17:23:45 GMT"
-    },
     {
       "title": "4-0 win over Man Utd a 'surreal' feeling - Andrews",
       "url": "https://www.bbc.co.uk/sport/football/videos/cq36gj9x0kn9o?at_medium=RSS&at_campaign=rss",
@@ -528,10 +486,10 @@
       "published": "Wed, 02 Sep 2026 08:30:27 GMT"
     },
     {
-      "title": "When is a hair pull not a hair pull? Why Timber didn't see red for Arsenal",
+      "title": "Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
       "url": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport Football",
-      "published": "Sun, 29 Nov 2026 17:52:23 GMT"
+      "published": "Sun, 29 Nov 2026 20:44:18 GMT"
     },
     {
       "title": "Wasteful, ill-disciplined Sunderland are own worst enemies",
@@ -664,6 +622,48 @@
       "url": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund",
       "source": "The Guardian Football",
       "published": "Sun, 29 Nov 2026 17:42:42 GMT"
+    },
+    {
+      "title": "Arsenal not at their best - but do they have realistic title rivals?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmq8l3xvp0vdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 29 Nov 2026 20:30:23 GMT"
+    },
+    {
+      "title": "Holders Celtic drawn with Motherwell in Scottish Cup",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cme39x1pp297o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 29 Nov 2026 20:20:27 GMT"
+    },
+    {
+      "title": "Raphinha scores hat-trick in five-star Barcelona win",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c804wgpyddzqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 29 Nov 2026 20:12:13 GMT"
+    },
+    {
+      "title": "Will 2024 version of Palmer ever re-emerge for Chelsea?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwzd9yj44190o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sat, 28 Nov 2026 11:53:00 GMT"
+    },
+    {
+      "title": "The Renéessance is over but Arsenal’s chaotic cycle will go on without further change | Suzanne Wrack",
+      "url": "https://www.theguardian.com/football/2026/nov/28/renee-slegers-arsenal-womens-super-league",
+      "source": "The Guardian Football",
+      "published": "Sat, 28 Nov 2026 08:00:33 GMT"
+    },
+    {
+      "title": "Jørgen Strand Larsen: ‘Dad and I have been best mates since I was a kid – that’s not going to change’",
+      "url": "https://www.theguardian.com/football/2026/nov/28/jorgen-strand-larsen-cancer-crystal-place-father-norway",
+      "source": "The Guardian Football",
+      "published": "Sat, 28 Nov 2026 12:15:28 GMT"
+    },
+    {
+      "title": "Éric Cantona: ‘If I regret something about the kung fu kick, it’s that I would love to kick him in another place’",
+      "url": "https://www.theguardian.com/football/2026/nov/26/eric-cantona-interview-new-documentary",
+      "source": "The Guardian Football",
+      "published": "Thu, 26 Nov 2026 20:00:44 GMT"
     }
   ]
 }
