@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T10:59:06.033755+00:00",
+  "last_updated": "2026-11-29T11:56:55.893773+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,12 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Manchester United extend Fernandes contract until 2028 to stop free transfer",
-      "url": "https://www.theguardian.com/football/2026/nov/27/manchester-united-bruno-fernandes-contract-2028-activate-option-mauricio-pochettino",
-      "source": "The Guardian Football",
-      "published": "Fri, 27 Nov 2026 15:29:41 GMT"
-    },
     {
       "title": "Search for next USMNT head coach needs to prioritize competence over fame",
       "url": "https://www.theguardian.com/football/2026/nov/25/usmnt-head-coach-search",
@@ -633,7 +627,7 @@
       "title": "Arsenal face off with Manchester City on big day in the Premier League – matchday live",
       "url": "https://www.theguardian.com/football/live/2026/nov/29/merseyside-derby-buildup-and-arsenal-face-off-with-manchester-city-matchday-live",
       "source": "The Guardian Football",
-      "published": "Sun, 29 Nov 2026 10:40:26 GMT"
+      "published": "Sun, 29 Nov 2026 11:38:12 GMT"
     },
     {
       "title": "‘Everyone feels the pressure’: Pochettino admits relegation fears affecting United",
@@ -663,7 +657,13 @@
       "title": "Everton v Liverpool: Premier League – live",
       "url": "https://www.theguardian.com/football/live/2026/nov/29/everton-v-liverpool-premier-league-live",
       "source": "The Guardian Football",
-      "published": "Sun, 29 Nov 2026 10:35:14 GMT"
+      "published": "Sun, 29 Nov 2026 11:43:24 GMT"
+    },
+    {
+      "title": "Stopping Pajor key to Republic of Ireland World Cup hopes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2dx3qxzyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 29 Nov 2026 08:51:18 GMT"
     }
   ]
 }
