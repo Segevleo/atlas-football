@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T14:59:40.105118+00:00",
+  "last_updated": "2026-11-29T15:55:35.102426+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,42 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Gibbs-White scores twice as Forest beat struggling Chelsea",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cm5y10n8e737o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Fri, 27 Nov 2026 22:30:22 GMT"
-    },
-    {
-      "title": "Chelsea must stick together in 'difficult moment' - Alonso",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgpj5xn0do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Fri, 27 Nov 2026 22:45:22 GMT"
-    },
-    {
-      "title": "Bremen fight back to earn draw in six-goal thriller",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cm0qjlq19qw3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Fri, 27 Nov 2026 22:37:16 GMT"
-    },
-    {
-      "title": "Glasner praises 'smart' Igor Jesus after Chelsea win",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ck7v2lpe2rpgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Fri, 27 Nov 2026 22:47:57 GMT"
-    },
-    {
-      "title": "Gibbs-White and Igor Jesus fire Nottingham Forest past shaky Chelsea",
-      "url": "https://www.theguardian.com/football/2026/nov/27/nottingham-forest-chelsea-premier-league-match-report",
-      "source": "The Guardian Football",
-      "published": "Fri, 27 Nov 2026 22:10:35 GMT"
-    },
-    {
-      "title": "Spygate tensions erupt at Southampton after Finn Azaz’s cry-baby celebration riles Boro",
-      "url": "https://www.theguardian.com/football/2026/nov/27/southampton-middlesbrough-championship-match-report-spygate-finn-azaz",
-      "source": "The Guardian Football",
-      "published": "Fri, 27 Nov 2026 22:11:28 GMT"
-    },
     {
       "title": "Arteta sets Arsenal 100-point Premier League target to emulate Manchester City",
       "url": "https://www.theguardian.com/football/2026/nov/27/arteta-sets-arsenal-100-point-premier-league-target-to-emulate-manchester-city",
@@ -618,7 +582,7 @@
       "published": "Sun, 29 Nov 2026 11:54:40 GMT"
     },
     {
-      "title": "Bristol Rovers sack Evans after latest home defeat",
+      "title": "Bristol Rovers part company with boss Evans",
       "url": "https://www.bbc.co.uk/sport/football/articles/cwkgry7e4g39o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport Football",
       "published": "Sun, 29 Nov 2026 12:03:04 GMT"
@@ -627,7 +591,7 @@
       "title": "Brighton v Newcastle, Sunderland v Tottenham, and more: Premier League – live",
       "url": "https://www.theguardian.com/football/live/2026/nov/29/brighton-v-newcastle-sunderland-v-tottenham-and-more-premier-league-live",
       "source": "The Guardian Football",
-      "published": "Sun, 29 Nov 2026 14:50:14 GMT"
+      "published": "Sun, 29 Nov 2026 15:50:06 GMT"
     },
     {
       "title": "Who had a game to forget? - player ratings for Everton v Liverpool",
@@ -664,6 +628,42 @@
       "url": "https://www.theguardian.com/football/2026/nov/27/why-things-started-go-wrong-manchester-city-under-enzo-maresca",
       "source": "The Guardian Football",
       "published": "Fri, 27 Nov 2026 20:00:19 GMT"
+    },
+    {
+      "title": "Dewsbury-Hall is Everton's jewel - but will he ever play for England?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2r22dpg1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 29 Nov 2026 15:43:50 GMT"
+    },
+    {
+      "title": "'100% sure there was contact' - Bellingham denies diving",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2xrx3ex90o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 29 Nov 2026 15:11:52 GMT"
+    },
+    {
+      "title": "Police at Man Utd training ground over fan protest",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyklkdkg3eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 29 Nov 2026 14:59:24 GMT"
+    },
+    {
+      "title": "Arsenal v Manchester City: Premier League – live",
+      "url": "https://www.theguardian.com/football/live/2026/nov/29/arsenal-v-manchester-city-premier-league-live-score-updates",
+      "source": "The Guardian Football",
+      "published": "Sun, 29 Nov 2026 15:48:23 GMT"
+    },
+    {
+      "title": "Police called to Manchester United’s training ground after fan protest",
+      "url": "https://www.theguardian.com/football/2026/nov/29/police-called-manchester-united-training-ground-fan-protest",
+      "source": "The Guardian Football",
+      "published": "Sun, 29 Nov 2026 15:20:07 GMT"
+    },
+    {
+      "title": "Sign up for the Moving the Goalposts newsletter: our free women’s football email",
+      "url": "https://www.theguardian.com/football/2022/mar/22/sign-up-for-our-new-womens-football-newsletter-moving-the-goalposts",
+      "source": "The Guardian Football",
+      "published": "Tue, 22 Mar 2022 16:57:35 GMT"
     }
   ]
 }
