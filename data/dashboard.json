@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T23:55:54.794962+00:00",
+  "last_updated": "2026-11-30T01:30:07.658561+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,42 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "From jeers to European dreams - how Farke transformed Leeds",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c60rk07wp22vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 28 Nov 2026 18:51:44 GMT"
-    },
-    {
-      "title": "‘It threw me off my bowling a bit’: Isobel Goodwin living dream after England callup",
-      "url": "https://www.theguardian.com/football/2026/nov/25/isobel-goodwin-england-callup-london-city-lionesses-bowling",
-      "source": "The Guardian Football",
-      "published": "Wed, 25 Nov 2026 12:24:49 GMT"
-    },
-    {
-      "title": "Women’s transfer window summer 2026: all deals from world’s top six leagues",
-      "url": "https://www.theguardian.com/football/ng-interactive/2026/sep/01/womens-transfer-window-summer-2026-all-deals-from-worlds-top-six-leagues",
-      "source": "The Guardian Football",
-      "published": "Tue, 22 Sep 2026 08:59:39 GMT"
-    },
-    {
-      "title": "Men’s transfer window summer 2026: all deals from Europe’s top five leagues",
-      "url": "https://www.theguardian.com/football/ng-interactive/2026/sep/01/mens-transfer-window-summer-2026-all-deals-from-europes-top-five-leagues",
-      "source": "The Guardian Football",
-      "published": "Tue, 01 Sep 2026 12:12:32 GMT"
-    },
-    {
-      "title": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 28 Nov 2026 19:36:59 GMT"
-    },
-    {
-      "title": "Brentford aim for 'special things' after ending 89-year Old Trafford wait",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm782446d9n6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 28 Nov 2026 19:39:15 GMT"
-    },
     {
       "title": "Lens striker Sima scores five goals in 38 minutes",
       "url": "https://www.bbc.co.uk/sport/football/articles/cw05399rqzqvo?at_medium=RSS&at_campaign=rss",
@@ -664,6 +628,42 @@
       "url": "https://www.theguardian.com/football/2026/nov/28/manchester-united-brentford-premier-league-match-report",
       "source": "The Guardian Football",
       "published": "Sat, 28 Nov 2026 17:03:40 GMT"
+    },
+    {
+      "title": "'Clear as day!' - pundits baffled by Gyokeres handball call",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck4gnjw29lw8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Mon, 30 Nov 2026 00:05:03 GMT"
+    },
+    {
+      "title": "Did Gabriel foul Donnarumma on Arsenal equaliser?",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2mx322z5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Mon, 30 Nov 2026 00:05:05 GMT"
+    },
+    {
+      "title": "Did 'brilliant' Maddison mean to score direct from corner?",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c9zr51lmpj88o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Mon, 30 Nov 2026 00:21:19 GMT"
+    },
+    {
+      "title": "Elliot Anderson says Arsenal ‘protected’ by officials after City denied late penalty",
+      "url": "https://www.theguardian.com/football/2026/nov/29/elliot-anderson-says-arsenal-protected-by-officials-after-manchester-city-denied-late-penalty",
+      "source": "The Guardian Football",
+      "published": "Sun, 29 Nov 2026 21:20:44 GMT"
+    },
+    {
+      "title": "Sean Longstaff double fires Leeds past overwhelmed Coventry",
+      "url": "https://www.theguardian.com/football/2026/nov/28/leeds-coventry-premier-league-match-report",
+      "source": "The Guardian Football",
+      "published": "Sat, 28 Nov 2026 16:54:51 GMT"
+    },
+    {
+      "title": "European football: Kimmich red card for hair pull in goalless draw caps Bayern’s bad week",
+      "url": "https://www.theguardian.com/football/2026/nov/28/european-football-hamburg-bayern-munich-lazio-inter-real-madrid-psg",
+      "source": "The Guardian Football",
+      "published": "Sat, 28 Nov 2026 19:59:41 GMT"
     }
   ]
 }
