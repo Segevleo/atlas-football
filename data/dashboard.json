@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T20:12:24.787815+00:00",
+  "last_updated": "2026-12-01T22:05:02.132402+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,48 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "European football: Kimmich red card for hair pull in goalless draw caps Bayern’s bad week",
-      "url": "https://www.theguardian.com/football/2026/nov/28/european-football-hamburg-bayern-munich-lazio-inter-real-madrid-psg",
-      "source": "The Guardian Football",
-      "published": "Sat, 28 Nov 2026 19:59:41 GMT"
-    },
-    {
-      "title": "Women’s transfer window summer 2026: all deals from world’s top six leagues",
-      "url": "https://www.theguardian.com/football/ng-interactive/2026/sep/01/womens-transfer-window-summer-2026-all-deals-from-worlds-top-six-leagues",
-      "source": "The Guardian Football",
-      "published": "Tue, 22 Sep 2026 08:59:39 GMT"
-    },
-    {
-      "title": "Men’s transfer window summer 2026: all deals from Europe’s top five leagues",
-      "url": "https://www.theguardian.com/football/ng-interactive/2026/sep/01/mens-transfer-window-summer-2026-all-deals-from-europes-top-five-leagues",
-      "source": "The Guardian Football",
-      "published": "Tue, 01 Sep 2026 12:12:32 GMT"
-    },
-    {
-      "title": "Who am I? Plus today's other quizzes",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmp3vep47pk0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Mon, 30 Nov 2026 06:13:33 GMT"
-    },
-    {
-      "title": "Football Daily",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pqk4wf?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Mon, 30 Nov 2026 01:06:00 GMT"
-    },
-    {
-      "title": "Championship roundup: West Ham end winless run but lose Bowen to injury",
-      "url": "https://www.theguardian.com/football/2026/nov/28/championship-roundup-norwichs-clement-sent-off-in-bad-tempered-preston-draw",
-      "source": "The Guardian Football",
-      "published": "Sat, 28 Nov 2026 17:32:46 GMT"
-    },
-    {
-      "title": "‘It threw me off my bowling a bit’: Isobel Goodwin living dream after England callup",
-      "url": "https://www.theguardian.com/football/2026/nov/25/isobel-goodwin-england-callup-london-city-lionesses-bowling",
-      "source": "The Guardian Football",
-      "published": "Wed, 25 Nov 2026 12:24:49 GMT"
-    },
     {
       "title": "Brazil legend Neymar passes 500 career goals",
       "url": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
@@ -664,6 +622,48 @@
       "url": "https://www.theguardian.com/football/2026/nov/26/eric-cantona-interview-new-documentary",
       "source": "The Guardian Football",
       "published": "Thu, 26 Nov 2026 20:00:44 GMT"
+    },
+    {
+      "title": "Have England made most of lengthy World Cup qualification?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckyvdgp70qllo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Tue, 01 Dec 2026 21:38:17 GMT"
+    },
+    {
+      "title": "Republic of Ireland's first-leg display 'deserves credit' - Ward",
+      "url": "https://www.bbc.co.uk/sport/articles/cwvg2k15nve0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Tue, 01 Dec 2026 21:24:15 GMT"
+    },
+    {
+      "title": "Freedman in talks over Forest sporting director job",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c65y190e0rnmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Tue, 01 Dec 2026 20:55:47 GMT"
+    },
+    {
+      "title": "Football Daily",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pqxdqh?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Tue, 01 Dec 2026 20:11:00 GMT"
+    },
+    {
+      "title": "Norway comeback sinks Wales in World Cup play-off",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c51k9p48l1zko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Tue, 01 Dec 2026 21:39:47 GMT"
+    },
+    {
+      "title": "'Clear as day!' - pundits baffled by Gyokeres handball call",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck4gnjw29lw8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Mon, 30 Nov 2026 00:05:03 GMT"
+    },
+    {
+      "title": "Did Gabriel foul Donnarumma on Arsenal equaliser?",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2mx322z5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Mon, 30 Nov 2026 00:05:05 GMT"
     }
   ]
 }
