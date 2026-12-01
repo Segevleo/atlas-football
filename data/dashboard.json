@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T18:08:10.688812+00:00",
+  "last_updated": "2026-12-01T20:12:24.787815+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,48 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Has Scotland got another three-team title race on its hands?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6y490y2j0vjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sun, 29 Nov 2026 23:16:23 GMT"
-    },
-    {
-      "title": "Manchester United mauled by Brentford in Pochettino’s ugly Old Trafford debut",
-      "url": "https://www.theguardian.com/football/2026/nov/28/manchester-united-brentford-premier-league-match-report",
-      "source": "The Guardian Football",
-      "published": "Sat, 28 Nov 2026 17:03:40 GMT"
-    },
-    {
-      "title": "'Clear as day!' - pundits baffled by Gyokeres handball call",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ck4gnjw29lw8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Mon, 30 Nov 2026 00:05:03 GMT"
-    },
-    {
-      "title": "Did Gabriel foul Donnarumma on Arsenal equaliser?",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2mx322z5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Mon, 30 Nov 2026 00:05:05 GMT"
-    },
-    {
-      "title": "Did 'brilliant' Maddison mean to score direct from corner?",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c9zr51lmpj88o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Mon, 30 Nov 2026 00:21:19 GMT"
-    },
-    {
-      "title": "Elliot Anderson says Arsenal ‘protected’ by officials after City denied late penalty",
-      "url": "https://www.theguardian.com/football/2026/nov/29/elliot-anderson-says-arsenal-protected-by-officials-after-manchester-city-denied-late-penalty",
-      "source": "The Guardian Football",
-      "published": "Sun, 29 Nov 2026 21:20:44 GMT"
-    },
-    {
-      "title": "Sean Longstaff double fires Leeds past overwhelmed Coventry",
-      "url": "https://www.theguardian.com/football/2026/nov/28/leeds-coventry-premier-league-match-report",
-      "source": "The Guardian Football",
-      "published": "Sat, 28 Nov 2026 16:54:51 GMT"
-    },
     {
       "title": "European football: Kimmich red card for hair pull in goalless draw caps Bayern’s bad week",
       "url": "https://www.theguardian.com/football/2026/nov/28/european-football-hamburg-bayern-munich-lazio-inter-real-madrid-psg",
@@ -664,6 +622,48 @@
       "url": "https://www.theguardian.com/football/2026/nov/29/liverpool-everton-andoni-iraola-david-moyes-merseyside-derby-premier-league",
       "source": "The Guardian Football",
       "published": "Sun, 29 Nov 2026 15:54:34 GMT"
+    },
+    {
+      "title": "Wilcox out, anyone else? What does it mean for Pochettino and Man Utd?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c539gp1vjgk0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Tue, 01 Dec 2026 19:34:05 GMT"
+    },
+    {
+      "title": "Highlights: Northern Ireland beat Greece in friendly",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm04wvn0n41po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Tue, 01 Dec 2026 18:56:56 GMT"
+    },
+    {
+      "title": "Former Man Utd coach Binnion named Blackpool boss",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e73zd28po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Tue, 01 Dec 2026 18:08:58 GMT"
+    },
+    {
+      "title": "Wilcox the latest fall guy under Ratcliffe as exit exposes cracks at Manchester United  | Jamie Jackson",
+      "url": "https://www.theguardian.com/football/2026/dec/01/wilcox-the-latest-fall-guy-under-ratcliffe-as-exit-exposes-cracks-at-manchester-united",
+      "source": "The Guardian Football",
+      "published": "Tue, 01 Dec 2026 19:55:53 GMT"
+    },
+    {
+      "title": "England close on Women’s World Cup after Stanway double in Ukraine playoff",
+      "url": "https://www.theguardian.com/football/2026/dec/01/ukraine-england-womens-world-cup-playoff-first-leg-match-report",
+      "source": "The Guardian Football",
+      "published": "Tue, 01 Dec 2026 19:09:55 GMT"
+    },
+    {
+      "title": "Premier League news: Arteta insists Arsenal are owed ‘a lot’ over referee decisions",
+      "url": "https://www.theguardian.com/football/2026/dec/01/premier-league-news-mikel-arteta-arsenal-referees-liverpool-chelsea-everton",
+      "source": "The Guardian Football",
+      "published": "Tue, 01 Dec 2026 18:02:39 GMT"
+    },
+    {
+      "title": "Éric Cantona: ‘If I regret something about the kung fu kick, it’s that I would love to kick him in another place’",
+      "url": "https://www.theguardian.com/football/2026/nov/26/eric-cantona-interview-new-documentary",
+      "source": "The Guardian Football",
+      "published": "Thu, 26 Nov 2026 20:00:44 GMT"
     }
   ]
 }
