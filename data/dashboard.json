@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T06:32:37.335488+00:00",
+  "last_updated": "2026-12-01T09:52:46.818933+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,60 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Brilliant Bournemouth make it 11 wins in a row after Kluivert strikes at Fulham",
-      "url": "https://www.theguardian.com/football/2026/nov/29/fulham-bournemouth-premier-league-match-report",
-      "source": "The Guardian Football",
-      "published": "Sun, 29 Nov 2026 16:17:21 GMT"
-    },
-    {
-      "title": "Transfer window verdict: how every Premier League club fared",
-      "url": "https://www.theguardian.com/football/2026/sep/02/premier-league-transfer-window-club-analysis-summer-2026",
-      "source": "The Guardian Football",
-      "published": "Wed, 02 Sep 2026 08:30:27 GMT"
-    },
-    {
-      "title": "Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sun, 29 Nov 2026 20:44:18 GMT"
-    },
-    {
-      "title": "Wasteful, ill-disciplined Sunderland are own worst enemies",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6894d909gn3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sun, 29 Nov 2026 17:33:55 GMT"
-    },
-    {
-      "title": "Crystal Palace need to strengthen in January - Frank",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c65y13nqyx1jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sun, 29 Nov 2026 17:06:28 GMT"
-    },
-    {
-      "title": "A privilege to have 'special' Maddison - De Zerbi",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cqdj12vmg1vxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sun, 29 Nov 2026 16:54:41 GMT"
-    },
-    {
-      "title": "McPake’s stunner helps Hearts gain revenge on dismal weekend for Celtic",
-      "url": "https://www.theguardian.com/football/2026/nov/29/hearts-celtic-scottish-premiership-match-report",
-      "source": "The Guardian Football",
-      "published": "Sun, 29 Nov 2026 16:59:37 GMT"
-    },
-    {
-      "title": "Sign up for the Recap newsletter: our free sport highlights email",
-      "url": "https://www.theguardian.com/sport/2017/may/15/the-recap-sign-up-for-the-best-of-the-guardians-sport-coverage",
-      "source": "The Guardian Football",
-      "published": "Mon, 15 May 2017 11:00:43 GMT"
-    },
-    {
-      "title": "Sign up to the Sport in Focus newsletter: the sporting week in photos",
-      "url": "https://www.theguardian.com/sport/2025/oct/01/sign-up-to-the-sport-in-focus-newsletter-the-sporting-week-in-photos",
-      "source": "The Guardian Football",
-      "published": "Wed, 01 Oct 2025 11:00:23 GMT"
-    },
     {
       "title": "Brilliant Bouaddi and Anderson impress - Arsenal v Man City player ratings",
       "url": "https://www.bbc.co.uk/sport/football/articles/cqn7060pjkreo?at_medium=RSS&at_campaign=rss",
@@ -664,6 +610,60 @@
       "url": "https://www.theguardian.com/football/video/2026/dec/01/southampton-win-spygate-showdown-and-cambridge-savage-posh-football-weekly-video",
       "source": "The Guardian Football",
       "published": "Tue, 01 Dec 2026 05:55:05 GMT"
+    },
+    {
+      "title": "Man City's 115 charges and the growing concerns of their players",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm702j22zwp3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Tue, 01 Dec 2026 09:20:30 GMT"
+    },
+    {
+      "title": "After yet more VAR controversy - is a challenge system the answer?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw782zm8erkpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Tue, 01 Dec 2026 06:47:55 GMT"
+    },
+    {
+      "title": "'I have team-mates whose families are on the front line'",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq772z67r5kxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Tue, 01 Dec 2026 07:20:44 GMT"
+    },
+    {
+      "title": "Play or play-off? Conflicting priorities in Ward household",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqwy01wg5gkjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Tue, 01 Dec 2026 08:59:01 GMT"
+    },
+    {
+      "title": "How to follow the Premier League on the BBC this week",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Tue, 01 Dec 2026 09:15:56 GMT"
+    },
+    {
+      "title": "How Sirius went from ultimate choke to last-gasp Swedish title triumph",
+      "url": "https://www.theguardian.com/football/2026/dec/01/ik-sirius-allsvenskan-title-triumph-goteborg-hammarby-vasteras-final-day",
+      "source": "The Guardian Football",
+      "published": "Tue, 01 Dec 2026 07:00:18 GMT"
+    },
+    {
+      "title": "Kyra Cooney-Cross braces for ‘emotional’ Matildas homecoming after mother’s death",
+      "url": "https://www.theguardian.com/football/2026/dec/01/arsenal-kyra-cooney-cross-matildas-emotional-homecoming-vs-colombia-mother-cancer",
+      "source": "The Guardian Football",
+      "published": "Tue, 01 Dec 2026 07:06:22 GMT"
+    },
+    {
+      "title": "Maddison scores direct from a corner as Tottenham win at 10-man Sunderland",
+      "url": "https://www.theguardian.com/football/2026/nov/29/sunderland-tottenham-premier-league-match-report",
+      "source": "The Guardian Football",
+      "published": "Sun, 29 Nov 2026 16:23:49 GMT"
+    },
+    {
+      "title": "Newcastle hold on after Barnes’s early penalty and bring Brighton back down to earth",
+      "url": "https://www.theguardian.com/football/2026/nov/29/brighton-newcastle-premier-league-match-report",
+      "source": "The Guardian Football",
+      "published": "Sun, 29 Nov 2026 16:25:20 GMT"
     }
   ]
 }
