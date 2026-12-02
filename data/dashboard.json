@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T14:22:17.943351+00:00",
+  "last_updated": "2026-12-02T17:10:32.775740+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,36 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Football Daily",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pqpyml?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Mon, 30 Nov 2026 21:23:00 GMT"
-    },
-    {
-      "title": "VAR is not going to go away and it may have just done Manchester City a favour | Barney Ronay",
-      "url": "https://www.theguardian.com/football/2026/nov/30/var-is-not-going-to-go-away-and-it-may-have-just-done-manchester-city-a-favour",
-      "source": "The Guardian Football",
-      "published": "Mon, 30 Nov 2026 21:00:40 GMT"
-    },
-    {
-      "title": "Arsenal 2-2 Manchester City: a breathless and controversial cracker | Football Weekly – video",
-      "url": "https://www.theguardian.com/football/video/2026/nov/30/arsenal-2-2-manchester-city-a-breathless-and-controversial-cracker-football-weekly-video",
-      "source": "The Guardian Football",
-      "published": "Mon, 30 Nov 2026 13:56:57 GMT"
-    },
-    {
-      "title": "Palace & Sunderland eye Richarlison - Tuesday's gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crwy45v0x139o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Mon, 30 Nov 2026 22:31:20 GMT"
-    },
-    {
-      "title": "Ange Postecoglou calls up Cristiano Ronaldo Jr to train with father’s Al-Nassr team",
-      "url": "https://www.theguardian.com/football/2026/dec/01/cristiano-ronaldo-jr-trains-with-senior-al-nassr-team",
-      "source": "The Guardian Football",
-      "published": "Mon, 30 Nov 2026 23:49:08 GMT"
-    },
     {
       "title": "Sign up for the Moving the Goalposts newsletter: our free women’s football email",
       "url": "https://www.theguardian.com/football/2022/mar/22/sign-up-for-our-new-womens-football-newsletter-moving-the-goalposts",
@@ -664,6 +634,36 @@
       "url": "https://www.theguardian.com/football/2026/nov/30/yassir-zabiri-racing-santander-la-liga-striker",
       "source": "The Guardian Football",
       "published": "Mon, 30 Nov 2026 18:31:18 GMT"
+    },
+    {
+      "title": "Bellingham appeal against diving dismissal rejected",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crd91zpll9gpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Wed, 02 Dec 2026 16:19:21 GMT"
+    },
+    {
+      "title": "Parker unsure how long Bowen might be sidelined",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckpqr4pp8dwro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Wed, 02 Dec 2026 16:17:21 GMT"
+    },
+    {
+      "title": "Caf shifting focus from 'extraordinary situation' in Afcon final",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxj051nm788qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Wed, 02 Dec 2026 15:54:46 GMT"
+    },
+    {
+      "title": "How many points do you need to stay in the Premier League?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjrj2p1zg3eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Wed, 02 Dec 2026 14:40:59 GMT"
+    },
+    {
+      "title": "Football Daily | Four clean sheets in their last five league games. Lads, it’s Tottenham?",
+      "url": "https://www.theguardian.com/football/2026/dec/02/tottenham-hotspur-football-daily-newsletter",
+      "source": "The Guardian Football",
+      "published": "Wed, 02 Dec 2026 15:00:57 GMT"
     }
   ]
 }
