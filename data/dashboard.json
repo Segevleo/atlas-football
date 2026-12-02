@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T02:22:29.350962+00:00",
+  "last_updated": "2026-12-02T05:17:38.792200+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,12 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "West Ham's Bowen might face lengthy injury lay-off",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmp3vxq7y4yqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Mon, 30 Nov 2026 13:35:18 GMT"
-    },
     {
       "title": "Manchester City cheats verdict leaves feeling in squad that referees are doing them no favours",
       "url": "https://www.theguardian.com/football/2026/nov/30/manchester-city-feeling-in-squad-referees-no-favours-cheats-verdict-arsenal-premier-league",
@@ -664,6 +658,12 @@
       "url": "https://www.theguardian.com/football/2026/nov/30/bundesliga-hamburg-mario-vuskovic-doping-ban-return-bayern-munich",
       "source": "The Guardian Football",
       "published": "Mon, 30 Nov 2026 13:25:23 GMT"
+    },
+    {
+      "title": "Sutton's predictions v Radio 1 DJ Jack Saunders",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6j9mvprw0r7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Mon, 30 Nov 2026 13:47:22 GMT"
     }
   ]
 }
