@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T09:54:31.335785+00:00",
+  "last_updated": "2026-12-03T12:30:30.338674+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,42 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "'Clear as day!' - pundits baffled by Gyokeres handball call",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ck4gnjw29lw8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Mon, 30 Nov 2026 00:05:03 GMT"
-    },
-    {
-      "title": "Did Gabriel foul Donnarumma on Arsenal equaliser?",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2mx322z5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Mon, 30 Nov 2026 00:05:05 GMT"
-    },
-    {
-      "title": "From non-league to Premier League - Thomas-Asante relishes fairytale rise",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqe8762x3w35o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Tue, 01 Dec 2026 23:44:40 GMT"
-    },
-    {
-      "title": "Bullish Wilkinson says Wales can still reach World Cup",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckge3x994533o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Tue, 01 Dec 2026 22:35:45 GMT"
-    },
-    {
-      "title": "Thomas-Asante double earns Coventry win over Ipswich",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cr8685w9685wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Tue, 01 Dec 2026 22:54:12 GMT"
-    },
-    {
-      "title": "Bayern still want Ngumoha deal - Wednesday's gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c85y12w992vqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Tue, 01 Dec 2026 22:51:38 GMT"
-    },
     {
       "title": "What did we learn from NI's friendlies against Greece?",
       "url": "https://www.bbc.co.uk/sport/football/articles/cq1k9p4j13pzo?at_medium=RSS&at_campaign=rss",
@@ -645,7 +609,7 @@
       "title": "Pro Ref admits VAR error over Gyokeres handball",
       "url": "https://www.bbc.co.uk/sport/football/articles/cwq6ev29m383o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport Football",
-      "published": "Thu, 03 Dec 2026 09:48:16 GMT"
+      "published": "Thu, 03 Dec 2026 11:08:51 GMT"
     },
     {
       "title": "Who am I? Plus today's other quizzes",
@@ -664,6 +628,42 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/crp3e9p03vllo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport Football",
       "published": "Wed, 02 Dec 2026 16:39:55 GMT"
+    },
+    {
+      "title": "What are the latest comeback wins in Premier League history?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwm2mylmn5m6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Thu, 03 Dec 2026 10:38:12 GMT"
+    },
+    {
+      "title": "Clarke 'one phone call away' from return to management",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6lym1x7y0m2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Thu, 03 Dec 2026 10:20:25 GMT"
+    },
+    {
+      "title": "How to follow the FA Cup on the BBC this weekend",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3lyl52j0vg4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Thu, 03 Dec 2026 11:19:44 GMT"
+    },
+    {
+      "title": "Pro Ref tells Manchester City penalty claim at Arsenal should have been reviewed",
+      "url": "https://www.theguardian.com/football/2026/dec/03/pro-ref-manchester-city-penalty-claim-reviewed-gyokeres-var",
+      "source": "The Guardian Football",
+      "published": "Thu, 03 Dec 2026 09:39:58 GMT"
+    },
+    {
+      "title": "Fifpro calls for 14-day post-season ‘blackout’ rest period for all professional players",
+      "url": "https://www.theguardian.com/football/2026/dec/03/fifpro-annual-report-workload-blackout-professional-players",
+      "source": "The Guardian Football",
+      "published": "Thu, 03 Dec 2026 11:00:48 GMT"
+    },
+    {
+      "title": "Sexist ‘banter’ and contempt towards women still rife in Australian football",
+      "url": "https://www.theguardian.com/football/2026/dec/03/sexist-banter-contempt-women-rife-australian-football-football-survey-moving-the-goalposts-newsletter",
+      "source": "The Guardian Football",
+      "published": "Thu, 03 Dec 2026 11:03:48 GMT"
     }
   ]
 }
