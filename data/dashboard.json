@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T12:30:30.338674+00:00",
+  "last_updated": "2026-12-03T15:42:26.311922+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,54 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "What did we learn from NI's friendlies against Greece?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq1k9p4j13pzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Tue, 01 Dec 2026 22:47:03 GMT"
-    },
-    {
-      "title": "Lampard praises 'invaluable' match-winner Thomas-Asante",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cq8e09wkre1yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Tue, 01 Dec 2026 23:08:31 GMT"
-    },
-    {
-      "title": "Thomas-Asante keeps up Coventry’s home comforts against stalling Ipswich",
-      "url": "https://www.theguardian.com/football/2026/dec/01/coventry-ipswich-premier-league-match-report",
-      "source": "The Guardian Football",
-      "published": "Tue, 01 Dec 2026 22:05:03 GMT"
-    },
-    {
-      "title": "Scotland face struggle to qualify for Women’s World Cup after Vinberg lifts Sweden",
-      "url": "https://www.theguardian.com/football/2026/dec/01/scotland-sweden-womens-world-cup-playoff-first-leg-match-report",
-      "source": "The Guardian Football",
-      "published": "Tue, 01 Dec 2026 21:51:24 GMT"
-    },
-    {
-      "title": "Women’s transfer window summer 2026: all deals from world’s top six leagues",
-      "url": "https://www.theguardian.com/football/ng-interactive/2026/sep/01/womens-transfer-window-summer-2026-all-deals-from-worlds-top-six-leagues",
-      "source": "The Guardian Football",
-      "published": "Tue, 22 Sep 2026 08:59:39 GMT"
-    },
-    {
-      "title": "Men’s transfer window summer 2026: all deals from Europe’s top five leagues",
-      "url": "https://www.theguardian.com/football/ng-interactive/2026/sep/01/mens-transfer-window-summer-2026-all-deals-from-europes-top-five-leagues",
-      "source": "The Guardian Football",
-      "published": "Tue, 01 Sep 2026 12:12:32 GMT"
-    },
-    {
-      "title": "Neymar 'never wanted to leave' PSG after Mbappe fallout",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c8g46nvdd15go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 02 Dec 2026 00:07:32 GMT"
-    },
-    {
-      "title": "Premier League: 10 talking points from the weekend’s action",
-      "url": "https://www.theguardian.com/football/2026/nov/30/premier-league-10-talking-points-from-the-weekend-action",
-      "source": "The Guardian Football",
-      "published": "Mon, 30 Nov 2026 08:00:33 GMT"
-    },
     {
       "title": "Hamburg ‘zombie’ Mario Vuskovic finally returns from doping ban to deny Bayern",
       "url": "https://www.theguardian.com/football/2026/nov/30/bundesliga-hamburg-mario-vuskovic-doping-ban-return-bayern-munich",
@@ -510,7 +462,7 @@
       "published": "Wed, 02 Dec 2026 23:58:36 GMT"
     },
     {
-      "title": "Five days, 12 games, 48 goals - what can we learn from Premiership chaos?",
+      "title": "Twelve games, 48 goals - five days of chaos in the Scottish Premiership",
       "url": "https://www.bbc.co.uk/sport/football/articles/cm930wzd9x81o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport Football",
       "published": "Thu, 03 Dec 2026 00:35:45 GMT"
@@ -664,6 +616,54 @@
       "url": "https://www.theguardian.com/football/2026/dec/03/sexist-banter-contempt-women-rife-australian-football-football-survey-moving-the-goalposts-newsletter",
       "source": "The Guardian Football",
       "published": "Thu, 03 Dec 2026 11:03:48 GMT"
+    },
+    {
+      "title": "£65 for seven matches - Women's World Cup praised for not pricing out fans",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx29pk5nplvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Thu, 03 Dec 2026 14:24:16 GMT"
+    },
+    {
+      "title": "Kilmarnock sack manager McCann after 'falling short of required standard'",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnwr38lkno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Thu, 03 Dec 2026 14:12:17 GMT"
+    },
+    {
+      "title": "Lamine Yamal out for a month with hamstring injury",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5y4jg8dymdko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Thu, 03 Dec 2026 14:27:23 GMT"
+    },
+    {
+      "title": "How Genk goalkeepers became envy of Europe",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwr7gl1p8zvyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Thu, 03 Dec 2026 13:16:31 GMT"
+    },
+    {
+      "title": "Cardiff boss sickened by racist abuse of Cabango",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crwy48w83e98o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Thu, 03 Dec 2026 12:38:07 GMT"
+    },
+    {
+      "title": "Players call for voting rights on Fifa Council",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6kgdn7d4le5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Thu, 03 Dec 2026 12:40:59 GMT"
+    },
+    {
+      "title": "Robbie Savage can move on from Cambridge beating Posh but I’m still enjoying it | Max Rushden",
+      "url": "https://www.theguardian.com/football/2026/dec/03/robbie-savage-cambridge-peterborough",
+      "source": "The Guardian Football",
+      "published": "Thu, 03 Dec 2026 13:32:40 GMT"
+    },
+    {
+      "title": "Deadpool v Wolverine: Hugh Jackman nears Norwich stake before Wrexham clash",
+      "url": "https://www.theguardian.com/football/2026/dec/03/deadpool-v-wolverine-derby-hugh-jackman-nears-stake-norwich-wrexham-championship",
+      "source": "The Guardian Football",
+      "published": "Thu, 03 Dec 2026 14:43:43 GMT"
     }
   ]
 }
