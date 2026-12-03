@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T15:42:26.311922+00:00",
+  "last_updated": "2026-12-03T18:08:30.601144+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,42 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Hamburg ‘zombie’ Mario Vuskovic finally returns from doping ban to deny Bayern",
-      "url": "https://www.theguardian.com/football/2026/nov/30/bundesliga-hamburg-mario-vuskovic-doping-ban-return-bayern-munich",
-      "source": "The Guardian Football",
-      "published": "Mon, 30 Nov 2026 13:25:23 GMT"
-    },
-    {
-      "title": "Sutton's predictions v Radio 1 DJ Jack Saunders",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6j9mvprw0r7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Mon, 30 Nov 2026 13:47:22 GMT"
-    },
-    {
-      "title": "Did Man City make a mistake in selling Trafford to Leeds?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm3vgnznd6zqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 02 Dec 2026 06:10:11 GMT"
-    },
-    {
-      "title": "Staying in London for 53 days - how Arsenal schedule compares to rivals",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq0mdx42exzgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 02 Dec 2026 06:15:58 GMT"
-    },
-    {
-      "title": "Who am I? Plus today's other quizzes",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5vg2vz178n8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 02 Dec 2026 06:31:34 GMT"
-    },
-    {
-      "title": "Lack of cutting edge proves costly for 'surprised' Scotland",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmqj5gqzw1vqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 02 Dec 2026 07:11:04 GMT"
-    },
     {
       "title": "Title race, Tynecastle teaser & tight margins - Premiership key issues",
       "url": "https://www.bbc.co.uk/sport/football/articles/cr86876121z2o?at_medium=RSS&at_campaign=rss",
@@ -624,7 +588,7 @@
       "published": "Thu, 03 Dec 2026 14:24:16 GMT"
     },
     {
-      "title": "Kilmarnock sack manager McCann after 'falling short of required standard'",
+      "title": "Kilmarnock sack manager McCann - reaction, analysis & have your say",
       "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnwr38lkno?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport Football",
       "published": "Thu, 03 Dec 2026 14:12:17 GMT"
@@ -645,7 +609,7 @@
       "title": "Cardiff boss sickened by racist abuse of Cabango",
       "url": "https://www.bbc.co.uk/sport/football/articles/crwy48w83e98o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport Football",
-      "published": "Thu, 03 Dec 2026 12:38:07 GMT"
+      "published": "Thu, 03 Dec 2026 16:15:58 GMT"
     },
     {
       "title": "Players call for voting rights on Fifa Council",
@@ -664,6 +628,42 @@
       "url": "https://www.theguardian.com/football/2026/dec/03/deadpool-v-wolverine-derby-hugh-jackman-nears-stake-norwich-wrexham-championship",
       "source": "The Guardian Football",
       "published": "Thu, 03 Dec 2026 14:43:43 GMT"
+    },
+    {
+      "title": "From plastic pitch to PSG - Askou's transformational year",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqy7rnmxn014o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Thu, 03 Dec 2026 15:42:26 GMT"
+    },
+    {
+      "title": "New Swansea boss offers Williams coaching role",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crjeq1wqpy3zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Thu, 03 Dec 2026 16:14:38 GMT"
+    },
+    {
+      "title": "Are Hull City changing Premier League football?",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035lwy?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Thu, 03 Dec 2026 16:00:00 GMT"
+    },
+    {
+      "title": "‘Mauricio has a huge personality’: former players on excelling under Pochettino",
+      "url": "https://www.theguardian.com/football/2026/dec/03/mauricio-pochettino-personality-former-players-manchester-united",
+      "source": "The Guardian Football",
+      "published": "Thu, 03 Dec 2026 17:00:20 GMT"
+    },
+    {
+      "title": "Football Daily | Jog on, bonito: Brazilian relegation battle grinds to a halt as giants felled",
+      "url": "https://www.theguardian.com/football/2026/dec/03/brazilian-relegation-battle-botafogo-gremio-internacional-football-daily-newsletter",
+      "source": "The Guardian Football",
+      "published": "Thu, 03 Dec 2026 16:43:46 GMT"
+    },
+    {
+      "title": "Xabi Alonso saved and Manchester United’s relegation battle | Football Weekly – video",
+      "url": "https://www.theguardian.com/football/video/2026/dec/03/xabi-alonso-saved-and-manchester-uniteds-relegation-battle-football-weekly-video",
+      "source": "The Guardian Football",
+      "published": "Thu, 03 Dec 2026 13:45:27 GMT"
     }
   ]
 }
