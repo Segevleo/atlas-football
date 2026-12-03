@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T22:02:03.253211+00:00",
+  "last_updated": "2026-12-03T23:56:01.095485+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,42 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Sluggish USWNT lose 1-0 to Jamaica: what went wrong and what does it mean for the World Cup?",
-      "url": "https://www.theguardian.com/football/2026/dec/01/uswnt-jamaica-concacaf-world-cup",
-      "source": "The Guardian Football",
-      "published": "Wed, 02 Dec 2026 04:13:06 GMT"
-    },
-    {
-      "title": "Australia v Colombia: second international women’s football friendly – live",
-      "url": "https://www.theguardian.com/football/live/2026/dec/02/australia-matildas-v-colombia-second-womens-international-football-friendly-live",
-      "source": "The Guardian Football",
-      "published": "Wed, 02 Dec 2026 08:28:51 GMT"
-    },
-    {
-      "title": "Premier League panel backs Yoro red despite FA overturning ban",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqm2jv435g2po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 02 Dec 2026 13:26:56 GMT"
-    },
-    {
-      "title": "Ex-Wales boss Coleman named Lithuania head coach",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw23jereknexo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 02 Dec 2026 10:39:31 GMT"
-    },
-    {
-      "title": "Grimsby ban 10-year-old boy ejected from stadium after report of racial abuse",
-      "url": "https://www.theguardian.com/football/2026/dec/02/colchester-grimsby-two-players-cut-smashed-glass-one-racially-abused",
-      "source": "The Guardian Football",
-      "published": "Wed, 02 Dec 2026 17:18:30 GMT"
-    },
-    {
-      "title": "Arsenal, Manchester City and the absurd pursuit of referee conspiracies",
-      "url": "https://www.theguardian.com/football/2026/nov/30/manchester-city-arsenal-premier-league-refereeing",
-      "source": "The Guardian Football",
-      "published": "Mon, 30 Nov 2026 15:30:07 GMT"
-    },
     {
       "title": "Boy, 10, removed from stadium over alleged racial abuse",
       "url": "https://www.bbc.co.uk/news/articles/cm1dvzz7pxw6o?at_medium=RSS&at_campaign=rss",
@@ -642,10 +606,10 @@
       "published": "Mon, 30 Nov 2026 13:25:23 GMT"
     },
     {
-      "title": "Liverpool opener a mistake, Pro Ref tells Sunderland",
+      "title": "Liverpool opener included mistake, Pro Ref tells Sunderland",
       "url": "https://www.bbc.co.uk/sport/football/articles/cqd01y7zvdp1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport Football",
-      "published": "Thu, 03 Dec 2026 21:34:26 GMT"
+      "published": "Thu, 03 Dec 2026 22:13:20 GMT"
     },
     {
       "title": "Endrick asks to leave Real Madrid  - Friday's gossip",
@@ -664,6 +628,42 @@
       "url": "https://www.theguardian.com/football/2026/dec/03/the-big-boys-are-out-of-the-mls-playoffs-and-its-all-strangely-comforting",
       "source": "The Guardian Football",
       "published": "Thu, 03 Dec 2026 20:19:11 GMT"
+    },
+    {
+      "title": "Missing the Maddison X-factor - tinkerman De Zerbi struggles for Spurs fix",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c623jrn9k9gjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Thu, 03 Dec 2026 22:46:44 GMT"
+    },
+    {
+      "title": "Bergvall rescues a point for Spurs against Fulham",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6ly5exzvnpzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Thu, 03 Dec 2026 22:34:40 GMT"
+    },
+    {
+      "title": "Who is talking rubbish? Sutton's predictions v Count Binface",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr7821ved12po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Thu, 03 Dec 2026 22:53:08 GMT"
+    },
+    {
+      "title": "Euro Leagues",
+      "url": "https://www.bbc.co.uk/sounds/play/p0prct0v?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Thu, 03 Dec 2026 22:07:00 GMT"
+    },
+    {
+      "title": "Bergvall’s slice of luck salvages point for Tottenham against wasteful Fulham",
+      "url": "https://www.theguardian.com/football/2026/dec/03/tottenham-fulham-premier-league-match-report",
+      "source": "The Guardian Football",
+      "published": "Thu, 03 Dec 2026 22:00:21 GMT"
+    },
+    {
+      "title": "MLS announces new season format: Our view on single-table, divisions and playoffs",
+      "url": "https://www.theguardian.com/football/2026/dec/03/mls-format-playoffs-regular-season-divisions-roundtable",
+      "source": "The Guardian Football",
+      "published": "Thu, 03 Dec 2026 22:54:17 GMT"
     }
   ]
 }
