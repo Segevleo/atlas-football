@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T20:06:56.598748+00:00",
+  "last_updated": "2026-12-03T22:02:03.253211+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,30 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Scotland beaten by Sweden in World Cup play-off first leg",
-      "url": "https://www.bbc.co.uk/sport/videos/c3wy0pqzv992o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Tue, 01 Dec 2026 22:21:46 GMT"
-    },
-    {
-      "title": "‘Toxic’ and ‘ludicrous’: dire form is feeding Manchester United fans’ sense of doom",
-      "url": "https://www.theguardian.com/football/2026/dec/02/toxic-and-ludicrous-dire-form-is-feeding-manchester-united-fans-sense-of-doom",
-      "source": "The Guardian Football",
-      "published": "Wed, 02 Dec 2026 08:00:26 GMT"
-    },
-    {
-      "title": "Football prophecies: the grandchildren who were correctly predicted to play for their country | The Knowledge",
-      "url": "https://www.theguardian.com/football/2026/dec/02/football-prophecies-the-grandchildren-who-were-correctly-predicted-to-play-for-their-country",
-      "source": "The Guardian Football",
-      "published": "Wed, 02 Dec 2026 08:00:25 GMT"
-    },
-    {
-      "title": "Oli McBurnie works tirelessly for Hull City – now he’s the most in-form striker in Europe",
-      "url": "https://www.theguardian.com/football/2026/dec/02/oli-mcburnie-hull-city-striker-premier-league-table",
-      "source": "The Guardian Football",
-      "published": "Wed, 02 Dec 2026 08:00:24 GMT"
-    },
     {
       "title": "Sluggish USWNT lose 1-0 to Jamaica: what went wrong and what does it mean for the World Cup?",
       "url": "https://www.theguardian.com/football/2026/dec/01/uswnt-jamaica-concacaf-world-cup",
@@ -549,7 +525,7 @@
       "title": "Pro Ref tells Manchester City penalty claim at Arsenal should have been reviewed",
       "url": "https://www.theguardian.com/football/2026/dec/03/pro-ref-manchester-city-penalty-claim-reviewed-gyokeres-var",
       "source": "The Guardian Football",
-      "published": "Thu, 03 Dec 2026 09:39:58 GMT"
+      "published": "Thu, 03 Dec 2026 21:44:09 GMT"
     },
     {
       "title": "Fifpro calls for 14-day post-season ‘blackout’ rest period for all professional players",
@@ -657,13 +633,37 @@
       "title": "Tottenham Hotspur v Fulham: Premier League – live",
       "url": "https://www.theguardian.com/football/live/2026/dec/03/tottenham-hotspur-v-fulham-premier-league-live-score-updates",
       "source": "The Guardian Football",
-      "published": "Thu, 03 Dec 2026 20:00:14 GMT"
+      "published": "Thu, 03 Dec 2026 21:44:42 GMT"
     },
     {
       "title": "Hamburg ‘zombie’ Mario Vuskovic finally returns from doping ban to deny Bayern",
       "url": "https://www.theguardian.com/football/2026/nov/30/bundesliga-hamburg-mario-vuskovic-doping-ban-return-bayern-munich",
       "source": "The Guardian Football",
       "published": "Mon, 30 Nov 2026 13:25:23 GMT"
+    },
+    {
+      "title": "Liverpool opener a mistake, Pro Ref tells Sunderland",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqd01y7zvdp1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Thu, 03 Dec 2026 21:34:26 GMT"
+    },
+    {
+      "title": "Endrick asks to leave Real Madrid  - Friday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwj3kvxxp4k7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Thu, 03 Dec 2026 21:46:13 GMT"
+    },
+    {
+      "title": "Senior Fifa executive raised concerns about Gianni Infantino tax arrangement",
+      "url": "https://www.theguardian.com/football/2026/dec/03/senior-fifa-executive-concerns-gianni-infantino-tax-arrangement",
+      "source": "The Guardian Football",
+      "published": "Thu, 03 Dec 2026 21:07:48 GMT"
+    },
+    {
+      "title": "The big boys are out of the MLS playoffs – and it’s all strangely comforting",
+      "url": "https://www.theguardian.com/football/2026/dec/03/the-big-boys-are-out-of-the-mls-playoffs-and-its-all-strangely-comforting",
+      "source": "The Guardian Football",
+      "published": "Thu, 03 Dec 2026 20:19:11 GMT"
     }
   ]
 }
