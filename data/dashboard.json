@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T01:08:41.774954+00:00",
+  "last_updated": "2026-12-03T03:45:56.916293+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,24 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Premier League news: Arteta insists Arsenal are ‘owed a lot’ over referee decisions",
-      "url": "https://www.theguardian.com/football/2026/dec/01/premier-league-news-mikel-arteta-arsenal-referees-liverpool-chelsea-everton",
-      "source": "The Guardian Football",
-      "published": "Tue, 01 Dec 2026 22:30:02 GMT"
-    },
-    {
-      "title": "Éric Cantona: ‘If I regret something about the kung fu kick, it’s that I would love to kick him in another place’",
-      "url": "https://www.theguardian.com/football/2026/nov/26/eric-cantona-interview-new-documentary",
-      "source": "The Guardian Football",
-      "published": "Thu, 26 Nov 2026 20:00:44 GMT"
-    },
-    {
-      "title": "Have England made most of lengthy World Cup qualification?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckyvdgp70qllo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Tue, 01 Dec 2026 21:38:17 GMT"
-    },
     {
       "title": "Republic of Ireland's first-leg display 'deserves credit' - Ward",
       "url": "https://www.bbc.co.uk/sport/articles/cwvg2k15nve0o?at_medium=RSS&at_campaign=rss",
@@ -664,6 +646,24 @@
       "url": "https://www.theguardian.com/football/2026/nov/30/inter-miami-lionel-messi-mls-playoffs-recap",
       "source": "The Guardian Football",
       "published": "Mon, 30 Nov 2026 13:00:54 GMT"
+    },
+    {
+      "title": "Wonder strikes from Carles Gil and Jack Harrison help Revs end Union’s season: MLS roundup",
+      "url": "https://www.theguardian.com/football/2026/dec/02/mls-playoffs-roundup-revolution-philadelphia-union-lafc-st-louis-earthquakes-dynamo",
+      "source": "The Guardian Football",
+      "published": "Thu, 03 Dec 2026 03:14:12 GMT"
+    },
+    {
+      "title": "Clubs could receive vital windfalls for developing Champions League stars",
+      "url": "https://www.theguardian.com/football/2026/dec/01/clubs-could-receive-vital-windfalls-for-developing-champions-league-stars",
+      "source": "The Guardian Football",
+      "published": "Tue, 01 Dec 2026 16:44:54 GMT"
+    },
+    {
+      "title": "Son of Celtic’s main shareholder uses AGM to launch stinging attack on Rodgers",
+      "url": "https://www.theguardian.com/football/2026/dec/01/son-of-celtics-main-shareholder-uses-agm-to-launch-stinging-attack-on-rodgers",
+      "source": "The Guardian Football",
+      "published": "Tue, 01 Dec 2026 17:26:13 GMT"
     }
   ]
 }
