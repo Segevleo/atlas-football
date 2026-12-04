@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T23:56:01.095485+00:00",
+  "last_updated": "2026-12-04T02:29:22.017520+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,24 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Boy, 10, removed from stadium over alleged racial abuse",
-      "url": "https://www.bbc.co.uk/news/articles/cm1dvzz7pxw6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 02 Dec 2026 18:53:51 GMT"
-    },
-    {
-      "title": "Northampton sack boss Hogg after poor start",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqn49j27ze0zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 02 Dec 2026 12:40:23 GMT"
-    },
-    {
-      "title": "American dream: The growing MLS influence in the Championship",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmp86e979edpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 02 Dec 2026 12:03:09 GMT"
-    },
     {
       "title": "Next generation can drive Lionesses to glory but expect bumps along the way",
       "url": "https://www.theguardian.com/football/2026/dec/02/england-lionesses-next-generation-womens-world-cup-transition",
@@ -664,6 +646,24 @@
       "url": "https://www.theguardian.com/football/2026/dec/03/mls-format-playoffs-regular-season-divisions-roundtable",
       "source": "The Guardian Football",
       "published": "Thu, 03 Dec 2026 22:54:17 GMT"
+    },
+    {
+      "title": "Who has made Troy's Premier League team of the week?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx5y125y0rr7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Fri, 04 Dec 2026 00:04:54 GMT"
+    },
+    {
+      "title": "Premier League: 10 things to look out for this weekend",
+      "url": "https://www.theguardian.com/football/2026/dec/04/premier-league-10-things-to-look-out-for-this-weekend",
+      "source": "The Guardian Football",
+      "published": "Fri, 04 Dec 2026 00:01:29 GMT"
+    },
+    {
+      "title": "Sluggish USWNT lose 1-0 to Jamaica: what went wrong and what does it mean for the World Cup?",
+      "url": "https://www.theguardian.com/football/2026/dec/01/uswnt-jamaica-concacaf-world-cup",
+      "source": "The Guardian Football",
+      "published": "Wed, 02 Dec 2026 04:13:06 GMT"
     }
   ]
 }
