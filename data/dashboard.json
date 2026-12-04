@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T07:38:05.099915+00:00",
+  "last_updated": "2026-12-04T09:23:41.198104+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,60 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Sign up for the Football Daily newsletter: our free football email",
-      "url": "https://www.theguardian.com/info/2022/nov/14/football-daily-email-sign-up",
-      "source": "The Guardian Football",
-      "published": "Mon, 14 Nov 2022 09:05:50 GMT"
-    },
-    {
-      "title": "The making of Yassir Zabiri: how Racing Santander found La Liga’s latest sensation",
-      "url": "https://www.theguardian.com/football/2026/nov/30/yassir-zabiri-racing-santander-la-liga-striker",
-      "source": "The Guardian Football",
-      "published": "Mon, 30 Nov 2026 18:31:18 GMT"
-    },
-    {
-      "title": "Innocent Bellingham 'in prison' after losing appeal - Mourinho",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crd91zpll9gpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 02 Dec 2026 22:27:57 GMT"
-    },
-    {
-      "title": "Parker unsure how long Bowen might be sidelined",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckpqr4pp8dwro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 02 Dec 2026 16:17:21 GMT"
-    },
-    {
-      "title": "Caf shifting focus from 'extraordinary situation' in Afcon final",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cxj051nm788qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 02 Dec 2026 15:54:46 GMT"
-    },
-    {
-      "title": "How many points do you need to stay in the Premier League?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjrj2p1zg3eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 02 Dec 2026 14:40:59 GMT"
-    },
-    {
-      "title": "Football Daily | Four clean sheets in their last five league games. Lads, it’s Tottenham?",
-      "url": "https://www.theguardian.com/football/2026/dec/02/tottenham-hotspur-football-daily-newsletter",
-      "source": "The Guardian Football",
-      "published": "Wed, 02 Dec 2026 15:00:57 GMT"
-    },
-    {
-      "title": "Southampton & Boro charged after celebration melee",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmkgk9pvw3v1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 02 Dec 2026 17:33:12 GMT"
-    },
-    {
-      "title": "Liverpool v Sunderland, Manchester City v Leeds, Brentford v Arsenal and more: Premier League – live",
-      "url": "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live",
-      "source": "The Guardian Football",
-      "published": "Wed, 02 Dec 2026 21:00:17 GMT"
-    },
     {
       "title": "Newcastle United v Manchester United: Premier League – live",
       "url": "https://www.theguardian.com/football/live/2026/dec/02/newcastle-united-v-manchester-united-premier-league-live",
@@ -664,6 +610,60 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cmz6qy17qd0xo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport Football",
       "published": "Fri, 04 Dec 2026 06:33:23 GMT"
+    },
+    {
+      "title": "The Chilean 'wonderkid' at the heart of Wimborne's record FA Cup run",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw62pz5pnrdno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Fri, 04 Dec 2026 07:47:08 GMT"
+    },
+    {
+      "title": "Ward 'has got another level out of me' - Sheva",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw5y12v0mzdro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Fri, 04 Dec 2026 08:09:51 GMT"
+    },
+    {
+      "title": "Lucrative FA Cup run helping Dover plan for future",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm5y12xj1ly8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Fri, 04 Dec 2026 08:07:34 GMT"
+    },
+    {
+      "title": "Premier League and FA Cup team news, Spurs’ revival stalls and more: football – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/04/premier-league-fa-cup-news-tottenham-revival-stalls-and-more-football-live",
+      "source": "The Guardian Football",
+      "published": "Fri, 04 Dec 2026 09:17:28 GMT"
+    },
+    {
+      "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
+      "url": "https://www.theguardian.com/football/2026/dec/04/angel-diaz-alexis-sanchez-wimborne-bradford-fa-cup",
+      "source": "The Guardian Football",
+      "published": "Fri, 04 Dec 2026 08:00:39 GMT"
+    },
+    {
+      "title": "Next generation can drive Lionesses to glory but expect bumps along the way",
+      "url": "https://www.theguardian.com/football/2026/dec/02/england-lionesses-next-generation-womens-world-cup-transition",
+      "source": "The Guardian Football",
+      "published": "Wed, 02 Dec 2026 11:16:15 GMT"
+    },
+    {
+      "title": "Women’s transfer window summer 2026: all deals from world’s top six leagues",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/sep/01/womens-transfer-window-summer-2026-all-deals-from-worlds-top-six-leagues",
+      "source": "The Guardian Football",
+      "published": "Tue, 22 Sep 2026 08:59:39 GMT"
+    },
+    {
+      "title": "Men’s transfer window summer 2026: all deals from Europe’s top five leagues",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/sep/01/mens-transfer-window-summer-2026-all-deals-from-europes-top-five-leagues",
+      "source": "The Guardian Football",
+      "published": "Tue, 01 Sep 2026 12:12:32 GMT"
+    },
+    {
+      "title": "Transfer window verdict: how every Premier League club fared",
+      "url": "https://www.theguardian.com/football/2026/sep/02/premier-league-transfer-window-club-analysis-summer-2026",
+      "source": "The Guardian Football",
+      "published": "Wed, 02 Sep 2026 08:30:27 GMT"
     }
   ]
 }
