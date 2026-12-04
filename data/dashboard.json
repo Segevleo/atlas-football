@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T13:40:02.835093+00:00",
+  "last_updated": "2026-12-04T15:20:55.532818+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,36 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Heartbreak for Palace as Chelsea end losing streak in dramatic fashion",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cr8948xy92y9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 02 Dec 2026 22:31:21 GMT"
-    },
-    {
-      "title": "Arsenal drop points at Brentford after late Ouattara strike",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cwzd9g4017n7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 02 Dec 2026 22:38:37 GMT"
-    },
-    {
-      "title": "Barcola's stoppage-time winner sinks spirited Sunderland",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c6wy0pdq9y4wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 02 Dec 2026 22:31:31 GMT"
-    },
-    {
-      "title": "Man City end winless run with victory over Leeds",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmkg59zr303xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 02 Dec 2026 22:31:27 GMT"
-    },
-    {
-      "title": "McBurnie scores again as Hull come from behind to draw with Forest",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ck5y1qg4g2qro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 02 Dec 2026 22:31:35 GMT"
-    },
     {
       "title": "Hakimi and Temwa Chawinga named African players of the year",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmzx9gk5991ko?at_medium=RSS&at_campaign=rss",
@@ -558,10 +528,10 @@
       "published": "Fri, 04 Dec 2026 08:07:34 GMT"
     },
     {
-      "title": "Fans to protest against Old Trafford plans; Maresca’s Pro Ref plea; Dutch FA condemns trio’s historical racist posts: football – live",
+      "title": "Pochettino says United ‘not in the best mental state’; Nyoni signs six-year Liverpool deal: football – live",
       "url": "https://www.theguardian.com/football/live/2026/dec/04/premier-league-fa-cup-news-tottenham-revival-stalls-and-more-football-live",
       "source": "The Guardian Football",
-      "published": "Fri, 04 Dec 2026 13:16:43 GMT"
+      "published": "Fri, 04 Dec 2026 15:08:13 GMT"
     },
     {
       "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
@@ -654,7 +624,7 @@
       "published": "Fri, 04 Dec 2026 12:00:54 GMT"
     },
     {
-      "title": "Hunger of young squad key to our success - McInnes",
+      "title": "Hunger of young squad key to Rangers' success - McInnes",
       "url": "https://www.bbc.co.uk/sport/football/articles/cqn4e0nwn9ypo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport Football",
       "published": "Fri, 04 Dec 2026 12:21:17 GMT"
@@ -664,6 +634,36 @@
       "url": "https://www.theguardian.com/football/2022/mar/22/sign-up-for-our-new-womens-football-newsletter-moving-the-goalposts",
       "source": "The Guardian Football",
       "published": "Tue, 22 Mar 2022 16:57:35 GMT"
+    },
+    {
+      "title": "Fernandes needs to show calmness and manners with officials - Pochettino",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6jd7jvv0k31o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Fri, 04 Dec 2026 15:14:51 GMT"
+    },
+    {
+      "title": "England unthinkable without 150-cap Bronze",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmwy0ngz2yv8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Fri, 04 Dec 2026 13:37:14 GMT"
+    },
+    {
+      "title": "Time to bring in Bournemouth players? FPL gameweek 14 dilemmas",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw33g8ky4p0ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Fri, 04 Dec 2026 14:58:17 GMT"
+    },
+    {
+      "title": "What to expect in three-way Scottish title race this weekend",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3vg2n1p5725o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Fri, 04 Dec 2026 13:33:18 GMT"
+    },
+    {
+      "title": "Premier League news: Maresca tells Pro Ref to release tapes; Dowman not being loaned out",
+      "url": "https://www.theguardian.com/football/2026/dec/04/premier-league-news-the-talk-manchester-city-arsenal-tottenham",
+      "source": "The Guardian Football",
+      "published": "Fri, 04 Dec 2026 14:41:40 GMT"
     }
   ]
 }
