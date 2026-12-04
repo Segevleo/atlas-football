@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T17:15:35.513238+00:00",
+  "last_updated": "2026-12-04T18:14:16.498054+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,36 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "How Sirius went from ultimate choke to last-gasp Swedish title triumph",
-      "url": "https://www.theguardian.com/football/2026/dec/01/ik-sirius-allsvenskan-title-triumph-goteborg-hammarby-vasteras-final-day",
-      "source": "The Guardian Football",
-      "published": "Tue, 01 Dec 2026 07:00:18 GMT"
-    },
-    {
-      "title": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Thu, 03 Dec 2026 00:16:50 GMT"
-    },
-    {
-      "title": "Estevao's escape act drags Chelsea's Alonso back from crisis point",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cknv4201ry9no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 02 Dec 2026 23:13:46 GMT"
-    },
-    {
-      "title": "Change of striker but same story as lack of killer instinct hurts Arsenal",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck24e60gdq1zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Thu, 03 Dec 2026 00:36:57 GMT"
-    },
-    {
-      "title": "Maresca finds solution to Fernandez problem as Man City's £125m man shines",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5n4el4kj237o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 02 Dec 2026 23:05:43 GMT"
-    },
     {
       "title": "Barcola finally 'arrives' for Liverpool - but Sunderland fury at opener",
       "url": "https://www.bbc.co.uk/sport/football/articles/cm36gzl6g5p1o?at_medium=RSS&at_campaign=rss",
@@ -471,7 +441,7 @@
       "title": "Pochettino says United ‘not in the best mental state’; Nyoni signs six-year Liverpool deal: football – live",
       "url": "https://www.theguardian.com/football/live/2026/dec/04/premier-league-fa-cup-news-tottenham-revival-stalls-and-more-football-live",
       "source": "The Guardian Football",
-      "published": "Fri, 04 Dec 2026 17:04:45 GMT"
+      "published": "Fri, 04 Dec 2026 17:51:13 GMT"
     },
     {
       "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
@@ -664,6 +634,36 @@
       "url": "https://www.theguardian.com/sport/2026/dec/04/f1-season-finale-big-premier-league-derbies-and-nfl-action-follow-with-us",
       "source": "The Guardian Football",
       "published": "Fri, 04 Dec 2026 16:19:45 GMT"
+    },
+    {
+      "title": "BBC to show Dundee & Aberdeen Scottish Cup ties",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9kgmkmnej5eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Fri, 04 Dec 2026 17:10:22 GMT"
+    },
+    {
+      "title": "Football Daily",
+      "url": "https://www.bbc.co.uk/sounds/play/m00352d9?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Fri, 04 Dec 2026 17:42:00 GMT"
+    },
+    {
+      "title": "Wilfried Nancy tapped to lead LAFC in first job since 33-day stint at Celtic",
+      "url": "https://www.theguardian.com/football/2026/dec/04/wilfried-nancy-lafc-mls-job-celtic",
+      "source": "The Guardian Football",
+      "published": "Fri, 04 Dec 2026 17:34:48 GMT"
+    },
+    {
+      "title": "Sunderland in choppy waters as Jaissle eyes ‘big chance’ to end Newcastle’s wait",
+      "url": "https://www.theguardian.com/football/2026/dec/04/newcastle-sunderland-regis-le-bris-matthias-jaissle-premier-league",
+      "source": "The Guardian Football",
+      "published": "Fri, 04 Dec 2026 17:40:39 GMT"
+    },
+    {
+      "title": "Dango Ouattara’s late Brentford leveller stuns Arsenal and angers Mikel Arteta",
+      "url": "https://www.theguardian.com/football/2026/dec/02/brentford-v-arsenal-premier-league-match-report",
+      "source": "The Guardian Football",
+      "published": "Wed, 02 Dec 2026 22:20:14 GMT"
     }
   ]
 }
