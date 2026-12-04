@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T09:23:41.198104+00:00",
+  "last_updated": "2026-12-04T11:09:59.370129+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,42 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Newcastle United v Manchester United: Premier League – live",
-      "url": "https://www.theguardian.com/football/live/2026/dec/02/newcastle-united-v-manchester-united-premier-league-live",
-      "source": "The Guardian Football",
-      "published": "Wed, 02 Dec 2026 20:58:48 GMT"
-    },
-    {
-      "title": "Nice are enjoying a revival, but fans are still staying away",
-      "url": "https://www.theguardian.com/football/2026/nov/30/ligue-1-nice-revival-season-fans-big-games",
-      "source": "The Guardian Football",
-      "published": "Mon, 30 Nov 2026 15:41:20 GMT"
-    },
-    {
-      "title": "Ramsey and Wilshere reunite to see Luton and Oxford deliver breathless draw",
-      "url": "https://www.theguardian.com/football/2026/nov/29/jack-wilshere-aaron-ramsey-luton-oxford-league-one",
-      "source": "The Guardian Football",
-      "published": "Sun, 29 Nov 2026 07:55:03 GMT"
-    },
-    {
-      "title": "Tarik Muharemovic: ‘Dad is at every Leeds game. I sometimes hear him shouting from the stands’",
-      "url": "https://www.theguardian.com/football/2026/nov/27/tarik-muharemovic-leeds-bosnia-dad-parents",
-      "source": "The Guardian Football",
-      "published": "Fri, 27 Nov 2026 09:57:44 GMT"
-    },
-    {
-      "title": "Liverpool offer Mac Allister new deal - Thursday's gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqm2l1rlgkpwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 02 Dec 2026 20:16:50 GMT"
-    },
-    {
-      "title": "Actor Jackman 'on verge of Norwich investment'",
-      "url": "https://www.bbc.co.uk/news/articles/cr3wg72nzjq7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 02 Dec 2026 21:12:25 GMT"
-    },
     {
       "title": "Ronaldo 'nervous' when son joined Al-Nassr training",
       "url": "https://www.bbc.co.uk/sport/football/articles/c62058lj3dj8o?at_medium=RSS&at_campaign=rss",
@@ -600,7 +564,7 @@
       "published": "Wed, 02 Dec 2026 04:13:06 GMT"
     },
     {
-      "title": "The quickest FA Cup goal that will never be watched back",
+      "title": "The quickest FA Cup goal that will never be watched again",
       "url": "https://www.bbc.co.uk/sport/football/articles/c6z0knpdzvpyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport Football",
       "published": "Fri, 04 Dec 2026 06:35:58 GMT"
@@ -630,10 +594,10 @@
       "published": "Fri, 04 Dec 2026 08:07:34 GMT"
     },
     {
-      "title": "Premier League and FA Cup team news, Spurs’ revival stalls and more: football – live",
+      "title": "Fans to protest against Old Trafford plans; Maresca’s Pro Ref plea; Dutch FA condemns trio’s historical racist posts: football – live",
       "url": "https://www.theguardian.com/football/live/2026/dec/04/premier-league-fa-cup-news-tottenham-revival-stalls-and-more-football-live",
       "source": "The Guardian Football",
-      "published": "Fri, 04 Dec 2026 09:17:28 GMT"
+      "published": "Fri, 04 Dec 2026 11:01:31 GMT"
     },
     {
       "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
@@ -664,6 +628,42 @@
       "url": "https://www.theguardian.com/football/2026/sep/02/premier-league-transfer-window-club-analysis-summer-2026",
       "source": "The Guardian Football",
       "published": "Wed, 02 Sep 2026 08:30:27 GMT"
+    },
+    {
+      "title": "'A big blow' - How do West Ham replace Bowen?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2e5pzyxjdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Fri, 04 Dec 2026 10:18:11 GMT"
+    },
+    {
+      "title": "Old favourite or new face - what now for Kilmarnock?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw8dv0gzjjvvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Fri, 04 Dec 2026 10:50:21 GMT"
+    },
+    {
+      "title": "Which Premier League players are close to yellow-card suspensions?",
+      "url": "https://www.bbc.co.uk/sport/articles/cr3wj7wg35pxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Fri, 04 Dec 2026 10:37:05 GMT"
+    },
+    {
+      "title": "'New chapter' for Gateshead as takeover completed",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cry86y2e87wno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Fri, 04 Dec 2026 10:11:30 GMT"
+    },
+    {
+      "title": "Sign up for the Football Daily newsletter: our free football email",
+      "url": "https://www.theguardian.com/info/2022/nov/14/football-daily-email-sign-up",
+      "source": "The Guardian Football",
+      "published": "Mon, 14 Nov 2022 09:05:50 GMT"
+    },
+    {
+      "title": "The making of Yassir Zabiri: how Racing Santander found La Liga’s latest sensation",
+      "url": "https://www.theguardian.com/football/2026/nov/30/yassir-zabiri-racing-santander-la-liga-striker",
+      "source": "The Guardian Football",
+      "published": "Mon, 30 Nov 2026 18:31:18 GMT"
     }
   ]
 }
