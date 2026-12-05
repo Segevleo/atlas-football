@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T11:59:57.179309+00:00",
+  "last_updated": "2026-12-05T13:15:35.934826+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,30 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Deadpool v Wolverine: Hugh Jackman nears Norwich stake before Wrexham clash",
-      "url": "https://www.theguardian.com/football/2026/dec/03/deadpool-v-wolverine-derby-hugh-jackman-nears-stake-norwich-wrexham-championship",
-      "source": "The Guardian Football",
-      "published": "Thu, 03 Dec 2026 14:43:43 GMT"
-    },
-    {
-      "title": "From plastic pitch to PSG - Askou's transformational year",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqy7rnmxn014o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Thu, 03 Dec 2026 15:42:26 GMT"
-    },
-    {
-      "title": "New Swansea boss offers Williams coaching role",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crjeq1wqpy3zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Thu, 03 Dec 2026 16:14:38 GMT"
-    },
-    {
-      "title": "Are Hull City changing Premier League football?",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m0035lwy?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Thu, 03 Dec 2026 16:00:00 GMT"
-    },
     {
       "title": "‘Mauricio has a huge personality’: former players on excelling under Pochettino",
       "url": "https://www.theguardian.com/football/2026/dec/03/mauricio-pochettino-personality-former-players-manchester-united",
@@ -663,7 +639,31 @@
       "title": "Chelsea v Liverpool: Premier League – live",
       "url": "https://www.theguardian.com/football/live/2026/dec/05/chelsea-v-liverpool-premier-league-live-score-updates",
       "source": "The Guardian Football",
-      "published": "Sat, 05 Dec 2026 11:49:11 GMT"
+      "published": "Sat, 05 Dec 2026 13:05:09 GMT"
+    },
+    {
+      "title": "Man Utd fans try to stop team leaving training ground",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sat, 05 Dec 2026 12:54:09 GMT"
+    },
+    {
+      "title": "Football Daily",
+      "url": "https://www.bbc.co.uk/sounds/play/p0prl521?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sat, 05 Dec 2026 10:04:00 GMT"
+    },
+    {
+      "title": "Manchester United players blocked from leaving training ground before game",
+      "url": "https://www.theguardian.com/football/2026/dec/05/manchester-united-players-blocked-from-leaving-training-ground-before-coventry-game-protest",
+      "source": "The Guardian Football",
+      "published": "Sat, 05 Dec 2026 12:55:36 GMT"
+    },
+    {
+      "title": "Robbie Savage can move on from Cambridge beating Posh but I’m still enjoying it | Max Rushden",
+      "url": "https://www.theguardian.com/football/2026/dec/03/robbie-savage-cambridge-peterborough",
+      "source": "The Guardian Football",
+      "published": "Thu, 03 Dec 2026 13:32:40 GMT"
     }
   ]
 }
