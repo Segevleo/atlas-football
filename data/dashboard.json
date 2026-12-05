@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T05:20:41.561307+00:00",
+  "last_updated": "2026-12-05T07:25:28.172018+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,30 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Scotland confirm Docherty leg break in Sweden defeat",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crp3e9p03vllo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 02 Dec 2026 16:39:55 GMT"
-    },
-    {
-      "title": "What are the latest comeback wins in Premier League history?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwm2mylmn5m6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Thu, 03 Dec 2026 10:38:12 GMT"
-    },
-    {
-      "title": "Clarke 'one phone call away' from return to management",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6lym1x7y0m2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Thu, 03 Dec 2026 10:20:25 GMT"
-    },
-    {
-      "title": "How to follow the FA Cup on the BBC this weekend",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c3lyl52j0vg4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Thu, 03 Dec 2026 11:19:44 GMT"
-    },
     {
       "title": "Pro Ref tells Manchester City penalty claim at Arsenal should have been reviewed",
       "url": "https://www.theguardian.com/football/2026/dec/03/pro-ref-manchester-city-penalty-claim-reviewed-gyokeres-var",
@@ -664,6 +640,30 @@
       "url": "https://www.theguardian.com/football/2026/dec/04/european-football-bayern-munich-paderborn-bologna-roma-psg",
       "source": "The Guardian Football",
       "published": "Fri, 04 Dec 2026 23:05:26 GMT"
+    },
+    {
+      "title": "From Anfield to Harvard: Origi on Liverpool and life after football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sat, 05 Dec 2026 06:47:58 GMT"
+    },
+    {
+      "title": "Man-management is harder without full control of your club - Pulis",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqly4m78er66o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sat, 05 Dec 2026 07:12:34 GMT"
+    },
+    {
+      "title": "Who am I? Plus today's other quizzes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr4gnv1ld82no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sat, 05 Dec 2026 06:53:35 GMT"
+    },
+    {
+      "title": "Chapecoense plane crash survivor Alan Ruschel: ‘I need to tell my story’",
+      "url": "https://www.theguardian.com/football/2026/dec/05/chapecoense-plane-crash-survivor-alan-ruschel-interview-brazil",
+      "source": "The Guardian Football",
+      "published": "Sat, 05 Dec 2026 06:00:21 GMT"
     }
   ]
 }
