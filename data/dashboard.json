@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T13:15:35.934826+00:00",
+  "last_updated": "2026-12-05T14:20:35.866434+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,12 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "‘Mauricio has a huge personality’: former players on excelling under Pochettino",
-      "url": "https://www.theguardian.com/football/2026/dec/03/mauricio-pochettino-personality-former-players-manchester-united",
-      "source": "The Guardian Football",
-      "published": "Thu, 03 Dec 2026 17:00:20 GMT"
-    },
     {
       "title": "Football Daily | Jog on, bonito: Brazilian relegation battle grinds to a halt as giants felled",
       "url": "https://www.theguardian.com/football/2026/dec/03/brazilian-relegation-battle-botafogo-gremio-internacional-football-daily-newsletter",
@@ -639,13 +633,13 @@
       "title": "Chelsea v Liverpool: Premier League – live",
       "url": "https://www.theguardian.com/football/live/2026/dec/05/chelsea-v-liverpool-premier-league-live-score-updates",
       "source": "The Guardian Football",
-      "published": "Sat, 05 Dec 2026 13:05:09 GMT"
+      "published": "Sat, 05 Dec 2026 14:04:33 GMT"
     },
     {
       "title": "Man Utd fans try to stop team leaving training ground",
       "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport Football",
-      "published": "Sat, 05 Dec 2026 12:54:09 GMT"
+      "published": "Sat, 05 Dec 2026 14:07:49 GMT"
     },
     {
       "title": "Football Daily",
@@ -664,6 +658,12 @@
       "url": "https://www.theguardian.com/football/2026/dec/03/robbie-savage-cambridge-peterborough",
       "source": "The Guardian Football",
       "published": "Thu, 03 Dec 2026 13:32:40 GMT"
+    },
+    {
+      "title": "Manchester United v Coventry under threat; Aston Villa v Crystal Palace: football - live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/05/manchester-united-v-coventry-aston-villa-v-crystal-palace-and-more-football-live",
+      "source": "The Guardian Football",
+      "published": "Sat, 05 Dec 2026 14:04:55 GMT"
     }
   ]
 }
