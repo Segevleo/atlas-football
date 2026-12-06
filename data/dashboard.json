@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T14:59:06.201337+00:00",
+  "last_updated": "2026-12-06T15:57:00.178726+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,18 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "'It's what we needed' - Alonso praises Chelsea spirit after victory",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cq0k6dgjzr1go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 02 Dec 2026 23:21:59 GMT"
-    },
-    {
-      "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
-      "url": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
-      "source": "The Guardian Football",
-      "published": "Sat, 05 Dec 2026 18:53:17 GMT"
-    },
     {
       "title": "Xabi Alonso saved and Manchester United’s relegation battle | Football Weekly – video",
       "url": "https://www.theguardian.com/football/video/2026/dec/03/xabi-alonso-saved-and-manchester-uniteds-relegation-battle-football-weekly-video",
@@ -255,7 +243,7 @@
       "title": "FA Cup second round: Stevenage manager apologises after sorry loss to Exeter",
       "url": "https://www.theguardian.com/football/2026/dec/05/fa-cup-second-round-stevenage-exeter-leyton-orient-shrewsbury-burton",
       "source": "The Guardian Football",
-      "published": "Sat, 05 Dec 2026 19:15:48 GMT"
+      "published": "Sun, 06 Dec 2026 15:20:36 GMT"
     },
     {
       "title": "Sign up for the Football Daily newsletter: our free football email",
@@ -639,7 +627,7 @@
       "title": "Newcastle v Sunderland: Premier League – live",
       "url": "https://www.theguardian.com/football/live/2026/dec/06/newcastle-v-sunderland-premier-league-live",
       "source": "The Guardian Football",
-      "published": "Sun, 06 Dec 2026 14:50:12 GMT"
+      "published": "Sun, 06 Dec 2026 15:43:51 GMT"
     },
     {
       "title": "All you need to know about 2027 Women's World Cup",
@@ -664,6 +652,18 @@
       "url": "https://www.theguardian.com/football/2026/dec/05/championship-roundup-middlesbrough-derby-wolves-southampton-west-brom-stoke",
       "source": "The Guardian Football",
       "published": "Sun, 06 Dec 2026 14:07:33 GMT"
+    },
+    {
+      "title": "Al-Mubarak and Soriano knew about Manchester City sham contracts, says full judgment",
+      "url": "https://www.theguardian.com/football/2026/dec/06/manchester-city-al-mubarak-soriano-sham-contracts-full-judgment",
+      "source": "The Guardian Football",
+      "published": "Sun, 06 Dec 2026 14:51:44 GMT"
+    },
+    {
+      "title": "Tottenham v Arsenal: Premier League – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/06/tottenham-v-arsenal-premier-league-live",
+      "source": "The Guardian Football",
+      "published": "Sun, 06 Dec 2026 15:36:32 GMT"
     }
   ]
 }
