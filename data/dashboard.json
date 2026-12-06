@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T01:24:23.335953+00:00",
+  "last_updated": "2026-12-06T03:00:16.373443+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,18 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Wales eyeing history again in World Cup bid",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm9q8p3ewynvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 05 Dec 2026 10:06:03 GMT"
-    },
-    {
-      "title": "'I drove 4,000 miles to every club that signed me in football game'",
-      "url": "https://www.bbc.co.uk/news/articles/cwx2ep8l0ldro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 05 Dec 2026 06:30:58 GMT"
-    },
     {
       "title": "O'Neill 'confident' NI will qualify for Euro 2028",
       "url": "https://www.bbc.co.uk/sport/football/articles/c6742wkpj459o?at_medium=RSS&at_campaign=rss",
@@ -664,6 +652,18 @@
       "url": "https://www.theguardian.com/football/2026/dec/04/manchester-united-premier-league-relegation-glazers-pochettino",
       "source": "The Guardian Football",
       "published": "Fri, 04 Dec 2026 20:00:05 GMT"
+    },
+    {
+      "title": "Chapecoense plane crash survivor Alan Ruschel: ‘I need to tell my story’",
+      "url": "https://www.theguardian.com/football/2026/dec/05/chapecoense-plane-crash-survivor-alan-ruschel-interview-brazil",
+      "source": "The Guardian Football",
+      "published": "Sat, 05 Dec 2026 06:00:21 GMT"
+    },
+    {
+      "title": "De Zerbi is forging steel and style to offer Spurs hope before Arsenal test",
+      "url": "https://www.theguardian.com/football/2026/dec/05/roberto-de-zerbi-tottenham-arsenal-north-london-derby-premier-league",
+      "source": "The Guardian Football",
+      "published": "Sat, 05 Dec 2026 08:00:21 GMT"
     }
   ]
 }
