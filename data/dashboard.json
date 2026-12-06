@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T11:57:15.946121+00:00",
+  "last_updated": "2026-12-06T13:11:02.837527+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,24 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "First-half display not at expected 'standards' - Iraola",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cvlyj5dp04peo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 05 Dec 2026 15:04:48 GMT"
-    },
-    {
-      "title": "Bolton beat Blackburn to end winless home run",
-      "url": "https://www.bbc.co.ukundefined/?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 05 Dec 2026 16:41:18 GMT"
-    },
-    {
-      "title": "Chelsea make Liverpool pay after Barcola sees red in dominant victory",
-      "url": "https://www.theguardian.com/football/2026/dec/05/chelsea-liverpool-premier-league-match-report",
-      "source": "The Guardian Football",
-      "published": "Sat, 05 Dec 2026 14:39:32 GMT"
-    },
     {
       "title": "Championship roundup: Wolves put four past Southampton to go top; Stoke beat QPR",
       "url": "https://www.theguardian.com/football/2026/dec/05/championship-roundup-middlesbrough-derby-wolves-southampton-west-brom-stoke",
@@ -432,7 +414,7 @@
       "published": "Sat, 05 Dec 2026 22:45:46 GMT"
     },
     {
-      "title": "Foden might leave Man City - Sunday's gossip",
+      "title": "Foden future uncertain at Man City - Sunday's gossip",
       "url": "https://www.bbc.co.uk/sport/football/articles/cqjd79y8rkd0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport Football",
       "published": "Sat, 05 Dec 2026 21:55:54 GMT"
@@ -664,6 +646,24 @@
       "url": "https://www.theguardian.com/football/2026/dec/06/manchester-united-coventry-protest-glazer-family-jim-ratcliffe",
       "source": "The Guardian Football",
       "published": "Sun, 06 Dec 2026 10:51:43 GMT"
+    },
+    {
+      "title": "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 06 Dec 2026 11:59:19 GMT"
+    },
+    {
+      "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
+      "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 06 Dec 2026 12:58:27 GMT"
+    },
+    {
+      "title": "Newcastle v Sunderland: Premier League – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/06/newcastle-v-sunderland-premier-league-live",
+      "source": "The Guardian Football",
+      "published": "Sun, 06 Dec 2026 12:55:55 GMT"
     }
   ]
 }
