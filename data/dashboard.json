@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T06:10:13.621432+00:00",
+  "last_updated": "2026-12-06T07:24:25.761575+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,18 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "O'Neill 'confident' NI will qualify for Euro 2028",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6742wkpj459o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 05 Dec 2026 10:17:27 GMT"
-    },
-    {
-      "title": "One game from Brazil - can Republic of Ireland reach World Cup?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crgj3w3j6p3lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 05 Dec 2026 10:09:37 GMT"
-    },
     {
       "title": "Burn extends Newcastle deal until summer of 2028",
       "url": "https://www.bbc.co.uk/sport/football/articles/cwzr50y6yj8do?at_medium=RSS&at_campaign=rss",
@@ -420,7 +408,7 @@
       "published": "Sat, 05 Dec 2026 20:00:34 GMT"
     },
     {
-      "title": "European football: Inter salvage point; Schick fires Leverkusen up to second",
+      "title": "European football: Inter salvage point in wild 4-4 draw; Barcelona ease nine points clear",
       "url": "https://www.theguardian.com/football/2026/dec/05/european-football-inter-frosinone-bayer-leverkusen-barcelona",
       "source": "The Guardian Football",
       "published": "Sat, 05 Dec 2026 23:10:57 GMT"
@@ -664,6 +652,18 @@
       "url": "https://www.theguardian.com/football/2026/dec/05/roberto-de-zerbi-tottenham-arsenal-north-london-derby-premier-league",
       "source": "The Guardian Football",
       "published": "Sat, 05 Dec 2026 08:00:21 GMT"
+    },
+    {
+      "title": "Why Euro 2028 draw is so complicated - and what it means for the co-hosts",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx27ewxx1y5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 06 Dec 2026 06:23:39 GMT"
+    },
+    {
+      "title": "Who am I? Plus today's other quizzes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv2d91jn5y9jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 06 Dec 2026 06:57:35 GMT"
     }
   ]
 }
