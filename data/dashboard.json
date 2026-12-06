@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T20:58:39.535707+00:00",
+  "last_updated": "2026-12-06T21:57:40.460936+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,36 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "FA Cup second round: Stevenage manager apologises after sorry loss to Exeter",
-      "url": "https://www.theguardian.com/football/2026/dec/05/fa-cup-second-round-stevenage-exeter-leyton-orient-shrewsbury-burton",
-      "source": "The Guardian Football",
-      "published": "Sun, 06 Dec 2026 20:08:33 GMT"
-    },
-    {
-      "title": "Sign up for the Football Daily newsletter: our free football email",
-      "url": "https://www.theguardian.com/info/2022/nov/14/football-daily-email-sign-up",
-      "source": "The Guardian Football",
-      "published": "Mon, 14 Nov 2022 09:05:50 GMT"
-    },
-    {
-      "title": "Women’s transfer window summer 2026: all deals from world’s top six leagues",
-      "url": "https://www.theguardian.com/football/ng-interactive/2026/sep/01/womens-transfer-window-summer-2026-all-deals-from-worlds-top-six-leagues",
-      "source": "The Guardian Football",
-      "published": "Tue, 22 Sep 2026 08:59:39 GMT"
-    },
-    {
-      "title": "Men’s transfer window summer 2026: all deals from Europe’s top five leagues",
-      "url": "https://www.theguardian.com/football/ng-interactive/2026/sep/01/mens-transfer-window-summer-2026-all-deals-from-europes-top-five-leagues",
-      "source": "The Guardian Football",
-      "published": "Tue, 01 Sep 2026 12:12:32 GMT"
-    },
-    {
-      "title": "'People wrote me off' - critics fuel Calvert-Lewin's Leeds revival",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5y4jwxkmr74o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 05 Dec 2026 20:32:02 GMT"
-    },
     {
       "title": "Leicester put five past non-league Dover to reach third round",
       "url": "https://www.bbc.co.uk/sport/football/videos/cqd01y9j92xno?at_medium=RSS&at_campaign=rss",
@@ -612,7 +582,7 @@
       "published": "Sun, 06 Dec 2026 19:46:28 GMT"
     },
     {
-      "title": "England could face Sweden in Euro 2028 qualifiers after complex draw is made",
+      "title": "Tuchel optimistic over Kane’s fitness and England’s Euro 2028 qualifying draw",
       "url": "https://www.theguardian.com/football/2026/dec/06/england-sweden-israel-norway-euro-2028-qualifiers-graham-potter",
       "source": "The Guardian Football",
       "published": "Sun, 06 Dec 2026 18:57:30 GMT"
@@ -664,6 +634,36 @@
       "url": "https://www.theguardian.com/football/2026/dec/05/xabi-alonso-chelsea-emmanuel-emegha-liverpool",
       "source": "The Guardian Football",
       "published": "Sat, 05 Dec 2026 17:59:26 GMT"
+    },
+    {
+      "title": "Extraordinary era is over - but Arsenal set pace in throwback season",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 06 Dec 2026 21:31:26 GMT"
+    },
+    {
+      "title": "Belgium or Germany await Wales in Euro 2028 qualifying",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6n4k3x9y5kjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 06 Dec 2026 21:05:30 GMT"
+    },
+    {
+      "title": "Kroupi on Arsenal's radar - Monday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckq5v75pgl4po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 06 Dec 2026 21:38:23 GMT"
+    },
+    {
+      "title": "Lincoln name ex-Swansea boss Sheehan as head coach",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwm2m91612y0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 06 Dec 2026 21:16:34 GMT"
+    },
+    {
+      "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
+      "url": "https://www.theguardian.com/football/2026/dec/04/angel-diaz-alexis-sanchez-wimborne-bradford-fa-cup",
+      "source": "The Guardian Football",
+      "published": "Fri, 04 Dec 2026 08:00:39 GMT"
     }
   ]
 }
