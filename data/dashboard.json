@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T17:55:22.265235+00:00",
+  "last_updated": "2026-12-06T19:03:32.062449+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,42 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Villa second-half response 'fantastic' - Emery",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cq4gnl170gz8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 05 Dec 2026 17:47:46 GMT"
-    },
-    {
-      "title": "Who is talking rubbish? Sutton's predictions v Count Binface",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr7821ved12po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Thu, 03 Dec 2026 22:53:08 GMT"
-    },
-    {
-      "title": "Bergvall rescues a point for Spurs against Fulham",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c6ly5exzvnpzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Thu, 03 Dec 2026 22:34:40 GMT"
-    },
-    {
-      "title": "A bad month for VAR - but has it actually got worse?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cklyew1d45xjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Thu, 03 Dec 2026 19:02:55 GMT"
-    },
-    {
-      "title": "Maresca finds solution to Fernandez problem as Man City's £125m man shines",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5n4el4kj237o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 02 Dec 2026 23:05:43 GMT"
-    },
-    {
-      "title": "Aston Villa fight back for stunning draw as Crystal Palace blow three-goal lead",
-      "url": "https://www.theguardian.com/football/2026/dec/05/aston-villa-crystal-palace-premier-league-match-report",
-      "source": "The Guardian Football",
-      "published": "Sat, 05 Dec 2026 17:38:28 GMT"
-    },
     {
       "title": "Calvert-Lewin grabs late winner to deny Ipswich and boost Leeds’ Euro dream",
       "url": "https://www.theguardian.com/football/2026/dec/05/leeds-ipswich-premier-league-match-report",
@@ -630,10 +594,10 @@
       "published": "Sun, 06 Dec 2026 14:51:44 GMT"
     },
     {
-      "title": "Tottenham v Arsenal: Premier League – live",
+      "title": "Tottenham 1-1 Arsenal: Premier League – live reaction",
       "url": "https://www.theguardian.com/football/live/2026/dec/06/tottenham-v-arsenal-premier-league-live",
       "source": "The Guardian Football",
-      "published": "Sun, 06 Dec 2026 17:49:50 GMT"
+      "published": "Sun, 06 Dec 2026 18:43:55 GMT"
     },
     {
       "title": "Sunderland take derby glory as 10-man Newcastle rue Amar Dedic antics",
@@ -664,6 +628,42 @@
       "url": "https://www.bbc.co.uk/sport/football/videos/cqx2ep92rvrko?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport Football",
       "published": "Sun, 06 Dec 2026 16:59:41 GMT"
+    },
+    {
+      "title": "The detail behind the deception in Man City 'sham' deals - over 958 pages",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 06 Dec 2026 18:46:09 GMT"
+    },
+    {
+      "title": "Sweden or Serbia? England learn Euro 2028 qualifying opponents",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjn503wx9qnyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 06 Dec 2026 18:56:29 GMT"
+    },
+    {
+      "title": "Tonali's all-action display but no Havertz threat - Tottenham v Arsenal ratings",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c893reykwez5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 06 Dec 2026 18:29:57 GMT"
+    },
+    {
+      "title": "Luton score four in FA Cup win over Fylde",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c3vg2nxv9djgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 06 Dec 2026 18:26:09 GMT"
+    },
+    {
+      "title": "Gabriel rescues derby point for Arsenal after Kudus’ spectacular Spurs strike",
+      "url": "https://www.theguardian.com/football/2026/dec/06/tottenham-arsenal-premier-league-match-report",
+      "source": "The Guardian Football",
+      "published": "Sun, 06 Dec 2026 18:36:05 GMT"
+    },
+    {
+      "title": "European football: Real Madrid held at Athletic Club after Tchouaméni sees red",
+      "url": "https://www.theguardian.com/football/2026/dec/06/european-football-real-madrid-borussia-dortmund-lazio-juventus",
+      "source": "The Guardian Football",
+      "published": "Sun, 06 Dec 2026 18:24:13 GMT"
     }
   ]
 }
