@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T14:12:55.712137+00:00",
+  "last_updated": "2026-12-06T14:59:06.201337+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,18 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Caicedo in midfield, Welbeck up top - Alonso's Chelsea click",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwm2mr8v3z47o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 05 Dec 2026 16:36:06 GMT"
-    },
-    {
-      "title": "'We have to keep believing' - Pochettino urges Man Utd to 'stay strong'",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c64gnkvv7ejlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 02 Dec 2026 23:38:25 GMT"
-    },
     {
       "title": "'It's what we needed' - Alonso praises Chelsea spirit after victory",
       "url": "https://www.bbc.co.uk/sport/football/videos/cq0k6dgjzr1go?at_medium=RSS&at_campaign=rss",
@@ -651,7 +639,7 @@
       "title": "Newcastle v Sunderland: Premier League – live",
       "url": "https://www.theguardian.com/football/live/2026/dec/06/newcastle-v-sunderland-premier-league-live",
       "source": "The Guardian Football",
-      "published": "Sun, 06 Dec 2026 13:57:33 GMT"
+      "published": "Sun, 06 Dec 2026 14:50:12 GMT"
     },
     {
       "title": "All you need to know about 2027 Women's World Cup",
@@ -664,6 +652,18 @@
       "url": "https://www.theguardian.com/football/2026/dec/05/chelsea-liverpool-premier-league-match-report",
       "source": "The Guardian Football",
       "published": "Sat, 05 Dec 2026 14:39:32 GMT"
+    },
+    {
+      "title": "Blackpool into round three with victory over Salisbury",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmrlgeyjj9dro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 06 Dec 2026 14:35:30 GMT"
+    },
+    {
+      "title": "Championship roundup: Wolves put four past Southampton to go top; Stoke beat QPR",
+      "url": "https://www.theguardian.com/football/2026/dec/05/championship-roundup-middlesbrough-derby-wolves-southampton-west-brom-stoke",
+      "source": "The Guardian Football",
+      "published": "Sun, 06 Dec 2026 14:07:33 GMT"
     }
   ]
 }
