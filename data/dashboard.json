@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T15:57:00.178726+00:00",
+  "last_updated": "2026-12-06T16:58:04.505166+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,18 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Xabi Alonso saved and Manchester United’s relegation battle | Football Weekly – video",
-      "url": "https://www.theguardian.com/football/video/2026/dec/03/xabi-alonso-saved-and-manchester-uniteds-relegation-battle-football-weekly-video",
-      "source": "The Guardian Football",
-      "published": "Thu, 03 Dec 2026 13:45:27 GMT"
-    },
-    {
-      "title": "Lethargic Liverpool struggle to maintain Iraola intensity",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2w4jwkvv1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 05 Dec 2026 16:39:43 GMT"
-    },
     {
       "title": "Former Stockport County player Stokes  hits double to send Reading through",
       "url": "https://www.bbc.co.uk/sport/football/videos/c84gn017x573o?at_medium=RSS&at_campaign=rss",
@@ -663,7 +651,19 @@
       "title": "Tottenham v Arsenal: Premier League – live",
       "url": "https://www.theguardian.com/football/live/2026/dec/06/tottenham-v-arsenal-premier-league-live",
       "source": "The Guardian Football",
-      "published": "Sun, 06 Dec 2026 15:36:32 GMT"
+      "published": "Sun, 06 Dec 2026 16:49:22 GMT"
+    },
+    {
+      "title": "Sunderland take derby glory as 10-man Newcastle rue Amar Dedic antics",
+      "url": "https://www.theguardian.com/football/2026/dec/06/newcastle-sunderland-premier-league-match-report",
+      "source": "The Guardian Football",
+      "published": "Sun, 06 Dec 2026 16:23:04 GMT"
+    },
+    {
+      "title": "Fulham come from behind twice for battling point as boos ring out at Everton",
+      "url": "https://www.theguardian.com/football/2026/dec/06/everton-fulham-premier-league-match-report",
+      "source": "The Guardian Football",
+      "published": "Sun, 06 Dec 2026 16:15:59 GMT"
     }
   ]
 }
