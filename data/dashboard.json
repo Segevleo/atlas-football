@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T23:53:31.563853+00:00",
+  "last_updated": "2026-12-06T01:24:23.335953+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,54 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "From Anfield to Harvard: Origi on Liverpool and life after football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 05 Dec 2026 06:47:58 GMT"
-    },
-    {
-      "title": "Man-management is harder without full control of your club - Pulis",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqly4m78er66o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 05 Dec 2026 07:12:34 GMT"
-    },
-    {
-      "title": "Who am I? Plus today's other quizzes",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr4gnv1ld82no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 05 Dec 2026 06:53:35 GMT"
-    },
-    {
-      "title": "Chapecoense plane crash survivor Alan Ruschel: ‘I need to tell my story’",
-      "url": "https://www.theguardian.com/football/2026/dec/05/chapecoense-plane-crash-survivor-alan-ruschel-interview-brazil",
-      "source": "The Guardian Football",
-      "published": "Sat, 05 Dec 2026 06:00:21 GMT"
-    },
-    {
-      "title": "Toone's England comeback a show of character",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 05 Dec 2026 08:00:37 GMT"
-    },
-    {
-      "title": "Who am I? Guess WSL star No 14",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crpd0g8l5l2xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 05 Dec 2026 07:31:09 GMT"
-    },
-    {
-      "title": "Pochettino faces ‘must-win’ Manchester United clash: Premier League buildup – matchday live",
-      "url": "https://www.theguardian.com/football/live/2026/dec/05/pochettino-faces-must-win-manchester-united-clash-premier-league-buildup-matchday-live",
-      "source": "The Guardian Football",
-      "published": "Sat, 05 Dec 2026 11:48:35 GMT"
-    },
-    {
-      "title": "De Zerbi is forging steel and style to offer Spurs hope before Arsenal test",
-      "url": "https://www.theguardian.com/football/2026/dec/05/roberto-de-zerbi-tottenham-arsenal-north-london-derby-premier-league",
-      "source": "The Guardian Football",
-      "published": "Sat, 05 Dec 2026 08:00:21 GMT"
-    },
     {
       "title": "Wales eyeing history again in World Cup bid",
       "url": "https://www.bbc.co.uk/sport/football/articles/cm9q8p3ewynvo?at_medium=RSS&at_campaign=rss",
@@ -664,6 +616,54 @@
       "url": "https://www.theguardian.com/football/2026/dec/04/newcastle-sunderland-regis-le-bris-matthias-jaissle-premier-league",
       "source": "The Guardian Football",
       "published": "Fri, 04 Dec 2026 17:40:39 GMT"
+    },
+    {
+      "title": "Did protest delay help Man Utd 'play angry' against Coventry?",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cjp3v223ggwxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sat, 05 Dec 2026 23:55:17 GMT"
+    },
+    {
+      "title": "Barrow through to FA Cup third round after dramatic penalty shoot-out",
+      "url": "https://www.bbc.co.uk/sport/football/videos/crkgvy7xvxxpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 06 Dec 2026 00:41:29 GMT"
+    },
+    {
+      "title": "'Main man' Calvert-Lewin finding his 'sweet spot'",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmvg21042n2qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sat, 05 Dec 2026 23:54:53 GMT"
+    },
+    {
+      "title": "How Villa's young subs turned Palace game around",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cr868ye3vnqjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sat, 05 Dec 2026 23:55:12 GMT"
+    },
+    {
+      "title": "Sign up for the Recap newsletter: our free sport highlights email",
+      "url": "https://www.theguardian.com/sport/2017/may/15/the-recap-sign-up-for-the-best-of-the-guardians-sport-coverage",
+      "source": "The Guardian Football",
+      "published": "Mon, 15 May 2017 11:00:43 GMT"
+    },
+    {
+      "title": "Sign up to the Sport in Focus newsletter: the sporting week in photos",
+      "url": "https://www.theguardian.com/sport/2025/oct/01/sign-up-to-the-sport-in-focus-newsletter-the-sporting-week-in-photos",
+      "source": "The Guardian Football",
+      "published": "Wed, 01 Oct 2025 11:00:23 GMT"
+    },
+    {
+      "title": "European football: Bayern scrape past Paderborn as Ulreich evokes memories of late son",
+      "url": "https://www.theguardian.com/football/2026/dec/04/european-football-bayern-munich-paderborn-bologna-roma-psg",
+      "source": "The Guardian Football",
+      "published": "Fri, 04 Dec 2026 23:05:26 GMT"
+    },
+    {
+      "title": "Manchester United should be relegated. It would be good for football and good for the world | Barney Ronay",
+      "url": "https://www.theguardian.com/football/2026/dec/04/manchester-united-premier-league-relegation-glazers-pochettino",
+      "source": "The Guardian Football",
+      "published": "Fri, 04 Dec 2026 20:00:05 GMT"
     }
   ]
 }
