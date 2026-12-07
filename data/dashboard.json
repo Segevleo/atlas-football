@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T08:54:30.903781+00:00",
+  "last_updated": "2026-12-07T10:30:14.191100+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,36 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "The lowest-quality title race in years? Man City and Co stumble again",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 05 Dec 2026 23:50:16 GMT"
-    },
-    {
-      "title": "Forest and Brighton both miss chances in goalless draw",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c9p837g6pdx3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 05 Dec 2026 22:46:33 GMT"
-    },
-    {
-      "title": "'No other team has our spirit' - Andrews on Man City draw",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cwj05nlp0nvvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 05 Dec 2026 23:21:46 GMT"
-    },
-    {
-      "title": "Leyton Orient through to third round after shootout win against Port Vale",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cqgm3401ye7mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 05 Dec 2026 23:04:03 GMT"
-    },
-    {
-      "title": "Newport beat Rochdale in five-goal thriller",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c6kg7vlnr9mjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 05 Dec 2026 22:03:47 GMT"
-    },
     {
       "title": "Breaking point: fans were pushed to limit by Manchester United hierarchy’s contempt | Dominic Booth",
       "url": "https://www.theguardian.com/football/2026/dec/05/breaking-point-manchester-united-fans-protest-club-contempt",
@@ -664,6 +634,36 @@
       "url": "https://www.theguardian.com/football/2026/dec/06/de-zerbi-apologises-to-good-guy-mikel-arteta-for-celebration-after-kudus-goal",
       "source": "The Guardian Football",
       "published": "Sun, 06 Dec 2026 20:58:43 GMT"
+    },
+    {
+      "title": "The young Lionesses with a point to prove before Brazil 2027",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cke8reg63q6qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Mon, 07 Dec 2026 09:56:51 GMT"
+    },
+    {
+      "title": "The no pros - the EFL managers bucking the trend",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck9d79l63e0yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Mon, 07 Dec 2026 09:13:26 GMT"
+    },
+    {
+      "title": "Norwich boss Clement to take medical leave from club",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60qj9pdzlqeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Mon, 07 Dec 2026 10:19:06 GMT"
+    },
+    {
+      "title": "Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble",
+      "url": "https://www.theguardian.com/football/2026/dec/07/womens-world-cup-2027-power-rankings-spain-england-united-states-australia-brazil",
+      "source": "The Guardian Football",
+      "published": "Mon, 07 Dec 2026 09:00:31 GMT"
+    },
+    {
+      "title": "Harry Kane favourite to win BBC Sports Personality of the Year as shortlist revealed",
+      "url": "https://www.theguardian.com/football/2026/dec/07/harry-kane-favourite-to-win-bbc-sports-personality-of-the-year-as-shortlist-revealed",
+      "source": "The Guardian Football",
+      "published": "Mon, 07 Dec 2026 10:08:54 GMT"
     }
   ]
 }
