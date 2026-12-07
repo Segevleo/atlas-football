@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T17:13:28.861817+00:00",
+  "last_updated": "2026-12-07T18:13:58.352132+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,36 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Avram Glazer concedes Manchester United protesting fans have the right to be ‘frustrated’",
-      "url": "https://www.theguardian.com/football/2026/dec/06/manchester-united-coventry-protest-glazer-family-jim-ratcliffe",
-      "source": "The Guardian Football",
-      "published": "Sun, 06 Dec 2026 10:51:43 GMT"
-    },
-    {
-      "title": "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sun, 06 Dec 2026 11:59:19 GMT"
-    },
-    {
-      "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
-      "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sun, 06 Dec 2026 12:58:27 GMT"
-    },
-    {
-      "title": "Newcastle v Sunderland: Premier League – live",
-      "url": "https://www.theguardian.com/football/live/2026/dec/06/newcastle-v-sunderland-premier-league-live",
-      "source": "The Guardian Football",
-      "published": "Sun, 06 Dec 2026 15:43:51 GMT"
-    },
-    {
-      "title": "All you need to know about 2027 Women's World Cup",
-      "url": "https://www.bbc.co.uk/sport/football/articles/clyk6wpppxeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sun, 06 Dec 2026 14:08:57 GMT"
-    },
     {
       "title": "Chelsea make Liverpool pay after Barcola sees red in dominant victory",
       "url": "https://www.theguardian.com/football/2026/dec/05/chelsea-liverpool-premier-league-match-report",
@@ -591,7 +561,7 @@
       "title": "Consortium including Amazon founder Jeff Bezos approved to buy 38% stake in Liverpool",
       "url": "https://www.theguardian.com/football/2026/dec/07/liverpool-premier-league-amazon-stake-jeff-bezos-amit-bhatia",
       "source": "The Guardian Football",
-      "published": "Mon, 07 Dec 2026 14:53:36 GMT"
+      "published": "Mon, 07 Dec 2026 17:13:32 GMT"
     },
     {
       "title": "Arteta insists Arsenal are better than last season – but the stats say different",
@@ -630,7 +600,7 @@
       "published": "Mon, 07 Dec 2026 11:16:18 GMT"
     },
     {
-      "title": "Manchester United have no plans to alter pre-match travel plans after fans’ blockade",
+      "title": "Manchester United not planning to alter pre-match travel plans after fans’ blockade",
       "url": "https://www.theguardian.com/football/2026/dec/07/manchester-united-have-no-plans-to-alter-pre-match-travel-plans-after-fans-blockade",
       "source": "The Guardian Football",
       "published": "Mon, 07 Dec 2026 16:10:45 GMT"
@@ -664,6 +634,36 @@
       "url": "https://www.theguardian.com/football/2026/dec/07/usmnt-roster-jamaica-friendly-steve-cherundolo",
       "source": "The Guardian Football",
       "published": "Mon, 07 Dec 2026 15:12:29 GMT"
+    },
+    {
+      "title": "Sheff Utd win appeal against Tanganga red card",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6792jjx47w4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Mon, 07 Dec 2026 17:31:57 GMT"
+    },
+    {
+      "title": "FA Cup third-round draw – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/07/fa-cup-third-round-draw-live",
+      "source": "The Guardian Football",
+      "published": "Mon, 07 Dec 2026 17:56:01 GMT"
+    },
+    {
+      "title": "Football Daily | Amar Dedic loses his man, his head and place on the pitch in barmy 20 minutes",
+      "url": "https://www.theguardian.com/football/2026/dec/07/amar-dedic-newcastle-football-daily-newsetter",
+      "source": "The Guardian Football",
+      "published": "Mon, 07 Dec 2026 17:07:52 GMT"
+    },
+    {
+      "title": "Studious Rodri faces City reunion on road to taking final ‘small step’ with Barça",
+      "url": "https://www.theguardian.com/football/2026/dec/06/rodri-barcelona-manchester-city-champions-league",
+      "source": "The Guardian Football",
+      "published": "Sun, 06 Dec 2026 08:00:51 GMT"
+    },
+    {
+      "title": "Lionesses face fresh cycle challenge of blending old and new in time for World Cup | Suzanne Wrack",
+      "url": "https://www.theguardian.com/football/2026/dec/06/lionesses-womens-world-cup-england-ukraine",
+      "source": "The Guardian Football",
+      "published": "Sun, 06 Dec 2026 08:00:50 GMT"
     }
   ]
 }
