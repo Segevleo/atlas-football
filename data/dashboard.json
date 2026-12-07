@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T19:39:16.424455+00:00",
+  "last_updated": "2026-12-07T21:09:09.260291+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,30 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Palmer criticism 'ridiculous' says team-mate Rogers",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cj62pd236rk9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sun, 06 Dec 2026 17:00:14 GMT"
-    },
-    {
-      "title": "'There is a lot of anger' - Jaissle on 'unacceptable' penalty decision",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cv98xjz829neo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sun, 06 Dec 2026 17:13:21 GMT"
-    },
-    {
-      "title": "Hulmes and Roefs made 'the difference' in 'crucial' derby - Le Bris",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cqx2ep92rvrko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sun, 06 Dec 2026 16:59:41 GMT"
-    },
-    {
-      "title": "The powerful figures and detail behind Man City deception - over 958 pages",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sun, 06 Dec 2026 18:46:09 GMT"
-    },
     {
       "title": "Sweden or Serbia? England learn Euro 2028 qualifying opponents",
       "url": "https://www.bbc.co.uk/sport/football/articles/cjn503wx9qnyo?at_medium=RSS&at_campaign=rss",
@@ -600,10 +576,10 @@
       "published": "Mon, 07 Dec 2026 17:31:57 GMT"
     },
     {
-      "title": "FA Cup third-round draw: Chelsea v Manchester United, Forest v Liverpool and more – live reaction",
+      "title": "FA Cup third-round draw: Chelsea v Manchester United, Forest v Liverpool and more – as it happened",
       "url": "https://www.theguardian.com/football/live/2026/dec/07/fa-cup-third-round-draw-live",
       "source": "The Guardian Football",
-      "published": "Mon, 07 Dec 2026 19:29:59 GMT"
+      "published": "Mon, 07 Dec 2026 20:19:07 GMT"
     },
     {
       "title": "Football Daily | Amar Dedic loses his man, his head and place on the pitch in barmy 20 minutes",
@@ -664,6 +640,30 @@
       "url": "https://www.theguardian.com/football/2026/dec/05/chapecoense-plane-crash-survivor-alan-ruschel-interview-brazil",
       "source": "The Guardian Football",
       "published": "Sat, 05 Dec 2026 06:00:21 GMT"
+    },
+    {
+      "title": "Manchester City findings have exposed a weak point in football regulator’s powers | Barney Ronay",
+      "url": "https://www.theguardian.com/football/2026/dec/07/manchester-city-findings-weak-point-football-regulator-powers",
+      "source": "The Guardian Football",
+      "published": "Mon, 07 Dec 2026 20:00:39 GMT"
+    },
+    {
+      "title": "Diallo faces battle to convince doubters after late entrance to race against Infantino | Nick Ames",
+      "url": "https://www.theguardian.com/football/2026/dec/07/philippe-diallo-faces-battle-late-entrance-race-against-gianni-infantino-fifa-presidency",
+      "source": "The Guardian Football",
+      "published": "Mon, 07 Dec 2026 19:45:39 GMT"
+    },
+    {
+      "title": "Sunderland take derby glory as 10-man Newcastle rue Amar Dedic antics",
+      "url": "https://www.theguardian.com/football/2026/dec/06/newcastle-sunderland-premier-league-match-report",
+      "source": "The Guardian Football",
+      "published": "Sun, 06 Dec 2026 16:23:04 GMT"
+    },
+    {
+      "title": "Fulham come from behind twice for battling point as boos ring out at Everton",
+      "url": "https://www.theguardian.com/football/2026/dec/06/everton-fulham-premier-league-match-report",
+      "source": "The Guardian Football",
+      "published": "Sun, 06 Dec 2026 16:15:59 GMT"
     }
   ]
 }
