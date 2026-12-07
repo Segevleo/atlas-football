@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T23:54:48.582507+00:00",
+  "last_updated": "2026-12-07T01:27:51.339826+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,60 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "13 goals, stunning comeback & late drama - a Loco game in Highlands",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmn0de96w922o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 05 Dec 2026 21:06:23 GMT"
-    },
-    {
-      "title": "Premier League news: Maresca tells Pro Ref to release tapes; Moyes restricted in hunt for striker",
-      "url": "https://www.theguardian.com/football/2026/dec/04/premier-league-news-the-talk-manchester-city-arsenal-tottenham",
-      "source": "The Guardian Football",
-      "published": "Fri, 04 Dec 2026 22:31:02 GMT"
-    },
-    {
-      "title": "Anderson shines as Igor Thiago gets reward - player ratings for Brentford v Man City",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm2kl89ge30eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 05 Dec 2026 21:58:18 GMT"
-    },
-    {
-      "title": "Man Utd claim first win under Pochettino against Coventry",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c933g8x5jxmzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 05 Dec 2026 22:31:04 GMT"
-    },
-    {
-      "title": "Brentford's Igor Thiago snatches late equaliser against Man City",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c9kgmkj574rxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 05 Dec 2026 22:39:11 GMT"
-    },
-    {
-      "title": "Villa fight back from three goals down to earn draw against Palace",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c68081zp1x78o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 05 Dec 2026 22:45:26 GMT"
-    },
-    {
-      "title": "Calvert-Lewin double sees Leeds overcome Ipswich",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmewv8e0794ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 05 Dec 2026 22:46:16 GMT"
-    },
-    {
-      "title": "Hull end Bournemouth's unbeaten run with ruthless away victory",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c64gn31kq0ywo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 05 Dec 2026 22:45:46 GMT"
-    },
-    {
-      "title": "Foden future uncertain at Man City - Sunday's gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqjd79y8rkd0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 05 Dec 2026 21:55:54 GMT"
-    },
     {
       "title": "Chelsea impress in victory over 10-man Liverpool",
       "url": "https://www.bbc.co.uk/sport/football/videos/cwp802gmzl7qo?at_medium=RSS&at_campaign=rss",
@@ -664,6 +610,60 @@
       "url": "https://www.theguardian.com/football/2026/dec/05/jason-wilcoxs-directors-box-expendable-as-managers",
       "source": "The Guardian Football",
       "published": "Sat, 05 Dec 2026 20:00:34 GMT"
+    },
+    {
+      "title": "Can anyone catch Arsenal in Premier League title race?",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqx2edx53p8mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 06 Dec 2026 23:45:07 GMT"
+    },
+    {
+      "title": "Are we finally seeing the best of De Zerbi's Spurs?",
+      "url": "https://www.bbc.co.uk/sport/football/videos/crvg20e9pjnzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Mon, 07 Dec 2026 00:03:40 GMT"
+    },
+    {
+      "title": "Were Sunderland 'lucky' with penalty decisions?",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c539g3vmpxzzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Mon, 07 Dec 2026 00:03:34 GMT"
+    },
+    {
+      "title": "Barnet avoid upset with extra-time victory over Plymouth Parkway",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c67021pn72w8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Mon, 07 Dec 2026 00:12:23 GMT"
+    },
+    {
+      "title": "Williams-Barnett’s roving menace for Spurs shakes risk-averse Arsenal | Barney Ronay",
+      "url": "https://www.theguardian.com/football/2026/dec/06/luca-williams-barnett-tottenham-arsenal-premier-league-mikel-arteta",
+      "source": "The Guardian Football",
+      "published": "Sun, 06 Dec 2026 21:36:37 GMT"
+    },
+    {
+      "title": "Sign up for the Moving the Goalposts newsletter: our free women’s football email",
+      "url": "https://www.theguardian.com/football/2022/mar/22/sign-up-for-our-new-womens-football-newsletter-moving-the-goalposts",
+      "source": "The Guardian Football",
+      "published": "Tue, 22 Mar 2022 16:57:35 GMT"
+    },
+    {
+      "title": "Xabi Alonso saved and Manchester United’s relegation battle | Football Weekly – video",
+      "url": "https://www.theguardian.com/football/video/2026/dec/03/xabi-alonso-saved-and-manchester-uniteds-relegation-battle-football-weekly-video",
+      "source": "The Guardian Football",
+      "published": "Thu, 03 Dec 2026 13:45:27 GMT"
+    },
+    {
+      "title": "Women’s transfer window summer 2026: all deals from world’s top six leagues",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/sep/01/womens-transfer-window-summer-2026-all-deals-from-worlds-top-six-leagues",
+      "source": "The Guardian Football",
+      "published": "Tue, 22 Sep 2026 08:59:39 GMT"
+    },
+    {
+      "title": "Men’s transfer window summer 2026: all deals from Europe’s top five leagues",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/sep/01/mens-transfer-window-summer-2026-all-deals-from-europes-top-five-leagues",
+      "source": "The Guardian Football",
+      "published": "Tue, 01 Sep 2026 12:12:32 GMT"
     }
   ]
 }
