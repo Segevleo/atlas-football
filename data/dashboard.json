@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T00:33:29.285380+00:00",
+  "last_updated": "2026-12-18T06:34:19.935373+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,12 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/16/west-ham-co-owner-david-sullivan-sexual-misconduct-claims",
-      "source": "The Guardian Football",
-      "published": "Wed, 16 Dec 2026 12:14:21 GMT"
-    },
     {
       "title": "Manchester United’s Eva Olid: ‘I hate people who prejudge and don’t give opportunities’",
       "url": "https://www.theguardian.com/football/2026/dec/16/manchester-united-eva-olid-coach-wsl",
@@ -664,6 +658,12 @@
       "url": "https://www.theguardian.com/football/video/2026/dec/17/league-cup-quarter-finals-and-newcastles-grand-plans-football-weekly-video",
       "source": "The Guardian Football",
       "published": "Thu, 17 Dec 2026 13:50:56 GMT"
+    },
+    {
+      "title": "Who am I? Plus today's other quizzes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cklyww39400zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Fri, 18 Dec 2026 06:31:14 GMT"
     }
   ]
 }
