@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T02:08:49.464631+00:00",
+  "last_updated": "2026-12-19T07:52:59.902559+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,36 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Clubs set to agree £220m Scottish Premiership TV rights deal",
-      "url": "https://www.bbc.co.uk/news/articles/cx7v2p2zj851o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 16 Dec 2026 17:52:08 GMT"
-    },
-    {
-      "title": "The Spurs player who returned four months after brain surgery",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Thu, 17 Dec 2026 07:59:07 GMT"
-    },
-    {
-      "title": "Who am I? Plus today's other quizzes",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9vg2251rgpjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Thu, 17 Dec 2026 06:28:04 GMT"
-    },
-    {
-      "title": "Le Tissier dreaming of World Cup with England",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx5y1nl0439lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Thu, 17 Dec 2026 08:14:46 GMT"
-    },
-    {
-      "title": "Hull punish Spurs' early errors to extend unbeaten run",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Mon, 14 Dec 2026 22:32:57 GMT"
-    },
     {
       "title": "Two big mistakes cost Spurs in defeat by Hull - De Zerbi",
       "url": "https://www.bbc.co.uk/sport/football/videos/cmkg5xp2r0wxo?at_medium=RSS&at_campaign=rss",
@@ -664,6 +634,36 @@
       "url": "https://www.theguardian.com/football/live/2026/dec/18/mls-cup-vancouver-whitecaps-new-england-revolution-live-updates-score",
       "source": "The Guardian Football",
       "published": "Sat, 19 Dec 2026 02:04:55 GMT"
+    },
+    {
+      "title": "Fernandez v Cherki - Man City's revolving door at number 10",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sat, 19 Dec 2026 07:39:44 GMT"
+    },
+    {
+      "title": "Muller helps Vancouver Whitecaps win first MLS Cup",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sat, 19 Dec 2026 07:34:41 GMT"
+    },
+    {
+      "title": "Who am I? Plus today's other quizzes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm9q88v15x15o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sat, 19 Dec 2026 06:30:52 GMT"
+    },
+    {
+      "title": "The people in football with a mission to save lives",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sat, 19 Dec 2026 06:18:18 GMT"
+    },
+    {
+      "title": "Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup",
+      "url": "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution",
+      "source": "The Guardian Football",
+      "published": "Sat, 19 Dec 2026 04:21:53 GMT"
     }
   ]
 }
