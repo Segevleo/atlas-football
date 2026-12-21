@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T02:01:56.920203+00:00",
+  "last_updated": "2026-12-21T08:52:04.921440+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,36 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Liverpool v Tottenham: Premier League – live",
-      "url": "https://www.theguardian.com/football/live/2026/dec/19/liverpool-v-tottenham-premier-league-live",
-      "source": "The Guardian Football",
-      "published": "Sat, 19 Dec 2026 18:14:55 GMT"
-    },
-    {
-      "title": "Haaland double seals Manchester City win against Hull despite Donnarumma howler",
-      "url": "https://www.theguardian.com/football/2026/dec/19/manchester-city-hull-premier-league-match-report",
-      "source": "The Guardian Football",
-      "published": "Sat, 19 Dec 2026 17:07:16 GMT"
-    },
-    {
-      "title": "Calvert-Lewin strikes as Leeds punish 10-man Fulham to extend unbeaten home run",
-      "url": "https://www.theguardian.com/football/2026/dec/19/leeds-fulham-premier-league-match-report",
-      "source": "The Guardian Football",
-      "published": "Sat, 19 Dec 2026 17:34:56 GMT"
-    },
-    {
-      "title": "Sakamoto grabs late point for Coventry as Bournemouth’s struggles continue",
-      "url": "https://www.theguardian.com/football/2026/dec/19/bournemouth-coventry-premier-league-match-report",
-      "source": "The Guardian Football",
-      "published": "Sat, 19 Dec 2026 17:57:40 GMT"
-    },
-    {
-      "title": "Newcastle hit four to crush Brentford after costly Caoimhín Kelleher red card",
-      "url": "https://www.theguardian.com/football/2026/dec/19/brentford-newcastle-premier-league-match-report",
-      "source": "The Guardian Football",
-      "published": "Sat, 19 Dec 2026 14:37:51 GMT"
-    },
     {
       "title": "Championship roundup: Boro top at Christmas; Burnley hold Stoke; nine-man Norwich beat Wolves",
       "url": "https://www.theguardian.com/football/2026/dec/19/championship-roundup-birmingham-west-ham-middlesbrough-wolves-stoke",
@@ -664,6 +634,36 @@
       "url": "https://www.theguardian.com/football/2026/dec/20/mikel-arteta-mauricio-pochettino-arsenal-manchester-united-premier-league",
       "source": "The Guardian Football",
       "published": "Sun, 20 Dec 2026 22:10:03 GMT"
+    },
+    {
+      "title": "'I felt I was representing all girls' - life as a female Premier League official",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Mon, 21 Dec 2026 06:49:31 GMT"
+    },
+    {
+      "title": "Who am I? Plus today's other quizzes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5dj11e8xxxro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Mon, 21 Dec 2026 07:18:55 GMT"
+    },
+    {
+      "title": "The 100 best male footballers in the world 2026 – Nos 100-71",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
+      "source": "The Guardian Football",
+      "published": "Mon, 21 Dec 2026 08:00:36 GMT"
+    },
+    {
+      "title": "Premier League: 10 talking points from the weekend’s action",
+      "url": "https://www.theguardian.com/football/2026/dec/21/premier-league-10-talking-points-from-the-weekend-action",
+      "source": "The Guardian Football",
+      "published": "Mon, 21 Dec 2026 06:00:30 GMT"
+    },
+    {
+      "title": "Revitalised Nicolas Jackson ready for Stamford Bridge return with Aston Villa",
+      "url": "https://www.theguardian.com/football/2026/dec/21/premier-league-aston-villa-nicolas-jackson-unai-emery-chelsea",
+      "source": "The Guardian Football",
+      "published": "Mon, 21 Dec 2026 08:00:29 GMT"
     }
   ]
 }
