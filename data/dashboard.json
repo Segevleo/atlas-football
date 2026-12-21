@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T08:52:04.921440+00:00",
+  "last_updated": "2026-12-21T18:55:59.875363+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,162 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Championship roundup: Boro top at Christmas; Burnley hold Stoke; nine-man Norwich beat Wolves",
-      "url": "https://www.theguardian.com/football/2026/dec/19/championship-roundup-birmingham-west-ham-middlesbrough-wolves-stoke",
-      "source": "The Guardian Football",
-      "published": "Sat, 19 Dec 2026 17:37:07 GMT"
-    },
-    {
-      "title": "European football: Afonso Moreira double sends Leverkusen top; Juventus beat Roma",
-      "url": "https://www.theguardian.com/football/2026/dec/19/european-football-borussia-dortmund-barcelona-milan-roma-psg",
-      "source": "The Guardian Football",
-      "published": "Sat, 19 Dec 2026 20:12:14 GMT"
-    },
-    {
-      "title": "Mary Earps saves another penalty as London City Lionesses beat Aston Villa",
-      "url": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa",
-      "source": "The Guardian Football",
-      "published": "Sat, 19 Dec 2026 15:36:58 GMT"
-    },
-    {
-      "title": "As MLS champions, the Vancouver Whitecaps proved to be a juggernaut of depth",
-      "url": "https://www.theguardian.com/football/2026/dec/19/vancouver-whitecaps-mls-cup-new-england-revolution-mathias-laborda",
-      "source": "The Guardian Football",
-      "published": "Sat, 19 Dec 2026 15:32:04 GMT"
-    },
-    {
-      "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 19 Dec 2026 20:17:15 GMT"
-    },
-    {
-      "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 19 Dec 2026 20:00:18 GMT"
-    },
-    {
-      "title": "Barnes scores twice as Newcastle come back to thrash Brentford",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 19 Dec 2026 20:00:34 GMT"
-    },
-    {
-      "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 19 Dec 2026 20:00:31 GMT"
-    },
-    {
-      "title": "Coventry earn late point to extend Bournemouth's winless run",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmy8611vnp78o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 19 Dec 2026 20:00:40 GMT"
-    },
-    {
-      "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 19 Dec 2026 21:58:13 GMT"
-    },
-    {
-      "title": "Donnarumma slips up again to leave questions over Man City keeper",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sun, 20 Dec 2026 00:01:36 GMT"
-    },
-    {
-      "title": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 19 Dec 2026 19:24:58 GMT"
-    },
-    {
-      "title": "McClaren takes interim charge of Rotherham after Bruce sacking",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 19 Dec 2026 20:35:02 GMT"
-    },
-    {
-      "title": "'Best referees in the galaxy' - Arbeloa fumes after loss",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cvde1epdw0jzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 19 Dec 2026 19:06:55 GMT"
-    },
-    {
-      "title": "Watkins attracting Premier League interest - Sunday's gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 19 Dec 2026 22:50:08 GMT"
-    },
-    {
-      "title": "Clement celebrates Norwich win on call with team",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm9d7d30304no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 19 Dec 2026 19:24:12 GMT"
-    },
-    {
-      "title": "The Rangers 'revelation' who trains in his local park",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6n90rnxlqr4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 19 Dec 2026 18:49:48 GMT"
-    },
-    {
-      "title": "WSL leaders Chelsea beat gutsy Brighton to extend unbeaten run",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c6wy0kk7epjvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 19 Dec 2026 18:37:44 GMT"
-    },
-    {
-      "title": "Earps saves penalty on WSL return in narrow London City win over Villa",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cqn4e4803eewo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 19 Dec 2026 18:37:52 GMT"
-    },
-    {
-      "title": "Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 19 Dec 2026 20:41:48 GMT"
-    },
-    {
-      "title": "Liverpool deserved win in 'high-level' game - Iraola",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c60mdmy8lv92o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 19 Dec 2026 20:29:47 GMT"
-    },
-    {
-      "title": "Sutton's predictions v Mr Blobby & The Wild Things",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Thu, 17 Dec 2026 17:35:39 GMT"
-    },
-    {
-      "title": "Chelsea ease past OH Leuven to reach Champions League quarter-finals",
-      "url": "https://www.bbc.co.uk/sport/football/videos/crn800443g1yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Thu, 17 Dec 2026 09:49:31 GMT"
-    },
-    {
-      "title": "Russo scores hat-trick as Arsenal thrash Inter",
-      "url": "https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Thu, 17 Dec 2026 11:53:02 GMT"
-    },
-    {
-      "title": "Man City put three past Austria Vienna but miss out on top four",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c6pqrrevpzw1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Thu, 17 Dec 2026 10:02:11 GMT"
-    },
-    {
-      "title": "Gakpo double punishes Tottenham as Liverpool stay in touch at the top",
-      "url": "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report",
-      "source": "The Guardian Football",
-      "published": "Sat, 19 Dec 2026 19:46:49 GMT"
-    },
     {
       "title": "Ex-England manager Steve McClaren takes interim charge at League Two’s bottom club",
       "url": "https://www.theguardian.com/football/2026/dec/19/ex-england-manager-steve-mcclaren-takes-interim-charge-at-league-twos-bottom-club",
@@ -664,6 +508,162 @@
       "url": "https://www.theguardian.com/football/2026/dec/21/premier-league-aston-villa-nicolas-jackson-unai-emery-chelsea",
       "source": "The Guardian Football",
       "published": "Mon, 21 Dec 2026 08:00:29 GMT"
+    },
+    {
+      "title": "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Mon, 21 Dec 2026 14:14:15 GMT"
+    },
+    {
+      "title": "England assistant Barry on Ipswich job shortlist",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Mon, 21 Dec 2026 12:35:27 GMT"
+    },
+    {
+      "title": "Martinez confirmed as new USA manager",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cvp86877252eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Mon, 21 Dec 2026 14:52:15 GMT"
+    },
+    {
+      "title": "Tottenham agree to sell Richarlison to Trabzonspor",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Mon, 21 Dec 2026 10:44:59 GMT"
+    },
+    {
+      "title": "Pocognoli - from humble beginnings to Scotland job",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm9wwjne728qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Mon, 21 Dec 2026 09:20:06 GMT"
+    },
+    {
+      "title": "I block critics on social media - Kerkez",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Mon, 21 Dec 2026 12:01:07 GMT"
+    },
+    {
+      "title": "Gardening, walking, choirs - Colwill enjoys 'slow' life",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv1j6jde5gk9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Mon, 21 Dec 2026 04:24:23 GMT"
+    },
+    {
+      "title": "No doubt Celtic still need McGregor, says Jackson",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrgj3m4k1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Mon, 21 Dec 2026 15:06:43 GMT"
+    },
+    {
+      "title": "Winning bears & Donkey Derbies - how Burton warmed up for Blackpool win",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c62004qqv5z8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Mon, 21 Dec 2026 10:56:58 GMT"
+    },
+    {
+      "title": "Swansea agree fee for winger Ronald's Mexico move",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6wyyjvw18lyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Mon, 21 Dec 2026 18:02:51 GMT"
+    },
+    {
+      "title": "Football Daily",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035lxg?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Mon, 21 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Buzz off! Swarm of bees stops game in Benin",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmgeedvy0jvlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Mon, 21 Dec 2026 13:11:29 GMT"
+    },
+    {
+      "title": "'Beautifully made, calmly finished' - all the goals from WSL matchweek 13",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqlyyn8k2v4go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 20 Dec 2026 22:21:59 GMT"
+    },
+    {
+      "title": "Watch: Partick, County & Clyde stay top of SPFL divisions",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmd773l8zg39o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Mon, 21 Dec 2026 15:18:02 GMT"
+    },
+    {
+      "title": "Gianni Infantino sidelined Fifa council when pledging to spearhead $75m investment in Trump’s Board of Peace",
+      "url": "https://www.theguardian.com/football/2026/dec/21/gianni-infantino-sidelined-fifa-council-pledging-donald-trump-board-of-peace",
+      "source": "The Guardian Football",
+      "published": "Mon, 21 Dec 2026 17:30:40 GMT"
+    },
+    {
+      "title": "Chelsea v Aston Villa: Premier League – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/21/chelsea-v-aston-villa-premier-league-live-score-updates",
+      "source": "The Guardian Football",
+      "published": "Mon, 21 Dec 2026 18:30:42 GMT"
+    },
+    {
+      "title": "Manchester United target January move for Ollie Watkins in fight to avoid drop",
+      "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
+      "source": "The Guardian Football",
+      "published": "Mon, 21 Dec 2026 15:44:46 GMT"
+    },
+    {
+      "title": "Málaga forget their tortoise teachings to be left Europe’s slowest starters",
+      "url": "https://www.theguardian.com/football/2026/dec/21/malaga-forget-their-tortoise-teachings-to-be-left-europes-slowest-starters",
+      "source": "The Guardian Football",
+      "published": "Mon, 21 Dec 2026 16:08:19 GMT"
+    },
+    {
+      "title": "Roberto Martínez accepts USMNT job eager to lead the ‘underdogs’ again",
+      "url": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-hired-coach",
+      "source": "The Guardian Football",
+      "published": "Mon, 21 Dec 2026 14:01:54 GMT"
+    },
+    {
+      "title": "Chelsea exploring possible re-signing of Sam Kerr from Gotham FC in January",
+      "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-exploring-re-signing-sam-kerr-gotham-fc",
+      "source": "The Guardian Football",
+      "published": "Mon, 21 Dec 2026 11:08:29 GMT"
+    },
+    {
+      "title": "Napoli embroiled in blame game as De Laurentiis refuses to mince his words",
+      "url": "https://www.theguardian.com/football/2026/dec/21/napoli-aurelio-de-laurentiis-massimiliano-allegri-rafa-marin-noa-lang-serie-a",
+      "source": "The Guardian Football",
+      "published": "Mon, 21 Dec 2026 13:43:56 GMT"
+    },
+    {
+      "title": "Ice-cool Schick leads Leverkusen’s enviable armada to top of the Bundesliga",
+      "url": "https://www.theguardian.com/football/2026/dec/21/patrik-schick-bayer-leverkusen-eintracht-frankfurt-top-of-bundesliga",
+      "source": "The Guardian Football",
+      "published": "Mon, 21 Dec 2026 12:46:16 GMT"
+    },
+    {
+      "title": "WSL talking points: Mead back among goals as Earps saves another penalty",
+      "url": "https://www.theguardian.com/football/2026/dec/21/wsl-talking-points-beth-mead-mary-earps",
+      "source": "The Guardian Football",
+      "published": "Mon, 21 Dec 2026 11:23:09 GMT"
+    },
+    {
+      "title": "Manchester United and the reality of being bottom at Christmas",
+      "url": "https://www.theguardian.com/sport/2026/dec/21/manchester-united-bottom-premier-league-christmas",
+      "source": "The Guardian Football",
+      "published": "Mon, 21 Dec 2026 16:15:39 GMT"
+    },
+    {
+      "title": "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
+      "url": "https://www.theguardian.com/football/2026/dec/21/tottenham-agree-deal-richarlison-trabzonspor",
+      "source": "The Guardian Football",
+      "published": "Mon, 21 Dec 2026 11:23:21 GMT"
+    },
+    {
+      "title": "Roberto Martínez has a chance to write the USMNT’s next chapter – and rewrite his own legacy | Jeff Rueter",
+      "url": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-coach-legacy-analysis",
+      "source": "The Guardian Football",
+      "published": "Mon, 21 Dec 2026 17:20:40 GMT"
     }
   ]
 }
