@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T22:22:09.514128+00:00",
+  "last_updated": "2026-12-21T02:01:56.920203+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,36 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "From Man Utd exit to a 'good moment' - what Amorim did next",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 16 Dec 2026 07:28:27 GMT"
-    },
-    {
-      "title": "The weird and wonderful phenomenon of 'positionless' players",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cvlyjp46gjgzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Tue, 15 Dec 2026 07:03:21 GMT"
-    },
-    {
-      "title": "Manager ins and outs - 2026-27",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cd94713djgyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Tue, 08 Dec 2026 16:07:51 GMT"
-    },
-    {
-      "title": "All done deals from September-December 2026",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cvgyxyxplkvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 05 Dec 2026 13:44:24 GMT"
-    },
-    {
-      "title": "Steven Spielberg's jaw-dropping shark classic",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m002p1mb?at_mid=UMAbG2lMNF&at_campaign=Jaws&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m002p1mb&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Jaws&at_bbc_team=BBC&at_creation=Film",
-      "source": "BBC Sport Football",
-      "published": "Sun, 13 Dec 2026 23:00:13 GMT"
-    },
     {
       "title": "Liverpool v Tottenham: Premier League – live",
       "url": "https://www.theguardian.com/football/live/2026/dec/19/liverpool-v-tottenham-premier-league-live",
@@ -549,7 +519,7 @@
       "title": "Ipswich sack manager O'Neil after just six months",
       "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport Football",
-      "published": "Sun, 20 Dec 2026 20:18:17 GMT"
+      "published": "Sun, 20 Dec 2026 22:54:58 GMT"
     },
     {
       "title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
@@ -591,7 +561,7 @@
       "title": "Bayern confident of Ngumoha deal - Monday's gossip",
       "url": "https://www.bbc.co.uk/sport/football/articles/cm366new5y0jo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport Football",
-      "published": "Sun, 20 Dec 2026 20:46:36 GMT"
+      "published": "Sun, 20 Dec 2026 22:48:41 GMT"
     },
     {
       "title": "Another collapse and a worrying injury - Palace rue latest costly finale",
@@ -664,6 +634,36 @@
       "url": "https://www.theguardian.com/sport/2025/oct/01/sign-up-to-the-sport-in-focus-newsletter-the-sporting-week-in-photos",
       "source": "The Guardian Football",
       "published": "Wed, 01 Oct 2025 11:00:23 GMT"
+    },
+    {
+      "title": "Man Utd players need to acknowledge relegation battle - Rooney",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 20 Dec 2026 23:17:20 GMT"
+    },
+    {
+      "title": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Mon, 21 Dec 2026 00:00:44 GMT"
+    },
+    {
+      "title": "Xabi Alonso will not offer Alejandro Garnacho a way back from Aston Villa",
+      "url": "https://www.theguardian.com/football/2026/dec/20/xabi-alonso-will-not-offer-alejandro-garnacho-a-way-back-from-aston-villa",
+      "source": "The Guardian Football",
+      "published": "Sun, 20 Dec 2026 22:30:17 GMT"
+    },
+    {
+      "title": "European football: Mbappé scores twice in Real Madrid win, Napoli draw piles pressure on Allegri",
+      "url": "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
+      "source": "The Guardian Football",
+      "published": "Sun, 20 Dec 2026 23:51:31 GMT"
+    },
+    {
+      "title": "Stranger things: welcome to the upside down where Arsenal stumble and Maguire is majestic | Barney Ronay",
+      "url": "https://www.theguardian.com/football/2026/dec/20/mikel-arteta-mauricio-pochettino-arsenal-manchester-united-premier-league",
+      "source": "The Guardian Football",
+      "published": "Sun, 20 Dec 2026 22:10:03 GMT"
     }
   ]
 }
