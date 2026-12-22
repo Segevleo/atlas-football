@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T16:44:33.756546+00:00",
+  "last_updated": "2026-12-22T21:57:02.544681+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,60 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Bayern confident of Ngumoha deal - Monday's gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm366new5y0jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sun, 20 Dec 2026 22:48:41 GMT"
-    },
-    {
-      "title": "Another collapse and a worrying injury - Palace rue latest costly finale",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sun, 20 Dec 2026 19:13:16 GMT"
-    },
-    {
-      "title": "Palace squander two-goal lead as Sunderland leave it late to earn point",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cr4gn88p23xno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sun, 20 Dec 2026 20:03:18 GMT"
-    },
-    {
-      "title": "Forest withstand nervy finish to earn win over Everton",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cqn7088ev33eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sun, 20 Dec 2026 20:30:09 GMT"
-    },
-    {
-      "title": "Brighton dismantle Ipswich to bring O'Neil's reign to an end",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c9rkkm27rn2po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sun, 20 Dec 2026 20:02:26 GMT"
-    },
-    {
-      "title": "State of play as European football enters winter break",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6800ekrn2j1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sun, 20 Dec 2026 22:18:55 GMT"
-    },
-    {
-      "title": "Birmingham beat West Ham to end five-game losing run",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c3ewwlkrjql0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sun, 20 Dec 2026 20:17:05 GMT"
-    },
-    {
-      "title": "'The team is alive' - Pochettino on Arsenal defeat",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c6744jql9z4eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sun, 20 Dec 2026 20:40:39 GMT"
-    },
-    {
-      "title": "Manchester United bottom of Premier League at Christmas after Arsenal resist barrage",
-      "url": "https://www.theguardian.com/football/2026/dec/20/arsenal-manchester-united-premier-league-match-report",
-      "source": "The Guardian Football",
-      "published": "Sun, 20 Dec 2026 18:46:41 GMT"
-    },
     {
       "title": "Ipswich sack Gary O’Neil after six months with club in Premier League relegation zone",
       "url": "https://www.theguardian.com/football/2026/dec/20/ipswich-gary-oneil-sacked-manager",
@@ -426,7 +372,7 @@
       "published": "Mon, 21 Dec 2026 23:30:04 GMT"
     },
     {
-      "title": "'We could have done better' - Alonso on Chelsea defeat to Villa",
+      "title": "'We could have done better' - Alonso on Chelsea defeat by Villa",
       "url": "https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport Football",
       "published": "Mon, 21 Dec 2026 23:11:28 GMT"
@@ -537,13 +483,13 @@
       "title": "Six members of Maradona's medical team guilty of contributing to his death",
       "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport Football",
-      "published": "Tue, 22 Dec 2026 16:22:21 GMT"
+      "published": "Tue, 22 Dec 2026 17:58:06 GMT"
     },
     {
       "title": "Kerr to rejoin Chelsea - just six months after leaving",
       "url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport Football",
-      "published": "Tue, 22 Dec 2026 16:30:02 GMT"
+      "published": "Tue, 22 Dec 2026 19:28:20 GMT"
     },
     {
       "title": "Man City appeal hearing concludes - this is what happens now",
@@ -567,7 +513,7 @@
       "title": "Bellingham takes nan as he is honoured by hometown",
       "url": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport Football",
-      "published": "Tue, 22 Dec 2026 15:38:48 GMT"
+      "published": "Tue, 22 Dec 2026 17:29:46 GMT"
     },
     {
       "title": "Southampton fined £80K over 'inflammatory' behaviour in Boro match",
@@ -664,6 +610,60 @@
       "url": "https://www.theguardian.com/society/2026/dec/22/youth-hubs-football-clubs-neets-training-employment",
       "source": "The Guardian Football",
       "published": "Tue, 22 Dec 2026 07:00:58 GMT"
+    },
+    {
+      "title": "Man Utd consider move for England striker Toney",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Tue, 22 Dec 2026 19:46:42 GMT"
+    },
+    {
+      "title": "Ipswich close to appointing England assistant Barry",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Tue, 22 Dec 2026 20:19:51 GMT"
+    },
+    {
+      "title": "Sunderland want Amad return - Wednesday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Tue, 22 Dec 2026 21:18:22 GMT"
+    },
+    {
+      "title": "Arsenal and Palace last U21 sides to exit EFL Trophy",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cvgllknrn6ewo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Tue, 22 Dec 2026 21:29:19 GMT"
+    },
+    {
+      "title": "Court upholds Rubiales conviction over World Cup kiss",
+      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Tue, 22 Dec 2026 16:41:08 GMT"
+    },
+    {
+      "title": "Ruiz leaves Brighton after only four months",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Tue, 22 Dec 2026 18:54:36 GMT"
+    },
+    {
+      "title": "England assistant Anthony Barry in talks to become Ipswich manager",
+      "url": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager",
+      "source": "The Guardian Football",
+      "published": "Tue, 22 Dec 2026 20:58:10 GMT"
+    },
+    {
+      "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
+      "url": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
+      "source": "The Guardian Football",
+      "published": "Tue, 22 Dec 2026 16:32:04 GMT"
+    },
+    {
+      "title": "Miles better? The running data that could help Premier League teams go the distance",
+      "url": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
+      "source": "The Guardian Football",
+      "published": "Tue, 22 Dec 2026 19:00:11 GMT"
     }
   ]
 }
