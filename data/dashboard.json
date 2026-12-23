@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T17:16:08.193171+00:00",
+  "last_updated": "2026-12-23T21:57:35.603773+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,60 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Chelsea v Aston Villa: Premier League – live",
-      "url": "https://www.theguardian.com/football/live/2026/dec/21/chelsea-v-aston-villa-premier-league-live-score-updates",
-      "source": "The Guardian Football",
-      "published": "Mon, 21 Dec 2026 18:30:42 GMT"
-    },
-    {
-      "title": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
-      "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
-      "source": "The Guardian Football",
-      "published": "Mon, 21 Dec 2026 19:10:44 GMT"
-    },
-    {
-      "title": "Málaga forget their tortoise teachings to be left Europe’s slowest starters",
-      "url": "https://www.theguardian.com/football/2026/dec/21/malaga-forget-their-tortoise-teachings-to-be-left-europes-slowest-starters",
-      "source": "The Guardian Football",
-      "published": "Mon, 21 Dec 2026 16:08:19 GMT"
-    },
-    {
-      "title": "Roberto Martínez accepts USMNT job eager to lead the ‘underdogs’ again",
-      "url": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-hired-coach",
-      "source": "The Guardian Football",
-      "published": "Mon, 21 Dec 2026 14:01:54 GMT"
-    },
-    {
-      "title": "Chelsea exploring possible re-signing of Sam Kerr from Gotham FC in January",
-      "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-exploring-re-signing-sam-kerr-gotham-fc",
-      "source": "The Guardian Football",
-      "published": "Mon, 21 Dec 2026 11:08:29 GMT"
-    },
-    {
-      "title": "Napoli embroiled in blame game as De Laurentiis refuses to mince his words",
-      "url": "https://www.theguardian.com/football/2026/dec/21/napoli-aurelio-de-laurentiis-massimiliano-allegri-rafa-marin-noa-lang-serie-a",
-      "source": "The Guardian Football",
-      "published": "Mon, 21 Dec 2026 13:43:56 GMT"
-    },
-    {
-      "title": "Ice-cool Schick leads Leverkusen’s enviable armada to top of the Bundesliga",
-      "url": "https://www.theguardian.com/football/2026/dec/21/patrik-schick-bayer-leverkusen-eintracht-frankfurt-top-of-bundesliga",
-      "source": "The Guardian Football",
-      "published": "Mon, 21 Dec 2026 12:46:16 GMT"
-    },
-    {
-      "title": "WSL talking points: Mead back among goals as Earps saves another penalty",
-      "url": "https://www.theguardian.com/football/2026/dec/21/wsl-talking-points-beth-mead-mary-earps",
-      "source": "The Guardian Football",
-      "published": "Mon, 21 Dec 2026 11:23:09 GMT"
-    },
-    {
-      "title": "Manchester United and the reality of being bottom at Christmas",
-      "url": "https://www.theguardian.com/sport/2026/dec/21/manchester-united-bottom-premier-league-christmas",
-      "source": "The Guardian Football",
-      "published": "Mon, 21 Dec 2026 16:15:39 GMT"
-    },
     {
       "title": "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
       "url": "https://www.theguardian.com/football/2026/dec/21/tottenham-agree-deal-richarlison-trabzonspor",
@@ -664,6 +610,60 @@
       "url": "https://www.theguardian.com/football/video/2026/dec/21/merry-christos-arsenal-top-of-the-tree-manchester-united-hit-bottom-football-weekly-video",
       "source": "The Guardian Football",
       "published": "Mon, 21 Dec 2026 14:33:01 GMT"
+    },
+    {
+      "title": "Who is in Ballon d'Or contention at halfway point?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Wed, 23 Dec 2026 17:45:27 GMT"
+    },
+    {
+      "title": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Wed, 23 Dec 2026 19:20:34 GMT"
+    },
+    {
+      "title": "West Brom 'great escape' hero Hoult dies aged 54",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Wed, 23 Dec 2026 21:14:42 GMT"
+    },
+    {
+      "title": "Man Utd push for January Nunez deal - Thursday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Wed, 23 Dec 2026 21:39:20 GMT"
+    },
+    {
+      "title": "Buzz off! Swarm of bees stops game in Benin",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmgeedvy0jvlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Mon, 21 Dec 2026 13:11:29 GMT"
+    },
+    {
+      "title": "Cody Gakpo divides opinion but he is a very effective player for Liverpool",
+      "url": "https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player",
+      "source": "The Guardian Football",
+      "published": "Wed, 23 Dec 2026 19:00:40 GMT"
+    },
+    {
+      "title": "Premier League news: Arteta wary of rushing Saka; Iraola admits ‘not easy’ without Van Dijk",
+      "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
+      "source": "The Guardian Football",
+      "published": "Wed, 23 Dec 2026 19:54:29 GMT"
+    },
+    {
+      "title": "The 100 best male footballers in the world 2026 – Nos 100-11",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
+      "source": "The Guardian Football",
+      "published": "Tue, 22 Dec 2026 08:00:06 GMT"
+    },
+    {
+      "title": "Cole Palmer’s home burgled during Chelsea’s defeat by Aston Villa",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/23/cole-palmer-home-burgled-chelsea-defeat-aston-villa",
+      "source": "The Guardian Football",
+      "published": "Wed, 23 Dec 2026 13:45:47 GMT"
     }
   ]
 }
