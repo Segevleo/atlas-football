@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T02:18:36.270949+00:00",
+  "last_updated": "2026-12-23T09:57:08.225740+00:00",
   "countries": [
     {
       "name": "England",
@@ -66,24 +66,6 @@
   "standings": [],
   "news": [
     {
-      "title": "Sign up for the Recap newsletter: our free sport highlights email",
-      "url": "https://www.theguardian.com/sport/2017/may/15/the-recap-sign-up-for-the-best-of-the-guardians-sport-coverage",
-      "source": "The Guardian Football",
-      "published": "Mon, 15 May 2017 11:00:43 GMT"
-    },
-    {
-      "title": "Sign up to the Sport in Focus newsletter: the sporting week in photos",
-      "url": "https://www.theguardian.com/sport/2025/oct/01/sign-up-to-the-sport-in-focus-newsletter-the-sporting-week-in-photos",
-      "source": "The Guardian Football",
-      "published": "Wed, 01 Oct 2025 11:00:23 GMT"
-    },
-    {
-      "title": "Man Utd players need to acknowledge relegation battle - Rooney",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sun, 20 Dec 2026 23:17:20 GMT"
-    },
-    {
       "title": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
       "url": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport Football",
@@ -120,7 +102,7 @@
       "published": "Mon, 21 Dec 2026 07:18:55 GMT"
     },
     {
-      "title": "The 100 best male footballers in the world 2026 – Nos 100-41",
+      "title": "The 100 best male footballers in the world 2026 – Nos 100-11",
       "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
       "source": "The Guardian Football",
       "published": "Tue, 22 Dec 2026 08:00:06 GMT"
@@ -664,6 +646,24 @@
       "url": "https://www.theguardian.com/football/2026/dec/22/inter-lazio-supercoppa-italiana-final-gustav-isaksen",
       "source": "The Guardian Football",
       "published": "Tue, 22 Dec 2026 22:27:36 GMT"
+    },
+    {
+      "title": "'What happened to us can happen today' -  Man Utd's relegation warning",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Wed, 23 Dec 2026 06:57:24 GMT"
+    },
+    {
+      "title": "Who am I? Plus today's other quizzes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5n4eez0xprpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Wed, 23 Dec 2026 07:07:41 GMT"
+    },
+    {
+      "title": "After review: a clear and obvious history of football’s first decade with VAR",
+      "url": "https://www.theguardian.com/football/2026/dec/23/after-review-a-clear-and-obvious-history-of-footballs-first-decade-with-var",
+      "source": "The Guardian Football",
+      "published": "Wed, 23 Dec 2026 06:00:25 GMT"
     }
   ]
 }
