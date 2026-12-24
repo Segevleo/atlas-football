@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T21:57:35.603773+00:00",
+  "last_updated": "2026-12-24T02:37:28.864910+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,30 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
-      "url": "https://www.theguardian.com/football/2026/dec/21/tottenham-agree-deal-richarlison-trabzonspor",
-      "source": "The Guardian Football",
-      "published": "Mon, 21 Dec 2026 11:23:21 GMT"
-    },
-    {
-      "title": "Roberto Martínez has a chance to write the USMNT’s next chapter – and rewrite his own legacy | Jeff Rueter",
-      "url": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-coach-legacy-analysis",
-      "source": "The Guardian Football",
-      "published": "Mon, 21 Dec 2026 17:20:40 GMT"
-    },
-    {
-      "title": "One rushed and one overturned - Aston Villa's red-card chaos",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Tue, 22 Dec 2026 00:06:14 GMT"
-    },
-    {
-      "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Tue, 22 Dec 2026 00:07:19 GMT"
-    },
     {
       "title": "Man City appeal hearing concludes with outcome expected in January",
       "url": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
@@ -648,10 +624,10 @@
       "published": "Wed, 23 Dec 2026 19:00:40 GMT"
     },
     {
-      "title": "Premier League news: Arteta wary of rushing Saka; Iraola admits ‘not easy’ without Van Dijk",
+      "title": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
       "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
       "source": "The Guardian Football",
-      "published": "Wed, 23 Dec 2026 19:54:29 GMT"
+      "published": "Wed, 23 Dec 2026 22:58:11 GMT"
     },
     {
       "title": "The 100 best male footballers in the world 2026 – Nos 100-11",
@@ -664,6 +640,30 @@
       "url": "https://www.theguardian.com/uk-news/2026/dec/23/cole-palmer-home-burgled-chelsea-defeat-aston-villa",
       "source": "The Guardian Football",
       "published": "Wed, 23 Dec 2026 13:45:47 GMT"
+    },
+    {
+      "title": "Rogers joins Bellingham in receiving council's highest honour",
+      "url": "https://www.bbc.co.uk/news/articles/cx988e1vrjreo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Wed, 23 Dec 2026 21:40:37 GMT"
+    },
+    {
+      "title": "Ange Postecoglou wins trophy in first season with Al-Nassr as Ronaldo scores penalty",
+      "url": "https://www.theguardian.com/football/2026/dec/24/australian-ange-postecoglou-trophy-al-nassr-saudi-super-cup-ronaldo-scores-penalty",
+      "source": "The Guardian Football",
+      "published": "Thu, 24 Dec 2026 01:41:10 GMT"
+    },
+    {
+      "title": "Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
+      "url": "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54",
+      "source": "The Guardian Football",
+      "published": "Wed, 23 Dec 2026 23:26:01 GMT"
+    },
+    {
+      "title": "The 100 best footballers of 2026: put your questions to our football team",
+      "url": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
+      "source": "The Guardian Football",
+      "published": "Wed, 23 Dec 2026 12:00:32 GMT"
     }
   ]
 }
