@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T02:37:28.864910+00:00",
+  "last_updated": "2026-12-24T10:20:08.809940+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,66 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Man City appeal hearing concludes with outcome expected in January",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Mon, 21 Dec 2026 21:09:37 GMT"
-    },
-    {
-      "title": "Who has made Troy's Premier League team of the week?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck988582qyngo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Mon, 21 Dec 2026 23:59:48 GMT"
-    },
-    {
-      "title": "Burnley under transfer embargo for late accounts",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Mon, 21 Dec 2026 19:03:41 GMT"
-    },
-    {
-      "title": "Man Utd want Espanyol's Fernandez - Tuesday's gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Mon, 21 Dec 2026 20:47:06 GMT"
-    },
-    {
-      "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 19 Dec 2026 20:17:15 GMT"
-    },
-    {
-      "title": "Football Daily",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pvhhhd?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Mon, 21 Dec 2026 21:12:00 GMT"
-    },
-    {
-      "title": "BBC Women's Football Weekly",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pvh2t7?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Mon, 21 Dec 2026 18:34:00 GMT"
-    },
-    {
-      "title": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Mon, 21 Dec 2026 22:52:40 GMT"
-    },
-    {
-      "title": "'Resilient' and 'cool' - Emery praises Villa spirit after Chelsea win",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c8n55r5nv70zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Mon, 21 Dec 2026 23:30:04 GMT"
-    },
-    {
-      "title": "'We could have done better' - Alonso on Chelsea defeat by Villa",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Mon, 21 Dec 2026 23:11:28 GMT"
-    },
     {
       "title": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa",
       "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report",
@@ -618,7 +558,7 @@
       "published": "Mon, 21 Dec 2026 13:11:29 GMT"
     },
     {
-      "title": "Cody Gakpo divides opinion but he is a very effective player for Liverpool",
+      "title": "Cody Gakpo divides opinion but he is an effective player for Liverpool",
       "url": "https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player",
       "source": "The Guardian Football",
       "published": "Wed, 23 Dec 2026 19:00:40 GMT"
@@ -630,10 +570,10 @@
       "published": "Wed, 23 Dec 2026 22:58:11 GMT"
     },
     {
-      "title": "The 100 best male footballers in the world 2026 – Nos 100-11",
+      "title": "The 100 best male footballers in the world 2026",
       "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
       "source": "The Guardian Football",
-      "published": "Tue, 22 Dec 2026 08:00:06 GMT"
+      "published": "Thu, 24 Dec 2026 08:00:07 GMT"
     },
     {
       "title": "Cole Palmer’s home burgled during Chelsea’s defeat by Aston Villa",
@@ -664,6 +604,66 @@
       "url": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
       "source": "The Guardian Football",
       "published": "Wed, 23 Dec 2026 12:00:32 GMT"
+    },
+    {
+      "title": "Premier League cult heroes - tell us your stories",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Thu, 24 Dec 2026 06:20:16 GMT"
+    },
+    {
+      "title": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Thu, 24 Dec 2026 07:57:18 GMT"
+    },
+    {
+      "title": "EFL preview: Boro going up? McClaren going down?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwzdd16yy4r3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Thu, 24 Dec 2026 08:26:09 GMT"
+    },
+    {
+      "title": "'Right place for me' - winger Gassama extends Rangers stay",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm755l410g30o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Thu, 24 Dec 2026 10:04:16 GMT"
+    },
+    {
+      "title": "Who am I? Plus today's other quizzes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crlyy454l2dlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Thu, 24 Dec 2026 06:22:07 GMT"
+    },
+    {
+      "title": "Triumph, heartache & towels - Welsh football's year",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crd911y1n7n7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Thu, 24 Dec 2026 07:40:37 GMT"
+    },
+    {
+      "title": "Errant shooting, most fouls and supersubs: the alternative Premier League awards for 2026",
+      "url": "https://www.theguardian.com/football/2026/dec/24/alternative-premier-league-awards-2026-statistics",
+      "source": "The Guardian Football",
+      "published": "Thu, 24 Dec 2026 10:00:07 GMT"
+    },
+    {
+      "title": "USWNT star Sophia Wilson to leave Portland Thorns after seven NWSL seasons",
+      "url": "https://www.theguardian.com/football/2026/dec/23/sophia-wilson-portland-thorns-departure-nwsl-uswnt",
+      "source": "The Guardian Football",
+      "published": "Thu, 24 Dec 2026 03:18:04 GMT"
+    },
+    {
+      "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
+      "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+      "source": "The Guardian Football",
+      "published": "Thu, 24 Dec 2026 10:00:03 GMT"
+    },
+    {
+      "title": "What’s Barry’s final mince pie count? It’s the Christmas mailbag – Football Weekly",
+      "url": "https://www.theguardian.com/football/audio/2026/dec/24/whats-barrys-final-mince-pie-count-its-the-christmas-mailbag-football-weekly",
+      "source": "The Guardian Football",
+      "published": "Thu, 24 Dec 2026 05:00:52 GMT"
     }
   ]
 }
