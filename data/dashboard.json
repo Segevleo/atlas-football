@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T10:29:41.027187+00:00",
+  "last_updated": "2026-12-25T17:44:14.414955+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,24 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Arsenal and Palace last U21 sides to exit EFL Trophy",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cvgllknrn6ewo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Tue, 22 Dec 2026 21:29:19 GMT"
-    },
-    {
-      "title": "Court upholds Rubiales conviction over World Cup kiss",
-      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Tue, 22 Dec 2026 16:41:08 GMT"
-    },
-    {
-      "title": "Ruiz leaves Brighton after only four months",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 23 Dec 2026 00:14:21 GMT"
-    },
     {
       "title": "England assistant Anthony Barry in talks to become Ipswich manager",
       "url": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager",
@@ -664,6 +646,24 @@
       "url": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
       "source": "The Guardian Football",
       "published": "Fri, 25 Dec 2026 08:00:49 GMT"
+    },
+    {
+      "title": "66 goals in 10 games - the most remarkable day in English football history?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Fri, 25 Dec 2026 12:02:24 GMT"
+    },
+    {
+      "title": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
+      "url": "https://www.theguardian.com/football/2026/dec/25/dominik-szoboszlai-liverpool-andoni-iraola-position-tactics-midfield",
+      "source": "The Guardian Football",
+      "published": "Fri, 25 Dec 2026 12:00:52 GMT"
+    },
+    {
+      "title": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
+      "url": "https://www.theguardian.com/football/2026/dec/25/sam-bartram-christmas-day-football-fog-charlton-chelsea",
+      "source": "The Guardian Football",
+      "published": "Fri, 25 Dec 2026 11:00:51 GMT"
     }
   ]
 }
