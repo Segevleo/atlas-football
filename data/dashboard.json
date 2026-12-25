@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T17:44:14.414955+00:00",
+  "last_updated": "2026-12-25T22:53:16.856392+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,18 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "England assistant Anthony Barry in talks to become Ipswich manager",
-      "url": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager",
-      "source": "The Guardian Football",
-      "published": "Tue, 22 Dec 2026 20:58:10 GMT"
-    },
-    {
-      "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
-      "url": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
-      "source": "The Guardian Football",
-      "published": "Tue, 22 Dec 2026 16:32:04 GMT"
-    },
     {
       "title": "Miles better? The running data that could help Premier League teams go the distance",
       "url": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
@@ -664,6 +652,18 @@
       "url": "https://www.theguardian.com/football/2026/dec/25/sam-bartram-christmas-day-football-fog-charlton-chelsea",
       "source": "The Guardian Football",
       "published": "Fri, 25 Dec 2026 11:00:51 GMT"
+    },
+    {
+      "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+      "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+      "source": "The Guardian Football",
+      "published": "Fri, 25 Dec 2026 22:30:04 GMT"
+    },
+    {
+      "title": "De Zerbi says Tottenham must spend in January to keep up with competition",
+      "url": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
+      "source": "The Guardian Football",
+      "published": "Fri, 25 Dec 2026 22:30:05 GMT"
     }
   ]
 }
