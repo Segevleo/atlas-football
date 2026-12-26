@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T02:58:54.331918+00:00",
+  "last_updated": "2026-12-26T09:56:20.029274+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,54 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Miles better? The running data that could help Premier League teams go the distance",
-      "url": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
-      "source": "The Guardian Football",
-      "published": "Tue, 22 Dec 2026 19:00:11 GMT"
-    },
-    {
-      "title": "‘I prefer to lose than be dishonest’: De Zerbi claims Spurs will not play-act for penalties",
-      "url": "https://www.theguardian.com/football/2026/dec/22/roberto-de-zerbi-spurs-not-play-act-penalties",
-      "source": "The Guardian Football",
-      "published": "Tue, 22 Dec 2026 22:30:15 GMT"
-    },
-    {
-      "title": "Gustav Isaksen double fires Lazio to Supercoppa glory against Inter",
-      "url": "https://www.theguardian.com/football/2026/dec/22/inter-lazio-supercoppa-italiana-final-gustav-isaksen",
-      "source": "The Guardian Football",
-      "published": "Tue, 22 Dec 2026 22:27:36 GMT"
-    },
-    {
-      "title": "'What happened to us can happen today' -  Man Utd's relegation warning",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 23 Dec 2026 06:57:24 GMT"
-    },
-    {
-      "title": "Who am I? Plus today's other quizzes",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5n4eez0xprpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 23 Dec 2026 07:07:41 GMT"
-    },
-    {
-      "title": "After review: a clear and obvious history of football’s first decade with VAR",
-      "url": "https://www.theguardian.com/football/2026/dec/23/after-review-a-clear-and-obvious-history-of-footballs-first-decade-with-var",
-      "source": "The Guardian Football",
-      "published": "Wed, 23 Dec 2026 06:00:25 GMT"
-    },
-    {
-      "title": "The lost art of nicknames, and why Brazilians are dropping them",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck987n03gqyvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 23 Dec 2026 07:20:22 GMT"
-    },
-    {
-      "title": "Arsenal must 'minimise risk' to Saka - Arteta",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 23 Dec 2026 15:59:43 GMT"
-    },
     {
       "title": "Maresca happy with Donnarumma despite mistakes",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo?at_medium=RSS&at_campaign=rss",
@@ -664,6 +616,54 @@
       "url": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
       "source": "The Guardian Football",
       "published": "Fri, 25 Dec 2026 22:30:05 GMT"
+    },
+    {
+      "title": "Why Donnarumma is struggling - and what Man City should do",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sat, 26 Dec 2026 08:28:00 GMT"
+    },
+    {
+      "title": "The reasons behind Liverpool's curious running stats",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sat, 26 Dec 2026 06:25:23 GMT"
+    },
+    {
+      "title": "Unlicensed betting sponsors to be banned from Premier League",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sat, 26 Dec 2026 06:07:10 GMT"
+    },
+    {
+      "title": "Who am I? Plus today's other quizzes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm7448219y40o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sat, 26 Dec 2026 06:27:25 GMT"
+    },
+    {
+      "title": "'Now it looks a bit spicy' - Hart on keepers, tears and trophies",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmdx1w7r5p7wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sat, 26 Dec 2026 08:27:40 GMT"
+    },
+    {
+      "title": "How to follow the Premier League on the BBC this weekend",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sat, 26 Dec 2026 08:39:06 GMT"
+    },
+    {
+      "title": "Boxing Day buildup, Roberto Fernández hints at Premier League move – matchday live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/26/boxing-day-buildup-to-premier-league-championship-and-more-matchday-live",
+      "source": "The Guardian Football",
+      "published": "Sat, 26 Dec 2026 09:42:34 GMT"
+    },
+    {
+      "title": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
+      "url": "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs",
+      "source": "The Guardian Football",
+      "published": "Sat, 26 Dec 2026 09:00:17 GMT"
     }
   ]
 }
