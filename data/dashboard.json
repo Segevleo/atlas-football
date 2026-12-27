@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T14:34:35.369367+00:00",
+  "last_updated": "2026-12-27T19:45:24.996989+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,66 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Ipswich pull plug on Anthony Barry move and resume search for new manager",
-      "url": "https://www.theguardian.com/football/2026/dec/24/ipswich-anthony-barry-end-interest-resume-search-new-manager",
-      "source": "The Guardian Football",
-      "published": "Thu, 24 Dec 2026 11:51:43 GMT"
-    },
-    {
-      "title": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
-      "url": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
-      "source": "The Guardian Football",
-      "published": "Thu, 24 Dec 2026 16:00:27 GMT"
-    },
-    {
-      "title": "Moving the Goalposts | Brighton plot landmark women’s stadium with hope that ‘others follow suit’",
-      "url": "https://www.theguardian.com/football/2026/dec/24/brighton-womens-stadium-moving-the-goalposts-newsletter",
-      "source": "The Guardian Football",
-      "published": "Thu, 24 Dec 2026 12:17:26 GMT"
-    },
-    {
-      "title": "Brazil dream turns to nightmare for crisis-hit Indian football",
-      "url": "https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis",
-      "source": "The Guardian Football",
-      "published": "Thu, 24 Dec 2026 12:00:26 GMT"
-    },
-    {
-      "title": "Harry Kane and the gamble that paid off to make him the best in the world",
-      "url": "https://www.theguardian.com/football/2026/dec/24/harry-kane-gamble-best-world-bayern-munich-england",
-      "source": "The Guardian Football",
-      "published": "Thu, 24 Dec 2026 08:05:55 GMT"
-    },
-    {
-      "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Thu, 24 Dec 2026 18:59:18 GMT"
-    },
-    {
-      "title": "Premier League: 10 things to look out for this weekend",
-      "url": "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend",
-      "source": "The Guardian Football",
-      "published": "Thu, 24 Dec 2026 20:00:32 GMT"
-    },
-    {
-      "title": "Manchester United can look to rivals Forest for a sane recruitment strategy",
-      "url": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
-      "source": "The Guardian Football",
-      "published": "Thu, 24 Dec 2026 18:00:30 GMT"
-    },
-    {
-      "title": "The 100 best female footballers in the world 2026",
-      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/08/the-100-best-female-footballers-in-the-world-2026",
-      "source": "The Guardian Football",
-      "published": "Fri, 11 Dec 2026 07:30:24 GMT"
-    },
-    {
-      "title": "‘It is a huge honour’: Alexia Putellas tops the Guardian’s 100 best female footballers list for 2026",
-      "url": "https://www.theguardian.com/football/2026/dec/11/alexia-putellas-top-100-female-footballers-for-2026-interview",
-      "source": "The Guardian Football",
-      "published": "Fri, 11 Dec 2026 08:00:10 GMT"
-    },
     {
       "title": "The 100 best female footballers 2026: what we learned from the data",
       "url": "https://www.theguardian.com/football/2026/dec/11/the-100-best-female-footballers-2026-what-we-learned-from-the-data",
@@ -510,10 +450,10 @@
       "published": "Sat, 26 Dec 2026 18:53:46 GMT"
     },
     {
-      "title": "Scottish roundup: Rangers crush Kilmarnock to go four points clear at top",
+      "title": "Scottish roundup: Altena free-kick takes Edinburgh derby spoils as Hearts beat Hibs",
       "url": "https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen",
       "source": "The Guardian Football",
-      "published": "Sat, 26 Dec 2026 17:19:19 GMT"
+      "published": "Sun, 27 Dec 2026 14:47:35 GMT"
     },
     {
       "title": "Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson",
@@ -664,6 +604,66 @@
       "url": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live",
       "source": "The Guardian Football",
       "published": "Sun, 27 Dec 2026 14:28:05 GMT"
+    },
+    {
+      "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 27 Dec 2026 18:07:23 GMT"
+    },
+    {
+      "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 27 Dec 2026 18:24:04 GMT"
+    },
+    {
+      "title": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 27 Dec 2026 16:20:12 GMT"
+    },
+    {
+      "title": "Pochettino 'so happy' with win over Forest",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 27 Dec 2026 19:14:52 GMT"
+    },
+    {
+      "title": "Set up 'not good enough' - Glasner takes blame for Man Utd defeat",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 27 Dec 2026 19:13:56 GMT"
+    },
+    {
+      "title": "Crystal Palace v Arsenal: Premier League – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live",
+      "source": "The Guardian Football",
+      "published": "Sun, 27 Dec 2026 19:33:43 GMT"
+    },
+    {
+      "title": "Manchester United off the bottom after Tielemans and Rashford floor Nottingham Forest",
+      "url": "https://www.theguardian.com/football/2026/dec/27/manchester-united-nottingham-forest-premier-league-match-report",
+      "source": "The Guardian Football",
+      "published": "Sun, 27 Dec 2026 18:40:31 GMT"
+    },
+    {
+      "title": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
+      "url": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
+      "source": "The Guardian Football",
+      "published": "Sun, 27 Dec 2026 16:07:39 GMT"
+    },
+    {
+      "title": "The 100 best male footballers 2026: what we learned from the data",
+      "url": "https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data",
+      "source": "The Guardian Football",
+      "published": "Thu, 24 Dec 2026 08:05:56 GMT"
+    },
+    {
+      "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
+      "url": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
+      "source": "The Guardian Football",
+      "published": "Thu, 24 Dec 2026 12:05:55 GMT"
     }
   ]
 }
