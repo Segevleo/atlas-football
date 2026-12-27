@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T07:12:50.701107+00:00",
+  "last_updated": "2026-12-27T14:34:35.369367+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,24 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Southampton have done enough talking - Scienza",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqx228j43021o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Thu, 24 Dec 2026 13:49:45 GMT"
-    },
-    {
-      "title": "The 100 best male footballers 2026: what we learned from the data",
-      "url": "https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data",
-      "source": "The Guardian Football",
-      "published": "Thu, 24 Dec 2026 08:05:56 GMT"
-    },
-    {
-      "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
-      "url": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
-      "source": "The Guardian Football",
-      "published": "Thu, 24 Dec 2026 12:05:55 GMT"
-    },
     {
       "title": "Ipswich pull plug on Anthony Barry move and resume search for new manager",
       "url": "https://www.theguardian.com/football/2026/dec/24/ipswich-anthony-barry-end-interest-resume-search-new-manager",
@@ -664,6 +646,24 @@
       "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
       "source": "The Guardian Football",
       "published": "Thu, 24 Dec 2026 10:00:03 GMT"
+    },
+    {
+      "title": "Will Rangers motor on after contrasting Boxing Day in title race?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6700elxl58wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sat, 26 Dec 2026 21:33:58 GMT"
+    },
+    {
+      "title": "Five WSL players we should all know about for 2027",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 27 Dec 2026 08:35:14 GMT"
+    },
+    {
+      "title": "Coventry City v Chelsea: Premier League – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live",
+      "source": "The Guardian Football",
+      "published": "Sun, 27 Dec 2026 14:28:05 GMT"
     }
   ]
 }
