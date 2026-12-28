@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T23:51:27.832604+00:00",
+  "last_updated": "2026-12-28T06:28:23.594412+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,54 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
-      "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
-      "source": "The Guardian Football",
-      "published": "Fri, 25 Dec 2026 22:30:04 GMT"
-    },
-    {
-      "title": "De Zerbi says Tottenham must spend in January to keep up with competition",
-      "url": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
-      "source": "The Guardian Football",
-      "published": "Fri, 25 Dec 2026 22:30:05 GMT"
-    },
-    {
-      "title": "Why Donnarumma is struggling - and what Man City should do",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 26 Dec 2026 08:28:00 GMT"
-    },
-    {
-      "title": "The reasons behind Liverpool's curious running stats",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 26 Dec 2026 06:25:23 GMT"
-    },
-    {
-      "title": "Unlicensed betting sponsors to be banned from Premier League",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 26 Dec 2026 06:07:10 GMT"
-    },
-    {
-      "title": "Who am I? Plus today's other quizzes",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm7448219y40o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 26 Dec 2026 06:27:25 GMT"
-    },
-    {
-      "title": "'Now it looks a bit spicy' - Hart on keepers, tears and trophies",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmdx1w7r5p7wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 26 Dec 2026 08:27:40 GMT"
-    },
-    {
-      "title": "How to follow the Premier League on the BBC this weekend",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 26 Dec 2026 08:39:06 GMT"
-    },
     {
       "title": "Boxing Day buildup, Roberto Fernández hints at Premier League move – matchday live",
       "url": "https://www.theguardian.com/football/live/2026/dec/26/boxing-day-buildup-to-premier-league-championship-and-more-matchday-live",
@@ -664,6 +616,54 @@
       "url": "https://www.theguardian.com/football/2026/dec/24/ipswich-anthony-barry-end-interest-resume-search-new-manager",
       "source": "The Guardian Football",
       "published": "Thu, 24 Dec 2026 11:51:43 GMT"
+    },
+    {
+      "title": "Who has made Troy's Premier League team of the week?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 27 Dec 2026 23:56:04 GMT"
+    },
+    {
+      "title": "Football Daily",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pwc3dz?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Mon, 28 Dec 2026 00:34:00 GMT"
+    },
+    {
+      "title": "Duran lashes in 13th goal in 18 games for Celtic",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cjzxx61670dxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Mon, 21 Dec 2026 07:11:48 GMT"
+    },
+    {
+      "title": "Almada scores delicate chip in River Plate's Champions Trophy win",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwddd7zqdjl3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sun, 20 Dec 2026 22:06:06 GMT"
+    },
+    {
+      "title": "Mikel Arteta says Arsenal ‘need to look in the mirror’ after Crystal Palace draw",
+      "url": "https://www.theguardian.com/football/2026/dec/27/mikel-arteta-thomas-frank-crystal-palace-arsenal-premier-league",
+      "source": "The Guardian Football",
+      "published": "Sun, 27 Dec 2026 22:43:46 GMT"
+    },
+    {
+      "title": "Pochettino wants Rashford to stay at Manchester United amid Bayern interest",
+      "url": "https://www.theguardian.com/football/2026/dec/27/mauricio-pochettino-marcus-rashford-manchester-united-nottingham-forest-premier-league-bayern-munich",
+      "source": "The Guardian Football",
+      "published": "Sun, 27 Dec 2026 20:35:27 GMT"
+    },
+    {
+      "title": "Sign up for the Football Daily newsletter: our free football email",
+      "url": "https://www.theguardian.com/info/2022/nov/14/football-daily-email-sign-up",
+      "source": "The Guardian Football",
+      "published": "Mon, 14 Nov 2022 09:05:50 GMT"
+    },
+    {
+      "title": "Sign up for the Moving the Goalposts newsletter: our free women’s football email",
+      "url": "https://www.theguardian.com/football/2022/mar/22/sign-up-for-our-new-womens-football-newsletter-moving-the-goalposts",
+      "source": "The Guardian Football",
+      "published": "Tue, 22 Mar 2022 16:57:35 GMT"
     }
   ]
 }
