@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T01:52:54.621120+00:00",
+  "last_updated": "2026-12-29T09:32:55.160877+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,42 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson",
-      "url": "https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football",
-      "source": "The Guardian Football",
-      "published": "Sat, 26 Dec 2026 20:00:30 GMT"
-    },
-    {
-      "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 26 Dec 2026 22:37:47 GMT"
-    },
-    {
-      "title": "Contentious Hull equaliser earns draw with Liverpool",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 26 Dec 2026 22:37:30 GMT"
-    },
-    {
-      "title": "Hinshelwood stars as Brighton dominate struggling Fulham",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 26 Dec 2026 22:37:14 GMT"
-    },
-    {
-      "title": "Gruev howler condemns Leeds to defeat at Villa",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 26 Dec 2026 22:37:06 GMT"
-    },
-    {
-      "title": "Early Maddison strike gives Spurs narrow win over Bournemouth",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Sat, 26 Dec 2026 22:37:25 GMT"
-    },
     {
       "title": "Sunderland win at Everton as pressure mounts on Moyes",
       "url": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss",
@@ -648,7 +612,7 @@
       "published": "Mon, 28 Dec 2026 23:18:38 GMT"
     },
     {
-      "title": "Spain’s Luis de la Fuente: ‘I don’t believe in luck – that’s a word the mediocre use’ | Sid Lowe",
+      "title": "Spain’s Luis de la Fuente: ‘I don’t believe in luck – that’s a word the mediocre use’",
       "url": "https://www.theguardian.com/football/2026/dec/28/spain-head-coach-luis-de-la-fuente-football-interview",
       "source": "The Guardian Football",
       "published": "Mon, 28 Dec 2026 21:00:29 GMT"
@@ -664,6 +628,42 @@
       "url": "https://www.theguardian.com/football/2026/dec/26/championship-roundup-middlesbrough-burnley-wolves-west-brom-norwich-west-ham",
       "source": "The Guardian Football",
       "published": "Sat, 26 Dec 2026 17:52:40 GMT"
+    },
+    {
+      "title": "The potential striker signings that could save a club's season",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Tue, 29 Dec 2026 08:21:46 GMT"
+    },
+    {
+      "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Tue, 29 Dec 2026 06:53:11 GMT"
+    },
+    {
+      "title": "The amateur goalkeepers with millions of online fans",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Tue, 29 Dec 2026 07:32:00 GMT"
+    },
+    {
+      "title": "The Welshman trying to improve world's second-worst team",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Tue, 29 Dec 2026 04:45:25 GMT"
+    },
+    {
+      "title": "Who am I? Plus today's other quizzes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw8dd91qg11ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Tue, 29 Dec 2026 06:35:48 GMT"
+    },
+    {
+      "title": "Donnarumma’s yips leaves reluctant Maresca with no choice but to act | John Brewin",
+      "url": "https://www.theguardian.com/football/2026/dec/29/gianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca",
+      "source": "The Guardian Football",
+      "published": "Tue, 29 Dec 2026 08:00:43 GMT"
     }
   ]
 }
