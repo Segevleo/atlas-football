@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T22:45:09.384476+00:00",
+  "last_updated": "2027-01-02T03:29:11.534969+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,54 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Nottingham Forest fight back to snatch draw against Newcastle",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 30 Dec 2026 22:42:19 GMT"
-    },
-    {
-      "title": "Rogers scores stunner as Chelsea add to Ipswich's woes",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 30 Dec 2026 22:36:52 GMT"
-    },
-    {
-      "title": "Brentford get back to winning ways after beating Coventry",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ckreg111019po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 30 Dec 2026 22:28:43 GMT"
-    },
-    {
-      "title": "Brooks helps Bournemouth beat Crystal Palace to end winless run",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cq8j4kkkkrpzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 30 Dec 2026 22:33:08 GMT"
-    },
-    {
-      "title": "A sliding-doors moment - so will the real Liverpool now stand up?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Thu, 31 Dec 2026 00:58:09 GMT"
-    },
-    {
-      "title": "Why Man Utd's January agenda hangs on Rashford's future",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Thu, 31 Dec 2026 00:08:49 GMT"
-    },
-    {
-      "title": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 30 Dec 2026 23:45:38 GMT"
-    },
-    {
-      "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 30 Dec 2026 23:56:42 GMT"
-    },
     {
       "title": "Who has made Troy's Premier League team of the week?",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmq55wzx0vgyo?at_medium=RSS&at_campaign=rss",
@@ -645,7 +597,7 @@
       "title": "Calvert-Lewin haunts Everton to move Leeds up to fourth and boost European push",
       "url": "https://www.theguardian.com/football/2027/jan/01/everton-leeds-premier-league-match-report",
       "source": "The Guardian Football",
-      "published": "Fri, 01 Jan 2027 22:03:05 GMT"
+      "published": "Fri, 01 Jan 2027 23:20:45 GMT"
     },
     {
       "title": "Arthur Sales, Mamelodi Sundowns’ Brazilian forward, dies aged 24 after training collision",
@@ -664,6 +616,54 @@
       "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-team-news-predicted-lineups-for-the-weekend-action",
       "source": "The Guardian Football",
       "published": "Fri, 01 Jan 2027 17:06:44 GMT"
+    },
+    {
+      "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Fri, 01 Jan 2027 23:51:39 GMT"
+    },
+    {
+      "title": "My family received death threats - Calvert-Lewin",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Fri, 01 Jan 2027 23:00:55 GMT"
+    },
+    {
+      "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Fri, 01 Jan 2027 23:17:56 GMT"
+    },
+    {
+      "title": "Everton have been in more difficult positions before - Moyes",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Fri, 01 Jan 2027 22:55:23 GMT"
+    },
+    {
+      "title": "I'm happy to have Calvert-Lewin - Farke",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Fri, 01 Jan 2027 22:46:49 GMT"
+    },
+    {
+      "title": "Harry Kane and the gamble that paid off to make him the best in the world",
+      "url": "https://www.theguardian.com/football/2026/dec/24/harry-kane-gamble-best-world-bayern-munich-england",
+      "source": "The Guardian Football",
+      "published": "Thu, 24 Dec 2026 08:05:55 GMT"
+    },
+    {
+      "title": "The 100 best female footballers in the world 2026",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/08/the-100-best-female-footballers-in-the-world-2026",
+      "source": "The Guardian Football",
+      "published": "Fri, 11 Dec 2026 07:30:24 GMT"
+    },
+    {
+      "title": "‘It is a huge honour’: Alexia Putellas tops the Guardian’s 100 best female footballers list for 2026",
+      "url": "https://www.theguardian.com/football/2026/dec/11/alexia-putellas-top-100-female-footballers-for-2026-interview",
+      "source": "The Guardian Football",
+      "published": "Fri, 11 Dec 2026 08:00:10 GMT"
     }
   ]
 }
