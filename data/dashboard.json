@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T03:29:11.534969+00:00",
+  "last_updated": "2027-01-02T11:28:45.639751+00:00",
   "countries": [
     {
       "name": "England",
@@ -65,66 +65,6 @@
   "matches": [],
   "standings": [],
   "news": [
-    {
-      "title": "Who has made Troy's Premier League team of the week?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmq55wzx0vgyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Thu, 31 Dec 2026 00:09:06 GMT"
-    },
-    {
-      "title": "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre red card",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Thu, 31 Dec 2026 00:06:24 GMT"
-    },
-    {
-      "title": "How Alisson and Nyoni inspired Liverpool's comeback win over Villa",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 30 Dec 2026 23:59:26 GMT"
-    },
-    {
-      "title": "Man Utd starting to play like a Pochettino team - Hart",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 30 Dec 2026 23:56:18 GMT"
-    },
-    {
-      "title": "Man Utd beat Sunderland for back-to-back wins",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pwqjvv?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 30 Dec 2026 23:23:00 GMT"
-    },
-    {
-      "title": "'I'm so happy' - Pochettino praises Man Utd after Sunderland win",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 30 Dec 2026 23:08:07 GMT"
-    },
-    {
-      "title": "VAR is being ruined by the 'human' element - Lampard",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c6rmm2jzv1j1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Wed, 30 Dec 2026 22:54:06 GMT"
-    },
-    {
-      "title": "Coventry can't afford defensive errors - Warnock",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cwr7788rl9llo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Football",
-      "published": "Thu, 31 Dec 2026 00:08:36 GMT"
-    },
-    {
-      "title": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
-      "url": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
-      "source": "The Guardian Football",
-      "published": "Wed, 30 Dec 2026 22:25:11 GMT"
-    },
-    {
-      "title": "Rashford and Fernandes sink Sunderland as Manchester United turn on style",
-      "url": "https://www.theguardian.com/football/2026/dec/30/manchester-united-sunderland-premier-league-match-report",
-      "source": "The Guardian Football",
-      "published": "Wed, 30 Dec 2026 22:03:33 GMT"
-    },
     {
       "title": "Tzolis seals comeback as scattergun Arsenal edge out battling Fulham",
       "url": "https://www.theguardian.com/football/2026/dec/30/fulham-arsenal-premier-league-match-report",
@@ -664,6 +604,66 @@
       "url": "https://www.theguardian.com/football/2026/dec/11/alexia-putellas-top-100-female-footballers-for-2026-interview",
       "source": "The Guardian Football",
       "published": "Fri, 11 Dec 2026 08:00:10 GMT"
+    },
+    {
+      "title": "Benitez appointed new Ipswich boss",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sat, 02 Jan 2027 11:19:28 GMT"
+    },
+    {
+      "title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sat, 02 Jan 2027 06:33:31 GMT"
+    },
+    {
+      "title": "'He is encouraged to ask to leave' - the disruption when clubs target your star player",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sat, 02 Jan 2027 09:26:07 GMT"
+    },
+    {
+      "title": "Ipswich reject Forest's bid for defender Davis",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c52ee3v8wdxgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sat, 02 Jan 2027 11:11:40 GMT"
+    },
+    {
+      "title": "Who am I? Plus today's other quizzes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sat, 02 Jan 2027 06:37:08 GMT"
+    },
+    {
+      "title": "Cesc Fabregas: Arsenal, Chelsea & his managerial ambitions",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pvfhf4?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "published": "Sat, 02 Jan 2027 00:00:00 GMT"
+    },
+    {
+      "title": "Rafael Benítez makes shock return as Ipswich manager; Fleetwood say Neal sacked for ‘discriminatory behaviour’ – matchday live",
+      "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
+      "source": "The Guardian Football",
+      "published": "Sat, 02 Jan 2027 11:18:04 GMT"
+    },
+    {
+      "title": "Brighton v Manchester United: Premier League – live",
+      "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-premier-league-live-score-updates",
+      "source": "The Guardian Football",
+      "published": "Sat, 02 Jan 2027 11:19:28 GMT"
+    },
+    {
+      "title": "Brazil is ready to welcome you to the Women’s World Cup: it will be one big party | Júlia Belas Trindade",
+      "url": "https://www.theguardian.com/football/2027/jan/02/brazil-welcome-party-2027-womens-world-cup",
+      "source": "The Guardian Football",
+      "published": "Sat, 02 Jan 2027 08:00:44 GMT"
+    },
+    {
+      "title": "Old Firm clash pits beleaguered O’Neill against merry McInnes at Ibrox",
+      "url": "https://www.theguardian.com/football/2027/jan/02/old-firm-celtic-rangers-martin-oneill-derek-mcinnes-ibrox",
+      "source": "The Guardian Football",
+      "published": "Sat, 02 Jan 2027 08:00:44 GMT"
     }
   ]
 }
